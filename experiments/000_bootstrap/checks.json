@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-08",
+  "checks": [
+    {
+      "id": "immutable_bundle",
+      "command": "python3 scripts/verify_bundle.py",
+      "exit_code": 0,
+      "result": "Checked 232 immutable source files; errors: 0"
+    },
+    {
+      "id": "domain_unittest",
+      "command": "PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=src python3 -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "result": "Ran 19 tests in 0.002s; OK"
+    },
+    {
+      "id": "domain_pytest",
+      "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -m pytest -q",
+      "exit_code": 0,
+      "result": "19 passed, 4 subtests passed in 0.04s"
+    },
+    {
+      "id": "xls_inventory_recheck",
+      "command": ".venv/bin/python scripts/inspect_workbooks.py",
+      "exit_code": 0,
+      "result": "Books: 20; failed: 0; with warnings: 20",
+      "limitation": "Readable structure is not verified financial content"
+    },
+    {
+      "id": "editable_package_install",
+      "command": ".venv/bin/python -m pip install --no-deps -e . && .venv/bin/python -m pip check",
+      "exit_code": 0,
+      "result": "Editable wheel built; value_lab 0.1.0 imported; no broken requirements"
+    },
+    {
+      "id": "qt_runtime_smoke",
+      "command": "QT_QPA_PLATFORM=offscreen .venv/bin/python scripts/qt_smoke.py",
+      "exit_code": 1,
+      "result": "ImportError: libglib-2.0.so.0 missing",
+      "limitation": "No Qt window or screenshot was produced"
+    },
+    {
+      "id": "pyinstaller_qt_smoke_build",
+      "command": ".venv/bin/pyinstaller --noconfirm --clean --onefile --windowed --name value-lab-qt-smoke scripts/qt_smoke.py",
+      "exit_code": 1,
+      "result": "Missing libpython3.11.so.1.0 before binary creation",
+      "log": "pyinstaller_build.log"
+    }
+  ],
+  "interpretation": "Core math and XLS readability checked; application GUI, Boeing financial values and packaging are not ready."
+}

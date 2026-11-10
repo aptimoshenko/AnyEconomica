@@ -1,0 +1,26 @@
+#headerToolbar
+{
+	BACKGROUND-COLOR: #5e5d5d;
+	BORDER-LEFT: #707070 1px solid; 
+	BORDER-RIGHT: #707070 1px solid;
+}
+
+#mainmenu
+{
+	background-color: #c0c0c0;
+	border-left: #c0c0c0 1px solid;
+	border-right: #c0c0c0 1px solid;
+	border-bottom: #a09fa0 1px solid;
+	color: #000000;
+}
+
+#menu
+{
+    BACKGROUND-COLOR: #c0c0c0;
+}
+
+#theToolTip
+{
+	BACKGROUND-COLOR: #e3e3e3;
+	border: 2px solid #707070;
+}

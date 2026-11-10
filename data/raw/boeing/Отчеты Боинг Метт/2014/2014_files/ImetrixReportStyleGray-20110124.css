@@ -1,0 +1,32 @@
+﻿.AlternatingRowColorLight
+{
+	border-top:1px solid #C0C0C0;
+}
+
+.AlternatingRowColorDark {	background-color:#e3e3e3;
+	border-top:1px solid #C0C0C0;}
+.HeaderBackground
+{
+	background-color: #908f90;
+}
+
+.GeneralFormatRow
+{
+	border-bottom-color: #f0f0f0;
+}
+
+.AsReportedItemRow
+{
+	border-bottom-color: #f0f0f0;
+}
+
+.DimensionLabelFormatRow
+{
+	border-bottom-color: #f0f0f0;
+	background-color: #c0c0c0;
+}
+
+.tooltipmaintitle
+{
+	background:#707070;
+}

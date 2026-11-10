@@ -1,0 +1,53 @@
+# Среда и сборки
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+# Секреты
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Воспроизводимый кэш
+.cache/
+tmp/
+data/processed/
+experiments/cache/
+# Локальные пользовательские проекты
+user_projects/
+
+# oc-docker template 543c103a66aa976a262b52cfd4985f2c46100e9a0653d172f200c0e33aa367ea
+# Local OpenCode configuration, skills and themes
+/.opencode/
+/opencode.json
+/opencode.jsonc
+/cli.json
+
+# Local Docker environment
+/.dockerignore
+/docker/
+/.docker/
+/docker-entrypoint.sh
+/compose.yml
+/compose.yaml
+/compose.override.yml
+/compose.override.yaml
+/docker-compose.yml
+/docker-compose.yaml
+/docker-compose.override.yml
+/docker-compose.override.yaml
+
+# Temporary initialization files
+/.oc-docker.*
+
+# Keep the project environment recipe and shared ignore rules
+!/Dockerfile
+!/.gitignore
+

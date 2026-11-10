@@ -1,0 +1,23 @@
+{
+  "platform": "Linux-7.0.14-linuxkit-x86_64-with-glibc2.36",
+  "python": "3.11.2 (main, Oct  7 2026, 12:35:07) [GCC 12.2.0]",
+  "display": null,
+  "wayland_display": null,
+  "packages": {
+    "PySide6-Essentials": "6.8.3",
+    "shiboken6": "6.8.3",
+    "xlrd": "2.0.2",
+    "matplotlib": "3.11.2",
+    "numpy": "2.4.6",
+    "pytest": "9.2.0",
+    "pyinstaller": "6.22.3",
+    "pypdf": "6.21.4"
+  },
+  "qt_smoke": "failed: libglib-2.0.so.0 missing",
+  "pyinstaller_build": "failed: libpython3.11.so.1.0 missing",
+  "limitations": [
+    "headless container",
+    "not an application smoke test",
+    "Windows/macOS not tested"
+  ]
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "file": "references/downloaded/damodaran_value_creation.pdf",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/valcre.pdf",
+    "resolved_url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/papers/valcre.pdf",
+    "downloaded_at": "2026-11-08",
+    "bytes": 224111,
+    "sha256": "43b961b341c24a629136c7f9b16809b54975a270418e36b28cf601737146dffb",
+    "status": "downloaded"
+  },
+  {
+    "file": "references/downloaded/damodaran_firm_valuation_ch15.pdf",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch15.pdf",
+    "resolved_url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch15.pdf",
+    "downloaded_at": "2026-11-08",
+    "bytes": 148468,
+    "sha256": "33897e47ff6e1ff2027f93796b200e9eec1a065f222df420fee5c0a5d86cd72d",
+    "status": "downloaded"
+  },
+  {
+    "file": "references/downloaded/damodaran_eva_cfroi_ch32.pdf",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch32.pdf",
+    "resolved_url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/valn2ed/ch32.pdf",
+    "downloaded_at": "2026-11-08",
+    "bytes": 86788,
+    "sha256": "7c9b3c72ce0df9f50c90231915e60a44d7a1018ca57da936bc299354c8c76301",
+    "status": "downloaded"
+  },
+  {
+    "file": "references/downloaded/damodaran_eva_slides.pdf",
+    "url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/eva.pdf",
+    "resolved_url": "https://pages.stern.nyu.edu/~adamodar/pdfiles/eva.pdf",
+    "downloaded_at": "2026-11-08",
+    "bytes": 240691,
+    "sha256": "47ec726f73521e0f13dda307ecd253d38682a8ae88ba5092d639e5205043280f",
+    "status": "downloaded"
+  },
+  {
+    "file": "references/downloaded/fpp3_toolbox.html",
+    "url": "https://otexts.com/fpp3/toolbox.html",
+    "resolved_url": "https://otexts.com/fpp3/toolbox.html",
+    "downloaded_at": "2026-11-08",
+    "bytes": 273914,
+    "sha256": "8bd196e44d95c56a77977ee48f3a42077be618a0f10137b081d934eb2e9baf7e",
+    "status": "downloaded"
+  },
+  {
+    "file": "references/downloaded/fpp3_exponential_smoothing.html",
+    "url": "https://otexts.com/fpp3/expsmooth.html",
+    "resolved_url": "https://otexts.com/fpp3/exponential-smoothing.html",
+    "downloaded_at": "2026-11-08",
+    "bytes": 215396,
+    "sha256": "6bdaf8eff49e72b5c00e4ee59d2d7e063e40bd73a2c7f54e7d1bc02d54412820",
+    "status": "downloaded"
+  },
+  {
+    "file": "references/downloaded/qt_for_python_getting_started.html",
+    "url": "https://doc.qt.io/qtforpython-6/gettingstarted.html",
+    "resolved_url": "https://doc.qt.io/qtforpython-6/gettingstarted.html",
+    "downloaded_at": "2026-11-08",
+    "bytes": 364079,
+    "sha256": "dc663087ff154d4b7b177168623aa6b5563940f8ed8bc14d878f14b3cd1c5a16",
+    "status": "downloaded"
+  }
+]

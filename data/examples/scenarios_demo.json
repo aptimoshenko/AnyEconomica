@@ -1,0 +1,45 @@
+{
+  "schema_version": "illustrative-0",
+  "synthetic": true,
+  "description": "Учебные гипотезы; не оценка Boeing; формат агент может изменить через ADR.",
+  "unit": "USD million",
+  "horizon_years": 3,
+  "initial": {
+    "revenue": 1000,
+    "invested_capital": 500,
+    "net_ppe": 400,
+    "nwc": 100
+  },
+  "tax_policy": "no_current_refund_on_losses",
+  "tax_rate": 0.25,
+  "terminal_value_enabled": false,
+  "scenarios": [
+    {
+      "id": "base",
+      "sales_growth": 0.03,
+      "operating_margin": 0.12,
+      "capex_ratio": 0.05,
+      "da_ratio": 0.03,
+      "nwc_ratio": 0.1,
+      "wacc": 0.1
+    },
+    {
+      "id": "investment_hypothesis",
+      "sales_growth": 0.06,
+      "operating_margin": 0.13,
+      "capex_ratio": 0.08,
+      "da_ratio": 0.03,
+      "nwc_ratio": 0.12,
+      "wacc": 0.1
+    },
+    {
+      "id": "stress",
+      "sales_growth": -0.05,
+      "operating_margin": 0.04,
+      "capex_ratio": 0.04,
+      "da_ratio": 0.03,
+      "nwc_ratio": 0.14,
+      "wacc": 0.12
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+PyInstaller failure: missing libpython3.11.so.1.0; see pyinstaller_build.log
+Qt runtime failure: missing libglib-2.0.so.0 and other GUI libraries; see docs/ENVIRONMENT.md
