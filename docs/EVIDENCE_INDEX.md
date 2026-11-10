@@ -17,5 +17,7 @@
 | E013 | Первая делегация субагенту выполнена и принята | ../logs/local_subagents.jsonl | VL-SA-001, claude_opus_5_5_fast, принята с первого предъявления; токены/длительность не измерялись |
 | E014 | Атомарное JSON-хранилище v1 реализовано и протестировано | ../src/value_lab/infrastructure/project_store.py, ../tests/test_project_store.py | 33 unittest; pytest 33 passed + 23 subtests; контракт PROJECT_FORMAT.md; защиты от параллельной записи нет (по спецификации) |
 | E015 | Qt offscreen smoke пройден в песочнице 2026-11-10 | ../experiments/000_bootstrap/qt_smoke_sandbox.png, ENVIRONMENT.md | Окно создано, exit 0; offscreen не доказывает HiDPI и платформенные диалоги |
+| E016 | Русская Qt-оболочка Value Lab запускается | ../src/value_lab/ui/main_window.py, ../tests/test_ui_smoke.py | offscreen exit 0; 7 UI-тестов; 40 unittest (7 skipped без Qt); это shell, не сквозной сценарий; упаковка не проверена |
+| E017 | Консолидированный отчёт о прибылях/убытках Boeing 2022–2024 найден в XLS 2024 | data/raw/boeing/…/2024/2024.xls, лист INCOME_STATEMENT | Разведка ведущим, сверка с PDF 10-K ещё не выполнена; BALANCE_SHEET в этой книге — Note 15, не баланс |
 
 Добавляй результат каждой значимой проверки: утверждение → команда/метод → файл → версия входов/кода → ограничения. Для графиков сохраняй таблицу исходных чисел. Скриншот интерфейса не доказывает правильность расчёта.

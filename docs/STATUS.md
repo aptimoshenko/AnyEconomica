@@ -1,8 +1,12 @@
 # Текущее состояние
 
-Дата обновления: 2026-11-10, вечер (Europe/Moscow). Этап 0.6: VL-SA-001 и VL-SA-002 выполнены; Qt offscreen smoke в новой среде пройден; VL-SA-003 разблокирована.
+Дата обновления: 2026-11-10, поздний вечер (Europe/Moscow). Этап 0.7: все три карточки VL-SA закрыты; есть запускаемая Qt-оболочка. Критический путь — ручной mapping/сверка форм.
 
 ## Выполнено в этом рабочем сеансе (2026-11-10, вечер)
+
+- **VL-SA-003 выполнена делегированием** (claude_opus_5_5_fast, принята с первого предъявления): `src/value_lab/ui/main_window.py` (MainWindow с on_open-инъекцией, objectName, честные disabled-заглушки «Сохранить»/«Экспорт…», второй QApplication не создаётся), `ui/app.py` (run c --smoke/VALUE_LAB_SMOKE), `__main__.py`, `tests/test_ui_smoke.py` (7 тестов, skip без PySide6). Это оболочка, не сквозной сценарий; упаковка не проверялась.
+- Приёмка ведущим: `QT_QPA_PLATFORM=offscreen PYTHONPATH=src .venv/bin/python -m value_lab --smoke` → exit 0; UI-тесты 7 OK; discover без Qt — 40 OK (7 skipped, домен не требует Qt); pytest 40 passed + 23 subtests; verify_bundle 232/0. Один FAILED при приёмке был ошибкой формы вызова unittest ведущим (без `.py`/точек), не дефектом агента.
+- **Начата ручная разведка книги 2024** (ведущий): лист `INCOME_STATEMENT` — настоящая консолидированная форма «Consolidated Statements of Operations», доллары в миллионах, годы 2024/2023/2022 в одном листе (выручка 66517/77794/66608; чистый убыток −11829/−2242/−5035) — покрывает весь первый вертикальный срез. Лист `BALANCE_SHEET` — ловушка имени: фактически Note 15 (гарантии), не консолидированный баланс. `STOCKHOLDERS_EQUITY` — кандидат; cash flow найден на `TABLE21` («Cash Flow Summary») — требует разбора. Это разведка, не сверка с PDF.
 
 - **VL-SA-002 выполнена делегированием** (claude_opus_5_5_fast, принята с первого предъявления): `src/value_lab/infrastructure/project_store.py` — атомарное JSON-хранилище v1 (валидация до записи; mkstemp → fsync → os.replace → fsync каталога; NaN/Inf отклоняются при load и save; детерминированные байты через sort_keys; только stdlib) и `tests/test_project_store.py` (12 тестов, включая mock сбоя os.replace).
 - Приёмка ведущим повторена: unittest 33 OK (21 + 12), pytest 33 passed + 23 subtests, verify_bundle 232/0, изменения только в двух разрешённых файлах. REQUIRED_FIELDS (13) сверены с минимальным корневым объектом `PROJECT_FORMAT.md` — совпадают; расхождение при первом просмотре оказалось ошибкой ревьюера (вложенные поля), не агента.
