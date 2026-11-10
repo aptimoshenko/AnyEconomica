@@ -42,3 +42,10 @@ python3 scripts/verify_bundle.py
 - До успешного создания окна и отдельной PyInstaller-сборки Qt/упаковка считаются невалидированными.
 - Offscreen не доказывает корректность дисплея, HiDPI и платформенных диалогов.
 - Целевая ОС первой сборки — Linux; Windows/macOS не проверены.
+
+## Среда песочницы Perplexity Computer — 2026-11-10
+
+- Системный Python 3.14.8; проектная `.venv` — CPython 3.12 (uv); xlrd 2.0.2, pytest, PySide6_Essentials 6.8.3 + shiboken6 6.8.3 из `requirements.lock` (все ограничения `requirements.lock` соблюдены, полный lock-набор ещё не ставился: matplotlib, numpy, pyinstaller не устанавливались).
+- GUI system libraries: libglib и X11 были в системе; недоставало `libEGL.so.1`, `libxcb-cursor`, `libxcb-icccm`, `libxcb-image`, `libxcb-keysyms`, `libxcb-render-util` — установлены `sudo apt-get install` в одноразовой песочнице (не на машине пользователя; глобальная ОС пользователя не затронута).
+- **Qt offscreen smoke пройден**: `QT_QPA_PLATFORM=offscreen .venv/bin/python scripts/qt_smoke.py --screenshot experiments/000_bootstrap/qt_smoke_sandbox.png` — окно создано и снято, exit 0; предупреждение `propagateSizeHints()` — безвредное для offscreen-плагина. Скриншот проверен визуально: русский текст читаем, артефактов нет. Это проверка среды, не приложение.
+- PyInstaller в этой среде не запускался; блокер libpython3.11 из предыдущей среды здесь не воспроизводим (проектный venv 3.12), но бинарник ещё не собирался.
