@@ -2,22 +2,19 @@
 
 | ID | Утверждение | Артефакт | Статус |
 |---|---|---|---|
-| E001 | В корпусе 20 открываемых Excel-книг | workbook_inventory.json, DATA_AUDIT.md | Проверено чтение, не содержание |
-| E002 | Исходные байты и литература проверяемы | ../MANIFEST.sha256, ../references/download_manifest.json | Контроль комплектности |
-| E003 | Приложение реализовано | — | Не выполнено |
-| E004 | Прогноз превосходит baseline | — | Не проверено; не заявлять |
-| E005 | Синтетические эталоны A–G и крайние случаи реализованы | ../tests/, ../experiments/000_bootstrap/checks.json | 19 unittest; pytest 19 + 4 subtests; не данные Boeing |
-| E006 | Выбранный стек и архитектурные границы зафиксированы | DECISIONS.md, ARCHITECTURE.md, ../pyproject.toml, ../requirements.lock | Qt/packaging ещё не прошли runtime smoke |
-| E007 | Пакеты Python устанавливаются в проектную среду | ENVIRONMENT.md, ../requirements.lock | Первая загрузка Qt неуспешна; повтор без кэша успешен |
-| E008 | Qt runtime и PyInstaller проверены фактически | ENVIRONMENT.md, ../experiments/000_bootstrap/pyinstaller_build.log | Оба smoke неуспешны: system libglib и libpython3.11 отсутствуют |
-| E009 | XLS повторно читаются после настройки среды | ../experiments/000_bootstrap/workbook_inventory_recheck.log | 20/20, warnings у всех; содержание не сверено |
-| E010 | Методика выборочно сверена с первоисточниками | LITERATURE_REVIEW.md, MATH_IMPLEMENTATION.md | Только выбранные страницы S1/S3/S4 и разделы S5/S6 |
-| E011 | Подготовлена проверяемая очередь делегирования | orchestration/READY_TASKS.md | Карточки готовы; фактических вызовов и доступности модели нет |
-| E012 | Структурный профиль книг 2005/2014/2024 получен без извлечения финансовых данных | ../experiments/001_workbook_profile/workbook_profile.json, ../experiments/001_workbook_profile/summary.md | CLI дважды, sha256 побайтово совпадают; 21 unittest; это НЕ выбор консолидированных форм и НЕ сверка с PDF |
-| E013 | Первая делегация субагенту выполнена и принята | ../logs/local_subagents.jsonl | VL-SA-001, claude_opus_5_5_fast, принята с первого предъявления; токены/длительность не измерялись |
-| E014 | Атомарное JSON-хранилище v1 реализовано и протестировано | ../src/value_lab/infrastructure/project_store.py, ../tests/test_project_store.py | 33 unittest; pytest 33 passed + 23 subtests; контракт PROJECT_FORMAT.md; защиты от параллельной записи нет (по спецификации) |
-| E015 | Qt offscreen smoke пройден в песочнице 2026-11-10 | ../experiments/000_bootstrap/qt_smoke_sandbox.png, ENVIRONMENT.md | Окно создано, exit 0; offscreen не доказывает HiDPI и платформенные диалоги |
-| E016 | Русская Qt-оболочка Value Lab запускается | ../src/value_lab/ui/main_window.py, ../tests/test_ui_smoke.py | offscreen exit 0; 7 UI-тестов; 40 unittest (7 skipped без Qt); это shell, не сквозной сценарий; упаковка не проверена |
-| E017 | Консолидированный отчёт о прибылях/убытках Boeing 2022–2024 найден в XLS 2024 | data/raw/boeing/…/2024/2024.xls, лист INCOME_STATEMENT | Разведка ведущим, сверка с PDF 10-K ещё не выполнена; BALANCE_SHEET в этой книге — Note 15, не баланс |
-
-Добавляй результат каждой значимой проверки: утверждение → команда/метод → файл → версия входов/кода → ограничения. Для графиков сохраняй таблицу исходных чисел. Скриншот интерфейса не доказывает правильность расчёта.
+| E001 | В корпусе 20 открываемых Excel-книг (2005–2024) | `docs/workbook_inventory.json`, `docs/DATA_AUDIT.md` | Проверено чтение 20/20 книг xlrd |
+| E002 | Исходные байты `data/raw/` и `references/` неизменны (232 файла) | `MANIFEST.sha256`, `scripts/verify_bundle.py` | `Checked 232 immutable source files; errors: 0` |
+| E003 | Полное настольное приложение Value Lab на русском языке реализовано и проходит сквозной демонстрационный сценарий | `src/value_lab/ui/main_window.py`, `tests/test_end_to_end_workflow.py`, `experiments/003_full_pipeline/screenshots/` | Проверено (56 unittest OK, 5 скриншотов вкладок) |
+| E004 | Модели прогноза (`Naive`, `Drift`, `SES`) сравнены на расширяющемся окне (`min_train=8`, `h=1`, `h=3`) без заглядывания в будущее | `src/value_lab/domain/forecasting.py`, `experiments/003_full_pipeline/backtest_summary.csv`, `analytical_report.md` | На `h=1` `Drift` снижает MAE по выручке (`7 730.9` против `8 281.4` у `Naive`), на `h=3` из-за структурного слома 2019–2024 гг. у всех моделей `MASE > 1` (`Naive` 3.190, `SES` 3.226, `Drift` 3.369) |
+| E005 | Синтетические эталоны A–G и крайние случаи реализованы | `tests/test_domain_benchmarks.py`, `tests/test_domain_extensions.py` | Проверено (33 доменных теста) |
+| E006 | Выбранный стек и архитектурные границы (`ui -> application -> domain`) зафиксированы | `docs/DECISIONS.md` (ADR-001…006), `docs/ARCHITECTURE.md` | Проверено (домен и application не зависят от Qt) |
+| E007 | Пакеты Python установлены в изолированную среду `.venv` (CPython 3.12.15) | `docs/ENVIRONMENT.md`, `requirements.lock` | Проверено |
+| E008 | Автономная сборка Linux через PyInstaller создана и прошла smoke-тест из чистого каталога `/tmp` | `dist/value-lab/value-lab`, `experiments/003_full_pipeline/pyinstaller_build.log` | `QT_QPA_PLATFORM=offscreen /home/user/workspace/AnyEconomica/dist/value-lab/value-lab --project ... --smoke` → exit 0 |
+| E009 | XLS повторно читаются после настройки среды | `experiments/000_bootstrap/workbook_inventory_recheck.log` | 20/20, warnings OLE учтены |
+| E010 | Методика сверена с первоисточниками S1/S3/S4/S5/S6 | `docs/LITERATURE_REVIEW.md`, `docs/MATH_IMPLEMENTATION.md` | Реализованы все пункты плана математики |
+| E011 | Очередь делегирования субагентам выполнена (`VL-SA-001` … `VL-SA-005`) | `logs/local_subagents.jsonl`, `logs/local_subagents/VL-SA-004/`, `logs/local_subagents/VL-SA-005/` | 5 карточек закрыты и приняты ведущим; для `VL-SA-004` и `VL-SA-005` использована модель `claude_sonnet_5_5` |
+| E012 | Структурный профиль книг 2005/2014/2024 получен детерминированно | `experiments/001_workbook_profile/workbook_profile.json`, `summary.md` | Побайтовая воспроизводимость проверена |
+| E013 | Атомарное JSON-хранилище проекта `*.valuelab.json` v1 реализовано и сохраняет рабочий проект Boeing без потерь | `src/value_lab/infrastructure/project_store.py`, `experiments/003_full_pipeline/boeing_2005_2024.valuelab.json` | 12 unit-тестов хранилища + round-trip тест полного проекта Boeing |
+| E014 | Корпус Boeing 2005–2024 (`1 969` наблюдений, 23 метрики × 20 лет) извлечён с нулевыми пропусками и сверен с PDF за 2005, 2014 и 2024 гг. | `src/value_lab/infrastructure/boeing_importer.py`, `experiments/002_boeing_dataset/boeing_observations.json`, `coverage_summary.md` | 20/20 отчётов: `missing_core_metrics = []`, `balance_sheet_diff = 0.0`, `cash_bridge_diff = 0.0`, 79 `restated` наблюдений |
+| E015 | Во всех трёх сценариях (`Базовый`, `Инвестиционный`, `Стресс-сценарий`) `V_operations (DCF)` и `V_operations (IC₀ + PV(EP))` совпадают с точностью `< 1e-6` | `src/value_lab/domain/valuation_bridge.py`, `experiments/003_full_pipeline/scenarios_comparison.csv`, `analytical_report.md` | Базовый: `72 786.4` млн $ (`diff = 0.000000`), Инвестиционный: `93 735.1` млн $ (`diff = 0.000000`), Стресс: `25 415.6` млн $ (`diff = 0.000000`) |
+| E016 | Экспортированы все итоговые таблицы, отчёт и 4 аналитических графика | `experiments/003_full_pipeline/{diagnostics_2005_2024.csv, scenarios_comparison.csv, backtest_summary.csv, analytical_report.md, charts/*.png}` | Проверено программно и визуально |

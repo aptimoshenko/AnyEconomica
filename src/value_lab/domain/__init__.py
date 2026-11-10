@@ -1,5 +1,12 @@
 """Чистые финансовые расчёты без Qt, файлового ввода-вывода и сторонних пакетов."""
 
+from .diagnostics import (
+    InvestedCapitalBreakdown,
+    InvestedCapitalPolicy,
+    YearlyDiagnosticRow,
+    compute_historical_diagnostics,
+    compute_ic_breakdown,
+)
 from .economics import (
     DcfResult,
     EconomicProfitResult,
@@ -12,25 +19,79 @@ from .economics import (
     operating_tax,
     terminal_value,
 )
+from .forecasting import (
+    BacktestFoldRecord,
+    ForecastErrorMetrics,
+    HorizonBacktestSummary,
+    SesFitResult,
+    compute_error_metrics,
+    drift_forecast,
+    naive_forecast,
+    run_expanding_backtest,
+    ses_forecast,
+)
+from .observations import FilingCoverageRow, Observation, select_history
 from .results import DomainError, Issue, Metric
 from .scenarios import ScenarioBase, ScenarioDrivers, ScenarioYear, project_scenario
+from .valuation_bridge import (
+    EquityBridgeInputs,
+    EquityBridgeResult,
+    ScenarioValuationBundle,
+    SensitivityCell,
+    SensitivityGridResult,
+    TerminalYearConfig,
+    TerminalYearResult,
+    compute_equity_bridge,
+    compute_terminal_year,
+    compute_wacc_growth_sensitivity,
+    evaluate_scenario_bundle,
+)
 
 __all__ = [
+    "BacktestFoldRecord",
     "DcfResult",
     "DomainError",
     "EconomicProfitResult",
+    "EquityBridgeInputs",
+    "EquityBridgeResult",
+    "FilingCoverageRow",
+    "ForecastErrorMetrics",
+    "HorizonBacktestSummary",
+    "InvestedCapitalBreakdown",
+    "InvestedCapitalPolicy",
     "Issue",
     "Metric",
+    "Observation",
     "ScenarioBase",
     "ScenarioDrivers",
+    "ScenarioValuationBundle",
     "ScenarioYear",
+    "SensitivityCell",
+    "SensitivityGridResult",
+    "SesFitResult",
+    "TerminalYearConfig",
+    "TerminalYearResult",
+    "YearlyDiagnosticRow",
+    "compute_equity_bridge",
+    "compute_error_metrics",
+    "compute_historical_diagnostics",
+    "compute_ic_breakdown",
+    "compute_terminal_year",
+    "compute_wacc_growth_sensitivity",
     "dcf_valuation",
+    "drift_forecast",
     "economic_profit",
     "economic_profit_valuation",
+    "evaluate_scenario_bundle",
     "fcff",
     "invested_capital_roll_forward",
+    "naive_forecast",
     "nopat",
     "operating_tax",
     "project_scenario",
+    "run_expanding_backtest",
+    "select_history",
+    "ses_forecast",
     "terminal_value",
+    "YearlyDiagnosticRow",
 ]

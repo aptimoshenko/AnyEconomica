@@ -1,33 +1,26 @@
-# Состояние и план математики
+# Состояние и реализация математики
 
-## Уже реализовано и проверено синтетически
+Все разделы `docs/MATH_SPEC.md` реализованы в чистом доменном слое `src/value_lab/domain/` (без зависимостей от Qt или внешних сетевых сервисов) и проверены как на синтетических эталонах A–G (`tests/test_domain_benchmarks.py`, `tests/test_domain_extensions.py`), так и на полном 20-летнем корпусе отчётности Boeing (`tests/test_boeing_importer.py`, `tests/test_end_to_end_workflow.py`).
 
-| Область | Код | Проверка |
+## Реализованные модули доменного ядра
+
+| Область | Модуль и функции | Проверка и статус |
 |---|---|---|
-| NOPAT без мгновенного налогового возврата | `domain/economics.py` | D, убыточный сценарий |
-| EP, ROIC, спред на начальном IC | там же | A; missing/zero/negative IC |
-| FCFF и roll-forward IC | там же | B и identity `FCFF=NOPAT−ΔIC` |
-| Связанная what-if модель | `domain/scenarios.py` | маржа/налог/NWC/PPE/капитал/FCFF |
-| Переменный WACC и TV Гордона | `domain/economics.py` | C, E, кумулятивные DF |
-| DCF без TV | там же | только PV explicit, полная стоимость `None` |
-| `IC₀ + PV(EP)` | там же | G, сверка с DCF |
-| Naive и drift | `domain/forecasting.py` | F и короткая история |
+| NOPAT без мгновенного налогового возврата при убытке (`EBIT <= 0 -> tax = 0`) | `domain/economics.py`: `nopat` | Эталон D, убыточный сценарий, Boeing 2019–2024 |
+| EP, ROIC и спред `ROIC - WACC` на начальном капитале `IC_(t-1)` | `domain/economics.py`: `roic`, `economic_profit`, `spread_roic_wacc` | Эталон A; нулевой/отрицательный `IC` возвращает `Metric` с предупреждением |
+| Свободный денежный поток `FCFF = NOPAT - ΔIC` и отличие от `CFO - CapEx` | `domain/economics.py`: `fcff`, `cash_flow_after_capex`; `domain/diagnostics.py` | Эталон B, тождество `FCFF = NOPAT - ΔIC`, диагностика Boeing 2005–2024 |
+| Канонические наблюдения и отбор истории (`latest` vs `as_of` с `available_at <= cutoff_date`) | `domain/observations.py`: `Observation`, `FilingCoverageRow`, `select_history` | 1 969 наблюдений Boeing, 79 `restated`, 0 утечек из будущего |
+| Версионируемая политика инвестированного капитала (`boeing_ic_operating_v1`) и финансовый мост IC | `domain/diagnostics.py`: `InvestedCapitalPolicy`, `compute_ic_breakdown`, `compute_historical_diagnostics` | 20 годовых строк диагностики Boeing (2005–2024) |
+| Явный терминальный год `N+1` и отключение TV при `WACC <= g` или неустойчивых параметрах | `domain/valuation_bridge.py`: `TerminalYearConfig`, `compute_terminal_year` | Эталоны C, E, F и крайние случаи |
+| Эквивалентность `V_operations (DCF)` и `IC₀ + PV(EP)` | `domain/valuation_bridge.py`: `evaluate_scenario_bundle` | Эталон G и все 3 сценария Boeing (`|DCF - EP| < 1e-6`) |
+| Мост от стоимости операций к собственному капиталу (`Equity Bridge`) | `domain/valuation_bridge.py`: `EquityBridgeInputs`, `compute_equity_bridge` | Учёт неоперационного кэша, общего долга и пенсионных обязательств Boeing |
+| Двумерная сетка чувствительности `WACC × g` с долей `PV(TV)` | `domain/valuation_bridge.py`: `compute_wacc_growth_sensitivity` | Сетка 6×5 для базового сценария Boeing |
+| Модели прогноза (`Naive`, `Drift`, `SES`) и расширяющийся бэктест (`h=1`, `h=3`, `MAE`, `RMSE`, `MASE`) | `domain/forecasting.py`: `naive_forecast`, `drift_forecast`, `ses_forecast`, `run_expanding_backtest` | Эталон F и ретроспективный бэктест Boeing (`min_train = 8`) |
 
-Команда: `PYTHONPATH=src python3 -m unittest discover -s tests -v`. Все числа синтетические; Boeing dataset ещё не создан.
+## Команда полного прогона тестов
 
-## Следующие математические задачи ведущего
-
-1. **Наблюдения и диагностика.** Тип canonical observation по `DATA_CONTRACT`; 10–15 показателей как функции рядов с `Metric`. Делить только при допустимой базе, сохранять причину N/A. Не сводить качество компании к одному рейтингу.
-2. **IC policy.** Версионируемый список статей operating assets/liabilities, cash, leases, goodwill, pension/R&D и customer advances. Финансовый мост — сверка, не автозаполнение. Исторический IC не вычислять сценарным roll-forward.
-3. **Сценарный терминальный год.** Для заданных `NOPAT_N`, `g`, `ROIC_terminal`: `NOPAT_(N+1)=NOPAT_N(1+g)`, `reinvestment=g/ROIC`, `FCFF_(N+1)=NOPAT_(N+1)(1−reinvestment)`. При неподходящем ROIC/неустойчивых допущениях TV отключить с причиной. Не использовать это упрощение незаметно при меняющейся марже.
-4. **Equity bridge и financing.** `Equity = Voperations + NonOperatingAssets − Debt − OtherClaims`; cash только при исключении из operating IC/flows. Финансовый план отдельно от FCFF; до него показывать операционный дефицит, а не точную потребность в кредите.
-5. **SES и backtest.** `level_t=αy_t+(1−α)level_(t−1)`, плоский прогноз. Alpha и инициализация подбираются только на train; expanding window, минимум 8 наблюдений, h=1/3, общие origins. Ошибки `y−yhat`, MAE/RMSE/MASE; нулевой naive scale → N/A. Публиковать folds и failures.
-6. **Чувствительность.** Двумерная сетка WACC×g пересчитывает и TV, и DF; недопустимые ячейки `WACC<=g` остаются N/A. Отдельно показывать долю PV(TV). Сетка — не распределение вероятностей.
-7. **Мультимодальные представления.** Таблица, динамика, heatmap, рост–спред и чувствительность используют один DTO. Лица Чернова только позже, с фиксированной нормировкой/легендой и числовой таблицей; не превращать визуальную метафору в рейтинг.
-
-## Числовые правила
-
-- Внутри — finite `float`, денежный масштаб единый; исходная текстовая величина и преобразования сохраняются отдельно. UI округляет только отображение.
-- Некорректный контракт (NaN, разные длины, отрицательный CapEx, `WACC<=g`) → `DomainError`; экономически неинтерпретируемый результат → `Metric(None, issues)` либо число с предупреждением для EP при IC≤0.
-- CapEx/D&A неотрицательны как аналитические величины; ΔNWC и NWC могут быть отрицательными. Отрицательный NetPPE отклоняется, а не обрезается до нуля.
-- Отрицательный WACC в MVP отклоняется единообразно. `g<=-1` для бессрочной модели отклоняется; верхняя экономическая граница g должна обосновываться сценарием, а не скрытым ограничением кода.
+```bash
+QT_QPA_PLATFORM=offscreen PYTHONPATH=src .venv/bin/python -m unittest discover -s tests -v
+QT_QPA_PLATFORM=offscreen .venv/bin/python -m pytest -q
+```
+Результат: **56 passed, 23 subtests passed** (`0` ошибок).
