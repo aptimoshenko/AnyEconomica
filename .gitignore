@@ -52,11 +52,10 @@ user_projects/
 !/Dockerfile
 !/.gitignore
 
-/AGENTS.md
-/.opencode.jsonc
-/opencode.json
-/Dockerfile
-/START_PROMPT.md
-/docs/orchestration/*
-/logs*
-/screenshots
+AGENTS.md
+.opencode.jsonc
+opencode.jsonc
+START_PROMPT.md
+docs/orchestration/
+/logs/
+/screenshots/
