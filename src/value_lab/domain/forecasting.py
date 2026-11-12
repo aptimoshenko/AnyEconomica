@@ -247,15 +247,16 @@ def run_expanding_backtest(
             continue
         cutoff = origin_obs.available_at
 
-        if history_mode == "as_of":
-            avail_map = select_history(observations, mode="as_of", cutoff_date=cutoff)
-        else:
-            avail_map = latest_map
+        # Revised-history experiments may only use revisions already known then.
+        avail_map = select_history(observations, mode=history_mode, cutoff_date=cutoff)
 
         train_yrs = sorted(fy for (m_id, fy), o in avail_map.items() if m_id == metric_id and fy <= origin_yr and o.value is not None)
         if len(train_yrs) < min_train_size:
             n_failed += 1
             continue
+        if any(b != a + 1 for a, b in zip(train_yrs, train_yrs[1:])):
+            n_failed += 1
+            continue  # Do not compress missing years into adjacent annual points.
 
         target_obs = initial_map.get((metric_id, target_yr)) if history_mode == "as_of" else latest_map.get((metric_id, target_yr))
         if target_obs is None or target_obs.value is None:
@@ -303,7 +304,7 @@ def run_expanding_backtest(
         if scaled_errs and len(scaled_errs) == len(actuals_list):
             mase_metric = Metric(sum(scaled_errs) / len(scaled_errs))
         else:
-            mase_metric = base_m.mase
+            mase_metric = Metric(None, (Issue("undefined_fold_naive_scale", "MASE не определён: хотя бы в одном обучающем окне нулевой масштаб наивной ошибки."),))
         return ForecastErrorMetrics(
             mae=base_m.mae,
             rmse=base_m.rmse,

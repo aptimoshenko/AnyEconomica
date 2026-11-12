@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-11",
+  "scope": "First visual workspace slice; not complete scenario/backtest UX redesign",
+  "python": "3.11.2",
+  "qt": "6.8.3",
+  "base_commit": "e400336",
+  "code_version_evidence": "input_versions.json includes exact UI source hashes from dirty working tree",
+  "runtime": {
+    "platform": "Debian 12 x86_64, Qt offscreen",
+    "system_install_performed": false,
+    "local_sysroot": ".cache/qt-runtime/sysroot",
+    "LD_LIBRARY_PATH": "/workspace/.cache/qt-runtime/sysroot/lib/x86_64-linux-gnu:/workspace/.cache/qt-runtime/sysroot/usr/lib/x86_64-linux-gnu",
+    "FONTCONFIG_FILE": "/workspace/.cache/qt-runtime/fonts.conf",
+    "QT_QPA_PLATFORM": "offscreen",
+    "package_versions": "runtime_packages.txt"
+  },
+  "checks": [
+    {"command": "PYTHONPATH=src .venv/bin/python -m pytest -q", "environment": "runtime above", "exit_code": 0, "result": "98 passed, 53 subtests passed", "log": "pytest.log"},
+    {"command": "python3 scripts/verify_bundle.py", "exit_code": 0, "result": "Checked 232 immutable source files; errors: 0"},
+    {"command": "git diff --check", "exit_code": 0},
+    {"command": ".venv/bin/python -m pip check", "exit_code": 0, "result": "No broken requirements found"},
+    {"command": "PYTHONPATH=src .venv/bin/python scripts/capture_ui_screenshots.py", "environment": "runtime above", "exit_code": 0, "result": "8 workspace/inspector PNGs plus clean chart PNG; 460 raw chart points for 23 metrics", "log": "screenshots.log"},
+    {"command": "PYTHONPATH=src .venv/bin/python -m value_lab --project experiments/003_full_pipeline/boeing_2005_2024.valuelab.json --smoke", "environment": "runtime above", "exit_code": 0, "log": "source_smoke.log"},
+    {"command": ".venv/bin/python -m PyInstaller --noconfirm --onedir --windowed --name value-lab-visual --paths src --workpath .cache/visual-build --distpath .cache/visual-dist --specpath .cache/visual-build src/value_lab/__main__.py", "environment": "runtime library paths; PYINSTALLER_CONFIG_DIR=.cache/pyinstaller", "exit_code": 0, "log": "pyinstaller_build.log"},
+    {"command": "value-lab-visual --project ABS_PROJECT_PATH --smoke", "environment": "initial binary, empty working directory, no PYTHONPATH or LD_LIBRARY_PATH", "exit_code": 1, "result": "System libGL.so.1 absent; not a standalone OS distribution", "log": "binary_smoke.log"},
+    {"command": "value-lab-visual --project ABS_PROJECT_PATH --smoke", "environment": "final binary, .cache/visual-smoke working directory, PYTHONPATH unset, runtime library/font paths above", "exit_code": 0, "log": "binary_smoke_with_runtime.log"}
+  ],
+  "visual_review": {
+    "reviewed": ["overview", "revenue/profit", "1024px layout", "value creation", "floating and docked source", "scenario details", "clean chart export"],
+    "corrected": ["deferred-deletion widget overlap", "compact chart height/clipping", "unreadably narrow source dock"],
+    "screenshots": "screenshots/",
+    "numeric_inputs": "chart_values.csv"
+  },
+  "failed_attempts_preserved_in_notes": [
+    "Local sysroot initially omitted /lib library path needed by dbus",
+    "Intermediate local-agent palette used nonexistent LinkHover enum; fixed before acceptance",
+    "Leading-agent PNG exporter initially hit render overload exception and unclosed painter segmentation fault; QPoint plus finally painter.end fixed it"
+  ],
+  "limitations": [
+    "Actual desktop display, HiDPI and user acceptance not tested",
+    "Light theme only",
+    "Scenario constructor and forecast/error visualization remain next iteration",
+    "Legacy specialized matplotlib charts and report bundle styling retained",
+    "No pan/zoom in native chart v1",
+    "Linux binary still requires graphics system runtime; Windows/macOS not tested"
+  ]
+}

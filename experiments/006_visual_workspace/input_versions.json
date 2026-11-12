@@ -1,0 +1,17 @@
+{
+  "project_path": "experiments/003_full_pipeline/boeing_2005_2024.valuelab.json",
+  "project_sha256": "6f8a196dc6d9581767b630fb8429bebfaeea1448c2f324f248a54dccde592b0e",
+  "history_mode": "latest",
+  "wacc": 0.09,
+  "tax_rate": 0.21,
+  "ui_sha256": {
+    "src/value_lab/ui/__init__.py": "ad5dd604f1b0f96f574b9d5b5226045799ff1dc605b691e940ca423da255344a",
+    "src/value_lab/ui/analysis_model.py": "265b4fef7483559dbc800287bedcbd0a999ecf5c8416970d8d08f2f52c462fe0",
+    "src/value_lab/ui/app.py": "15a76c0a6ab80a08b89a278f33c7b2144ca2e5eaf9af72fe15dda529f24c2909",
+    "src/value_lab/ui/financial_analysis.py": "6a4428e2bd1612b660885f1fe2ab9c5add7a294a5f965535f65d269130c3ba2e",
+    "src/value_lab/ui/main_window.py": "504a1b0c67a4c084965ce8d8acc1232bacb62c69c307624ecc2553859476fe83",
+    "src/value_lab/ui/theme.py": "b20b533b39fe7ec089bfd6d8d78415cb5113e80ec98f80c91fead11cfb3f9c16",
+    "src/value_lab/ui/trend_chart.py": "8a8a8ff6de18ea2410419606ed6e7acb0afea7da850ff5ac34d20ef54584163a"
+  },
+  "note": "chart_values uses raw ratio values; percent display multiplies by 100"
+}

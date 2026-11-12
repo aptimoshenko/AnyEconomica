@@ -1,0 +1,171 @@
+62 INFO: PyInstaller: 6.22.3, contrib hooks: 2026.9
+62 INFO: Python: 3.11.2
+64 INFO: Platform: Linux-7.0.14-linuxkit-x86_64-with-glibc2.36
+64 INFO: Python environment: /workspace/.venv
+65 INFO: wrote .cache/visual-build/value-lab-visual.spec
+66 INFO: Module search paths (PYTHONPATH):
+['/workspace',
+ '/usr/lib/python311.zip',
+ '/usr/lib/python3.11',
+ '/usr/lib/python3.11/lib-dynload',
+ '/workspace/.venv/lib/python3.11/site-packages',
+ '/workspace/src',
+ '/workspace/src']
+352 INFO: checking Analysis
+359 INFO: Building because /workspace/src/value_lab/ui/main_window.py changed
+359 INFO: Looking for Python shared library...
+371 INFO: Using Python shared library: /workspace/.cache/qt-runtime/sysroot/usr/lib/x86_64-linux-gnu/libpython3.11.so.1.0
+372 INFO: Running Analysis Analysis-00.toc
+373 INFO: Target bytecode optimization level: 0
+373 INFO: Initializing module dependency graph...
+373 INFO: Initializing module graph hook caches...
+386 INFO: Analyzing modules for base_library.zip ...
+815 INFO: Processing standard module hook 'hook-heapq.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+853 INFO: Processing standard module hook 'hook-encodings.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+1698 INFO: Processing standard module hook 'hook-math.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+1920 INFO: Processing standard module hook 'hook-pickle.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+2724 INFO: Caching module dependency graph...
+2759 INFO: Analyzing /workspace/src/value_lab/__main__.py
+2766 INFO: Processing standard module hook 'hook-PySide6.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+2853 INFO: Processing standard module hook 'hook-shiboken6.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+2927 INFO: Processing standard module hook 'hook-PySide6.QtNetwork.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+3459 INFO: Processing standard module hook 'hook-PySide6.QtCore.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+3943 INFO: Processing standard module hook 'hook-PySide6.QtGui.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5416 INFO: Processing standard module hook 'hook-PySide6.QtWidgets.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5646 INFO: Processing standard module hook 'hook-matplotlib.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+5905 INFO: Processing pre-safe-import-module hook 'hook-packaging.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+5906 INFO: SetuptoolsInfo: initializing cached setuptools info...
+6130 INFO: Processing pre-safe-import-module hook 'hook-typing_extensions.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+6156 INFO: Processing standard module hook 'hook-difflib.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6202 INFO: Processing standard module hook 'hook-numpy.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6659 INFO: Processing standard module hook 'hook-multiprocessing.util.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6736 INFO: Processing standard module hook 'hook-xml.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+6912 INFO: Processing standard module hook 'hook-_ctypes.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+7334 INFO: Processing standard module hook 'hook-sysconfig.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+7371 INFO: Processing standard module hook 'hook-platform.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+7599 INFO: Processing standard module hook 'hook-webbrowser.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+8549 INFO: Processing standard module hook 'hook-matplotlib.backend_bases.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+8616 INFO: Processing standard module hook 'hook-PIL.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+8659 INFO: Processing standard module hook 'hook-PIL.Image.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+8869 INFO: Processing standard module hook 'hook-xml.etree.cElementTree.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+8942 INFO: Processing standard module hook 'hook-PIL.ImageFilter.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+9676 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+9716 INFO: Processing standard module hook 'hook-matplotlib.pyplot.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+9916 INFO: Processing standard module hook 'hook-matplotlib.figure.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+10530 INFO: Processing standard module hook 'hook-dateutil.py' from '/workspace/.venv/lib/python3.11/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+10554 INFO: Processing standard module hook 'hook-zoneinfo.py' from '/workspace/.venv/lib/python3.11/site-packages/_pyinstaller_hooks_contrib/stdhooks'
+11788 INFO: Processing pre-safe-import-module hook 'hook-gi.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_safe_import_module'
+11826 INFO: Processing standard module hook 'hook-matplotlib.backends.backend_qtagg.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+11828 INFO: Processing standard module hook 'hook-matplotlib.backends.qt_compat.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+11828 INFO: hook-matplotlib.backends.qt_compat: selected 'PySide6' as Qt bindings because hook for 'PySide6' has been run before.
+11831 INFO: Processing standard module hook 'hook-PySide6.QtSvg.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+12174 INFO: Processing module hooks (post-graph stage)...
+12307 INFO: Processing standard module hook 'hook-PIL.SpiderImagePlugin.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+12327 INFO: Processing standard module hook 'hook-matplotlib.backends.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+12328 INFO: Matplotlib backend selection method: automatic discovery of used backends
+12348 INFO: Discovered Matplotlib backend(s) via `matplotlib.use()` call in module 'value_lab.application.exporters': ['Agg']
+12348 INFO: The following Matplotlib backends were discovered by scanning for `matplotlib.use()` calls: ['Agg']. If your backend of choice is not in this list, either add a `matplotlib.use()` call to your code, or configure the backend collection via hook options (see: https://pyinstaller.org/en/stable/hooks-config.html#matplotlib-hooks).
+12616 INFO: Selected matplotlib backends: ['Agg']
+12616 INFO: Extra dists for selected matplotlib backends: []
+12632 INFO: Processing standard module hook 'hook-PySide6.QtDBus.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+12749 INFO: Performing binary vs. data reclassification (351 entries)
+12955 INFO: Looking for ctypes DLLs
+12986 WARNING: Library user32 required via ctypes not found
+13025 INFO: Analyzing run-time hooks ...
+13029 INFO: Including run-time hook 'pyi_rth_inspect.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+13031 INFO: Including run-time hook 'pyi_rth_pkgutil.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+13032 INFO: Including run-time hook 'pyi_rth_multiprocessing.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+13034 INFO: Including run-time hook 'pyi_rth_mplconfig.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+13034 INFO: Processing pre-find-module-path hook 'hook-_pyi_rth_utils.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/pre_find_module_path'
+13036 INFO: Processing standard module hook 'hook-_pyi_rth_utils.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks'
+13037 INFO: Including run-time hook 'pyi_rth_pyside6.py' from '/workspace/.venv/lib/python3.11/site-packages/PyInstaller/hooks/rthooks'
+13051 INFO: Creating base_library.zip...
+13092 INFO: Looking for dynamic libraries
+15173 WARNING: Library not found: could not resolve 'libX11-xcb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/egldeviceintegrations/libqeglfs-x11-integration.so'.
+15173 WARNING: Library not found: could not resolve 'libxcb-shape.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15173 WARNING: Library not found: could not resolve 'libxcb-render.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15173 WARNING: Library not found: could not resolve 'libxcb-render-util.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15173 WARNING: Library not found: could not resolve 'libxcb-shm.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15173 WARNING: Library not found: could not resolve 'libxcb-xfixes.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15173 WARNING: Library not found: could not resolve 'libxcb-image.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libxcb-sync.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libxcb-keysyms.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libX11-xcb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libxcb-icccm.so.4', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libxcb-cursor.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libxkbcommon-x11.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15174 WARNING: Library not found: could not resolve 'libxcb-randr.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-xkb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-egl-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-shape.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-render.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-render-util.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-shm.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-xfixes.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-image.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-sync.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-keysyms.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libX11-xcb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15175 WARNING: Library not found: could not resolve 'libxcb-glx.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15176 WARNING: Library not found: could not resolve 'libxcb-icccm.so.4', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15176 WARNING: Library not found: could not resolve 'libxcb-cursor.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15176 WARNING: Library not found: could not resolve 'libxkbcommon-x11.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15176 WARNING: Library not found: could not resolve 'libxcb-randr.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15176 WARNING: Library not found: could not resolve 'libxcb-xkb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/xcbglintegrations/libqxcb-glx-integration.so'.
+15176 WARNING: Library not found: could not resolve 'libatk-1.0.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15176 WARNING: Library not found: could not resolve 'libgtk-3.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15176 WARNING: Library not found: could not resolve 'libcairo-gobject.so.2', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15177 WARNING: Library not found: could not resolve 'libpangocairo-1.0.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15177 WARNING: Library not found: could not resolve 'libgdk-3.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15177 WARNING: Library not found: could not resolve 'libcairo.so.2', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15177 WARNING: Library not found: could not resolve 'libgdk_pixbuf-2.0.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15177 WARNING: Library not found: could not resolve 'libpango-1.0.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platformthemes/libqgtk3.so'.
+15177 WARNING: Library not found: could not resolve 'libxcb-shape.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15177 WARNING: Library not found: could not resolve 'libxcb-render.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15177 WARNING: Library not found: could not resolve 'libxcb-render-util.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15177 WARNING: Library not found: could not resolve 'libxcb-shm.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-xfixes.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-image.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-sync.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-keysyms.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libX11-xcb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-icccm.so.4', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-cursor.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxkbcommon-x11.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15178 WARNING: Library not found: could not resolve 'libxcb-randr.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15179 WARNING: Library not found: could not resolve 'libxcb-xkb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/plugins/platforms/libqxcb.so'.
+15179 WARNING: Library not found: could not resolve 'libxcb-shape.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15179 WARNING: Library not found: could not resolve 'libxcb-render.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15179 WARNING: Library not found: could not resolve 'libxcb-render-util.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15179 WARNING: Library not found: could not resolve 'libxcb-shm.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15179 WARNING: Library not found: could not resolve 'libxcb-xfixes.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15180 WARNING: Library not found: could not resolve 'libxcb-image.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15180 WARNING: Library not found: could not resolve 'libxcb-sync.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15180 WARNING: Library not found: could not resolve 'libxcb-keysyms.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15180 WARNING: Library not found: could not resolve 'libX11-xcb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15180 WARNING: Library not found: could not resolve 'libxcb-icccm.so.4', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15180 WARNING: Library not found: could not resolve 'libxcb-cursor.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15181 WARNING: Library not found: could not resolve 'libxkbcommon-x11.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15181 WARNING: Library not found: could not resolve 'libxcb-randr.so.0', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15181 WARNING: Library not found: could not resolve 'libxcb-xkb.so.1', dependency of '/workspace/.venv/lib/python3.11/site-packages/PySide6/Qt/lib/libQt6XcbQpa.so.6'.
+15227 INFO: Warnings written to /workspace/.cache/visual-build/value-lab-visual/warn-value-lab-visual.txt
+15270 INFO: Graph cross-reference written to /workspace/.cache/visual-build/value-lab-visual/xref-value-lab-visual.html
+15288 INFO: checking PYZ
+15293 INFO: Building because /workspace/src/value_lab/ui/financial_analysis.py changed
+15293 INFO: Building PYZ (ZlibArchive) /workspace/.cache/visual-build/value-lab-visual/PYZ-00.pyz
+15838 INFO: Building PYZ (ZlibArchive) /workspace/.cache/visual-build/value-lab-visual/PYZ-00.pyz completed successfully.
+15851 INFO: checking PKG
+15852 INFO: Building because /workspace/.cache/visual-build/value-lab-visual/PYZ-00.pyz changed
+15852 INFO: Building PKG (CArchive) value-lab-visual.pkg
+15888 INFO: Building PKG (CArchive) value-lab-visual.pkg completed successfully.
+15889 INFO: Bootloader /workspace/.venv/lib/python3.11/site-packages/PyInstaller/bootloader/Linux-64bit-intel/run
+15889 INFO: checking EXE
+15890 INFO: Rebuilding EXE-00.toc because pkg is more recent
+15890 INFO: Building EXE from EXE-00.toc
+15891 INFO: Copying bootloader EXE to /workspace/.cache/visual-build/value-lab-visual/value-lab-visual
+15892 INFO: Appending PKG archive to custom ELF section in EXE
+15963 INFO: Building EXE from EXE-00.toc completed successfully.
+15966 INFO: checking COLLECT
+15969 INFO: Removing dir /workspace/.cache/visual-dist/value-lab-visual
+16072 INFO: Building COLLECT COLLECT-00.toc
+16939 INFO: Building COLLECT COLLECT-00.toc completed successfully.
+16947 INFO: Build complete! The results are available in: /workspace/.cache/visual-dist

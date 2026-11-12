@@ -1,0 +1,15 @@
+{
+  "date": "2026-11-11",
+  "python": "3.11.2",
+  "base_commit": "e400336",
+  "dependency_policy": "Python >=3.11,<3.14; Qt pins unchanged",
+  "checks": [
+    {"command": "python3 scripts/setup_env.py --check", "exit_code": 0},
+    {"command": "PYTHONPATH=src .venv/bin/python -m pytest -q", "exit_code": 0, "result": "50 passed, 8 skipped, 30 subtests passed"},
+    {"command": "python3 scripts/verify_bundle.py", "exit_code": 0, "result": "232 files; errors: 0"},
+    {"command": "git diff --check", "exit_code": 0},
+    {"command": ".venv/bin/python -m pip check", "exit_code": 0},
+    {"command": "QT_QPA_PLATFORM=offscreen PYTHONPATH=src .venv/bin/python -m value_lab --smoke", "exit_code": 1, "result": "ImportError: libglib-2.0.so.0 missing"}
+  ],
+  "limitations": ["No actual Python 3.14 interpreter available; version rejection mocked in unit tests", "No fresh full dependency install or packaged build in this stage", "User Python version inferred from pip output, not confirmed"]
+}

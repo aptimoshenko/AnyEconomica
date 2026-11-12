@@ -1,0 +1,3 @@
+light_05_navigation_focus_1024x768.png: до ring=238 soft=3731; после ring=0 soft=4016
+evidence: experiments/008_dark_theme/focus_ring_before_after.png 13189 bytes 945x210 sha256=e6910c0856178ed8
+rc=0

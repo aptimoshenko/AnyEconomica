@@ -1,0 +1,27 @@
+mutation applied: временный возврат пунктирного кольца focus_ring
+       self.app.processEvents()
+        self.assertTrue(tree.hasFocus(), "Tab-фокус не вошёл в дерево")
+    
+        def row_counters(target) -> tuple[int, int]:
+            image = tree.viewport().grab().toImage()
+            rect = tree.visualItemRect(target)
+            ring_px = sum(1 for _, _, px in _row_pixels(image, rect) if _pixel_close(px, ring))
+            soft_px = sum(1 for _, _, px in _row_pixels(image, rect) if px == soft)
+            return ring_px, soft_px
+    
+        ring_px, soft_px = row_counters(item)
+>       self.assertEqual(ring_px, 0, "кольцо фокуса рисуется на текущей строке")
+E       AssertionError: 260 != 0 : кольцо фокуса рисуется на текущей строке
+
+tests/test_ui_theme_switch.py:555: AssertionError
+----------------------------- Captured stderr call -----------------------------
+This plugin does not support propagateSizeHints()
+=========================== short test summary info ============================
+SUBFAILED(theme='light') tests/test_ui_theme_switch.py::ThemeSwitchQtTest::test_branch_indent_stays_clean_for_mouse_and_keyboard
+SUBFAILED(theme='dark') tests/test_ui_theme_switch.py::ThemeSwitchQtTest::test_branch_indent_stays_clean_for_mouse_and_keyboard
+SUBFAILED(theme='light') tests/test_ui_theme_switch.py::ThemeSwitchQtTest::test_navigation_tree_focus_has_no_accent_halo
+SUBFAILED(theme='dark') tests/test_ui_theme_switch.py::ThemeSwitchQtTest::test_navigation_tree_focus_has_no_accent_halo
+FAILED tests/test_ui_theme_switch.py::ThemeSwitchQtTest::test_tree_arrow_and_tab_navigation_work_without_ring
+5 failed, 3 passed, 24 deselected in 1.91s
+
+restored: True

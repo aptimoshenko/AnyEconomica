@@ -32,7 +32,10 @@ class EndToEndWorkflowTest(unittest.TestCase):
         self.assertEqual(w.coverage_table.rowCount(), 20)
         self.assertTrue(all(not c.missing_core_metrics for c in st.coverage))
         self.assertTrue(w.save_action.isEnabled() and w.export_action.isEnabled())
-        self.assertEqual(w.tabs.count(), 5)
+        self.assertEqual(w.navigation_tree.topLevelItemCount(), 1)
+        w.navigate("performance")
+        self.assertIs(w.pages.currentWidget(), w.analysis_page)
+        self.assertFalse(hasattr(w, "report_preview"))
         # 2. режимы истории и источник
         for mode in ("as_of", "latest"):
             w.history_mode_combo.setCurrentIndex(w.history_mode_combo.findData(mode))
@@ -49,6 +52,12 @@ class EndToEndWorkflowTest(unittest.TestCase):
         ep_before = ep_2024()
         w.wacc_spin.setValue(8.5)
         w.recalc_button.click()
+        from PySide6.QtTest import QTest
+        import time
+        deadline = time.monotonic() + 15
+        while w.busy and time.monotonic() < deadline:
+            QTest.qWait(20)
+        self.assertFalse(w.busy)
         self.assertAlmostEqual(w.state.wacc, 0.085)
         self.assertNotEqual(ep_before, ep_2024())
         # 4. сценарии
@@ -68,6 +77,7 @@ class EndToEndWorkflowTest(unittest.TestCase):
             ref = [x.dcf.value_operations for x in w.state.scenario_bundles]
             ep_ref = ep_2024()
             w.close()
+            w.deleteLater()  # close() не освобождает C++ окно: не копим мусор до конца прогона
             w2 = MainWindow(on_open=lambda: None)
             w2.open_project_file(p)
             self.assertEqual([x.dcf.value_operations for x in w2.state.scenario_bundles], ref)
@@ -78,6 +88,10 @@ class EndToEndWorkflowTest(unittest.TestCase):
             for f in files.values():
                 self.assertTrue(Path(f).is_file() and Path(f).stat().st_size > 0, f)
             w2.close()
+            w2.deleteLater()
+            from conftest import drain_deferred_deletions
+
+            drain_deferred_deletions(self.app)
 
 
 if __name__ == "__main__":

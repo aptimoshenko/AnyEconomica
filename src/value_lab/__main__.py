@@ -1,4 +1,4 @@
-"""python -m value_lab — запуск оболочки Value Lab."""
+"""python -m value_lab — запуск оболочки Any Economica."""
 import sys
 
 from value_lab.ui.app import run

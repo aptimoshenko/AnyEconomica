@@ -1,0 +1,25 @@
+chart_id,series,x,value,unit
+errors_revenue_1_mae,Ошибка · меньше лучше,0,,USD млн
+errors_revenue_1_mae,Ошибка · меньше лучше,1,,USD млн
+errors_revenue_1_mae,Ошибка · меньше лучше,2,,USD млн
+errors_revenue_3_mae,Ошибка · меньше лучше,0,,USD млн
+errors_revenue_3_mae,Ошибка · меньше лучше,1,,USD млн
+errors_revenue_3_mae,Ошибка · меньше лучше,2,,USD млн
+errors_ebit_1_mae,Ошибка · меньше лучше,0,,USD млн
+errors_ebit_1_mae,Ошибка · меньше лучше,1,,USD млн
+errors_ebit_1_mae,Ошибка · меньше лучше,2,,USD млн
+errors_ebit_3_mae,Ошибка · меньше лучше,0,,USD млн
+errors_ebit_3_mae,Ошибка · меньше лучше,1,,USD млн
+errors_ebit_3_mae,Ошибка · меньше лучше,2,,USD млн
+errors_cfo_1_mae,Ошибка · меньше лучше,0,,USD млн
+errors_cfo_1_mae,Ошибка · меньше лучше,1,,USD млн
+errors_cfo_1_mae,Ошибка · меньше лучше,2,,USD млн
+errors_cfo_3_mae,Ошибка · меньше лучше,0,,USD млн
+errors_cfo_3_mae,Ошибка · меньше лучше,1,,USD млн
+errors_cfo_3_mae,Ошибка · меньше лучше,2,,USD млн
+errors_capex_1_mae,Ошибка · меньше лучше,0,,USD млн
+errors_capex_1_mae,Ошибка · меньше лучше,1,,USD млн
+errors_capex_1_mae,Ошибка · меньше лучше,2,,USD млн
+errors_capex_3_mae,Ошибка · меньше лучше,0,,USD млн
+errors_capex_3_mae,Ошибка · меньше лучше,1,,USD млн
+errors_capex_3_mae,Ошибка · меньше лучше,2,,USD млн

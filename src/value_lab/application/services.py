@@ -1,8 +1,10 @@
-"""Прикладные сервисы Value Lab: сборка рабочего состояния проекта, пересчёт сценариев, сохранение и загрузка."""
+"""Прикладные сервисы Any Economica: сборка рабочего состояния проекта, пересчёт сценариев, сохранение и загрузка."""
 
 from __future__ import annotations
 
 import uuid
+from dataclasses import asdict, replace
+from value_lab import __version__
 from collections.abc import Mapping, Sequence
 from pathlib import Path
 from typing import Any
@@ -16,6 +18,9 @@ from value_lab.domain import (
     ScenarioBase,
     ScenarioValuationBundle,
     SensitivityGridResult,
+    Metric,
+    Issue,
+    DomainError,
     YearlyDiagnosticRow,
     compute_historical_diagnostics,
     compute_wacc_growth_sensitivity,
@@ -156,25 +161,20 @@ def _extract_scenario_base_and_bridge(
     row_map = {r.fiscal_year: r for r in diagnostics}
     base_row = row_map.get(base_year) or (diagnostics[-1] if diagnostics else None)
     if base_row is None:
-        return (
-            ScenarioBase(revenue=66517.0, invested_capital=25000.0, net_ppe=11412.0, nwc=3000.0),
-            EquityBridgeInputs(),
-        )
+        raise DomainError("Нет доступного базового года для сценария; финансовые значения не подставлялись.")
 
     fy = base_row.fiscal_year
-    rev = base_row.revenue.value if (base_row.revenue.value is not None and base_row.revenue.value > 0) else 66517.0
-    ppe = base_row.ic_breakdown.ppe_net.value if (base_row.ic_breakdown.ppe_net.value is not None and base_row.ic_breakdown.ppe_net.value >= 0) else 11412.0
-    nwc = base_row.net_working_capital.value if base_row.net_working_capital.value is not None else 0.0
-    ic_val = base_row.invested_capital_end.value if base_row.invested_capital_end.value is not None else (ppe + nwc)
-    # Если из-за гигантских авансов клиентов фактический IC в базовом году отрицательный,
-    # в сценарной модели сохраняем фактическую базу, а при необходимости положительной базы для ROIC
-    # используем прозрачную положительную базу производственных активов (PP&E + Goodwill + Intangibles + рабочий оборот),
-    # чтобы сценарный ROIC и спред были интерпретируемы
-    gw_intang = base_row.ic_breakdown.goodwill_and_intangibles.value or 0.0
-    effective_ic = ic_val if ic_val > 0 else max(ppe + gw_intang, 1000.0)
+    rev = base_row.revenue.value
+    ppe = base_row.ic_breakdown.ppe_net.value
+    nwc = base_row.net_working_capital.value
+    ic_val = base_row.invested_capital_end.value
+    required = {"Выручка": rev, "Net PPE": ppe, "NWC": nwc, "IC": ic_val, "Денежные средства": base_row.cash_and_st_investments.value, "Долг": base_row.total_debt.value}
+    missing = [name for name, value in required.items() if value is None]
+    if missing:
+        raise DomainError("Недостаточно данных базового года: " + ", ".join(missing) + ". Пропуски не заменяются нулями.")
 
-    cash_non_op = max(0.0, base_row.cash_and_st_investments.value or 0.0)
-    debt_total = max(0.0, base_row.total_debt.value or 0.0)
+    cash_non_op = base_row.cash_and_st_investments.value
+    debt_total = base_row.total_debt.value
     pen_obs = selected_obs.get(("pension_liability", fy))
     ret_obs = selected_obs.get(("retiree_health_care", fy))
     pen_claims = max(0.0, (pen_obs.value if pen_obs and pen_obs.value else 0.0) + (ret_obs.value if ret_obs and ret_obs.value else 0.0))
@@ -183,7 +183,7 @@ def _extract_scenario_base_and_bridge(
     nci_val = max(0.0, nci_obs.value if (nci_obs and nci_obs.value) else 0.0)
 
     return (
-        ScenarioBase(revenue=rev, invested_capital=effective_ic, net_ppe=ppe, nwc=nwc),
+        ScenarioBase(revenue=rev, invested_capital=ic_val, net_ppe=ppe, nwc=nwc),
         EquityBridgeInputs(
             non_operating_cash=cash_non_op,
             other_non_operating_assets=0.0,
@@ -214,8 +214,9 @@ def build_workspace_state(
     scenario_defs: Sequence[ScenarioDefinitionDTO] | None = None,
     analyst_comment: str = "",
     mapping_version: str = "boeing_10k_v1",
-    code_version: str = "0.2.0",
+    code_version: str = __version__,
     extra_fields: dict[str, Any] | None = None,
+    synthetic: bool = False,
 ) -> ProjectWorkspaceState:
     """Собирает полное неизменяемое состояние рабочего пространства из наблюдений и допущений."""
     obs_tuple = tuple(observations)
@@ -238,11 +239,25 @@ def build_workspace_state(
     base_yr = diag_2005_2024[-1].fiscal_year if diag_2005_2024 else 2024
     assum_tuple = tuple(assumptions) if assumptions is not None else default_boeing_assumptions(wacc=wacc, tax_rate=tax_rate)
     scen_defs = tuple(scenario_defs) if scenario_defs is not None else default_boeing_scenarios(base_year=base_yr, wacc=wacc, tax_rate=tax_rate)
+    if not scen_defs:
+        raise DomainError("Нужен хотя бы один сценарий")
+    if scen_defs:
+        available_years = {r.fiscal_year for r in diag_2005_2024}
+        requested_base = scen_defs[0].base_year
+        if requested_base in available_years:
+            base_yr = requested_base
+        scen_defs = tuple(replace(d, base_year=base_yr) for d in scen_defs)
 
-    scen_base, bridge_inputs = _extract_scenario_base_and_bridge(diag_2005_2024, selected, base_yr, ic_policy)
+    result_extra = dict(extra_fields or {})
+    result_extra.pop("scenario_unavailable_reason", None)
+    try:
+        scen_base, bridge_inputs = _extract_scenario_base_and_bridge(diag_2005_2024, selected, base_yr, ic_policy)
+    except DomainError as exc:
+        scen_base = bridge_inputs = None
+        result_extra["scenario_unavailable_reason"] = str(exc)
 
     bundles: list[ScenarioValuationBundle] = []
-    for s_def in scen_defs:
+    for s_def in scen_defs if scen_base is not None else ():
         bundles.append(
             evaluate_scenario_bundle(
                 scenario_id=s_def.scenario_id,
@@ -265,24 +280,28 @@ def build_workspace_state(
         growth_grid=DEFAULT_GROWTH_GRID,
         terminal_roic=primary_scen.terminal_roic,
         bridge_inputs=bridge_inputs,
-    )
+    ) if scen_base is not None else SensitivityGridResult((), (), ())
+    if not primary_scen.terminal_enabled:
+        unavailable = Metric(None, (Issue("terminal_disabled_by_user", "TV отключена; полная стоимость в сетке недоступна."),))
+        sens_grid = replace(sens_grid, cells=tuple(tuple(replace(cell, value_operations=unavailable, equity_value=unavailable, terminal_value_share=unavailable) for cell in row) for row in sens_grid.cells))
 
     bt_h1: dict[str, HorizonBacktestSummary] = {}
     bt_h3: dict[str, HorizonBacktestSummary] = {}
+    backtest_observations = tuple(o for o in obs_tuple if cutoff_date is None or o.available_at <= cutoff_date)
     for m_id in DEFAULT_BACKTEST_METRICS:
         bt_h1[m_id] = run_expanding_backtest(
-            obs_tuple,
+            backtest_observations,
             metric_id=m_id,
             horizon=1,
             min_train_size=8,
-            history_mode=history_mode,
+            history_mode="as_of",
         )
         bt_h3[m_id] = run_expanding_backtest(
-            obs_tuple,
+            backtest_observations,
             metric_id=m_id,
             horizon=3,
             min_train_size=8,
-            history_mode=history_mode,
+            history_mode="as_of",
         )
 
     return ProjectWorkspaceState(
@@ -310,7 +329,8 @@ def build_workspace_state(
         analyst_comment=analyst_comment,
         mapping_version=mapping_version,
         code_version=code_version,
-        extra_fields=dict(extra_fields) if extra_fields else {},
+        extra_fields=result_extra,
+        synthetic=synthetic,
     )
 
 
@@ -324,7 +344,7 @@ def workspace_to_project_payload(state: ProjectWorkspaceState) -> dict[str, Any]
             "name": state.name,
             "created_at": state.created_at,
             "updated_at": state.updated_at,
-            "synthetic": False,
+            "synthetic": state.synthetic,
             "company": {
                 "company_id": state.company_id,
                 "name": state.company_name,
@@ -341,6 +361,7 @@ def workspace_to_project_payload(state: ProjectWorkspaceState) -> dict[str, Any]
                 "wacc": state.wacc,
                 "tax_rate": state.tax_rate,
                 "ic_policy_id": state.ic_policy.policy_id,
+                "ic_policy": asdict(state.ic_policy),
             },
             "provenance": {
                 "mapping_version": state.mapping_version,
@@ -374,6 +395,12 @@ def workspace_from_project_payload(payload: Mapping[str, Any]) -> ProjectWorkspa
     comp = payload.get("company") or {}
     settings = payload.get("settings") or {}
     prov = payload.get("provenance") or {}
+    if prov.get("code_version") and prov["code_version"] != __version__:
+        extra.setdefault("origin_code_version", prov["code_version"])
+    policy_values = settings.get("ic_policy")
+    policy = InvestedCapitalPolicy(**policy_values) if policy_values else InvestedCapitalPolicy()
+    if not policy_values and settings.get("ic_policy_id", policy.policy_id) != policy.policy_id:
+        raise ValueError("Неизвестная политика IC без определения; нельзя молча применить политику по умолчанию")
 
     obs_list = [Observation.from_dict(item) for item in payload.get("observations", [])]
     cov_list: list[FilingCoverageRow] = []
@@ -425,8 +452,10 @@ def workspace_from_project_payload(payload: Mapping[str, Any]) -> ProjectWorkspa
         scenario_defs=scen_list if scen_list else None,
         analyst_comment=str(payload.get("analyst_comment", "")),
         mapping_version=str(prov.get("mapping_version") or "boeing_10k_v1"),
-        code_version=str(prov.get("code_version") or "0.2.0"),
+        code_version=__version__,
         extra_fields=extra,
+        synthetic=bool(payload.get("synthetic", False)),
+        ic_policy=policy,
     )
 
 

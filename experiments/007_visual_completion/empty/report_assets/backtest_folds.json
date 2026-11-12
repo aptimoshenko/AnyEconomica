@@ -1,0 +1,870 @@
+{
+  "h1": {
+    "revenue": {
+      "metric_id": "revenue",
+      "horizon": 1,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя revenue доступно 0 лет, требуется минимум 9."
+        }
+      ]
+    },
+    "ebit": {
+      "metric_id": "ebit",
+      "horizon": 1,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя ebit доступно 0 лет, требуется минимум 9."
+        }
+      ]
+    },
+    "cfo": {
+      "metric_id": "cfo",
+      "horizon": 1,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя cfo доступно 0 лет, требуется минимум 9."
+        }
+      ]
+    },
+    "capex": {
+      "metric_id": "capex",
+      "horizon": 1,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя capex доступно 0 лет, требуется минимум 9."
+        }
+      ]
+    }
+  },
+  "h3": {
+    "revenue": {
+      "metric_id": "revenue",
+      "horizon": 3,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя revenue доступно 0 лет, требуется минимум 11."
+        }
+      ]
+    },
+    "ebit": {
+      "metric_id": "ebit",
+      "horizon": 3,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя ebit доступно 0 лет, требуется минимум 11."
+        }
+      ]
+    },
+    "cfo": {
+      "metric_id": "cfo",
+      "horizon": 3,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя cfo доступно 0 лет, требуется минимум 11."
+        }
+      ]
+    },
+    "capex": {
+      "metric_id": "capex",
+      "horizon": 3,
+      "min_train_size": 8,
+      "history_mode": "as_of",
+      "folds": [],
+      "model_metrics": {
+        "naive": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "drift": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        },
+        "ses": {
+          "mae": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "rmse": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "mase": {
+            "value": null,
+            "issues": [
+              {
+                "code": "no_evaluated_folds",
+                "message": "Нет доступных проверочных точек (folds) для оценки точности."
+              }
+            ]
+          },
+          "n_evaluated": 0,
+          "n_failed": 0
+        }
+      },
+      "issues": [
+        {
+          "code": "insufficient_history_for_backtest",
+          "message": "Для показателя capex доступно 0 лет, требуется минимум 11."
+        }
+      ]
+    }
+  }
+}

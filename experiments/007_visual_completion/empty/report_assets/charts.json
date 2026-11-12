@@ -1,0 +1,1398 @@
+[
+  {
+    "chart_id": "history_revenue",
+    "title": "Выручка",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Выручка",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_revenue_growth",
+    "title": "Рост выручки",
+    "unit": "%",
+    "kind": "percent",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Рост выручки",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Выручка / выручка предыдущего года − 1. При неположительной базе — N/A."
+  },
+  {
+    "chart_id": "history_ebit",
+    "title": "Операционная прибыль · EBIT",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Операционная прибыль · EBIT",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_operating_margin",
+    "title": "Операционная маржа",
+    "unit": "%",
+    "kind": "percent",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Операционная маржа",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "EBIT / выручка."
+  },
+  {
+    "chart_id": "history_net_income",
+    "title": "Чистая прибыль",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Чистая прибыль",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_net_margin",
+    "title": "Чистая маржа",
+    "unit": "%",
+    "kind": "percent",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Чистая маржа",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Чистая прибыль / выручка."
+  },
+  {
+    "chart_id": "history_nopat",
+    "title": "Операционная прибыль после налога · NOPAT",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Операционная прибыль после налога · NOPAT",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "EBIT минус текущий операционный налог. Налоговая ставка — допущение; немедленный возврат при убытке не моделируется."
+  },
+  {
+    "chart_id": "history_current_ratio",
+    "title": "Текущая ликвидность",
+    "unit": "×",
+    "kind": "ratio",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Текущая ликвидность",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Оборотные активы / краткосрочные обязательства. Универсальный порог «хорошо» не задан."
+  },
+  {
+    "chart_id": "history_cash_and_st_investments",
+    "title": "Деньги и краткосрочные вложения",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Деньги и краткосрочные вложения",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_total_debt",
+    "title": "Общий долг",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Общий долг",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_net_debt",
+    "title": "Чистый долг",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Чистый долг",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_cfo",
+    "title": "Операционный денежный поток · CFO",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Операционный денежный поток · CFO",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": ""
+  },
+  {
+    "chart_id": "history_capex",
+    "title": "Капитальные вложения · CapEx",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Капитальные вложения · CapEx",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Положительная величина инвестиций. Рост сам по себе не означает улучшение или ухудшение."
+  },
+  {
+    "chart_id": "history_cash_flow_after_capex",
+    "title": "Денежный поток после CapEx",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Денежный поток после CapEx",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "CFO − CapEx. Это не автоматически FCFF."
+  },
+  {
+    "chart_id": "history_fcff_historical",
+    "title": "FCFF · аналитическая оценка",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "FCFF · аналитическая оценка",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "NOPAT − изменение операционного инвестированного капитала. Применимость зависит от политики IC; это не строка отчётности. Начальные остатки относятся к предыдущему году."
+  },
+  {
+    "chart_id": "history_net_working_capital",
+    "title": "Оборотный капитал · NWC",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Оборотный капитал · NWC",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Состав определяется политикой операционного капитала; отрицательное значение не является автоматически ошибкой."
+  },
+  {
+    "chart_id": "history_invested_capital_begin",
+    "title": "Инвестированный капитал · начало года",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Инвестированный капитал · начало года",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Операционный IC предыдущего года. Для первого года без начального остатка — N/A."
+  },
+  {
+    "chart_id": "history_invested_capital_end",
+    "title": "Инвестированный капитал · конец года",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Инвестированный капитал · конец года",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Операционные активы минус беспроцентные операционные обязательства по выбранной политике IC."
+  },
+  {
+    "chart_id": "history_roic",
+    "title": "Доходность капитала · ROIC",
+    "unit": "%",
+    "kind": "percent",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Доходность капитала · ROIC",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "NOPAT / начальный IC. При IC ≤ 0 обычная интерпретация отключена."
+  },
+  {
+    "chart_id": "history_economic_profit",
+    "title": "Экономическая прибыль · EP",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Экономическая прибыль · EP",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "NOPAT − WACC × начальный IC. WACC — допущение; EP не является полной EVA с фирменными корректировками."
+  },
+  {
+    "chart_id": "history_spread",
+    "title": "Спред · ROIC − WACC",
+    "unit": "%",
+    "kind": "percent",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Спред · ROIC − WACC",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Спред положителен, когда ROIC превышает заданный WACC. При неопределённом ROIC — N/A."
+  },
+  {
+    "chart_id": "history_financing_capital_bridge",
+    "title": "Финансовый мост IC",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Финансовый мост IC",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Диагностический мост капитала по выбранной политике; не независимая оценка стоимости."
+  },
+  {
+    "chart_id": "history_bridge_difference",
+    "title": "Расхождение мостов IC",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Расхождение мостов IC",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Разница операционного IC и финансового моста. Нулевое расхождение — согласованность определений, а не доказательство полной корректности классификации."
+  },
+  {
+    "chart_id": "growth_spread",
+    "title": "Рост выручки × спред ROIC − WACC",
+    "unit": "% / процентные пункты",
+    "kind": "ratio",
+    "chart_type": "scatter",
+    "series": [
+      {
+        "name": "Годы",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Нулевые линии, не средние по отрасли. Координаты: рост выручки, %; спред, п.п. Связь не доказывает причинность."
+  },
+  {
+    "chart_id": "scenarios_revenue",
+    "title": "Сценарии · Выручка",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Нет доступного базового года для сценария; финансовые значения не подставлялись."
+  },
+  {
+    "chart_id": "scenarios_nopat",
+    "title": "Сценарии · NOPAT",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Нет доступного базового года для сценария; финансовые значения не подставлялись."
+  },
+  {
+    "chart_id": "scenarios_fcff",
+    "title": "Сценарии · FCFF",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Нет доступного базового года для сценария; финансовые значения не подставлялись."
+  },
+  {
+    "chart_id": "scenarios_economic_profit",
+    "title": "Сценарии · Экономическая прибыль",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Нет доступного базового года для сценария; финансовые значения не подставлялись."
+  },
+  {
+    "chart_id": "scenarios_invested_capital",
+    "title": "Сценарии · Инвестированный капитал",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Нет доступного базового года для сценария; финансовые значения не подставлялись."
+  },
+  {
+    "chart_id": "forecast_revenue",
+    "title": "Прогноз от исторической базы · Выручка",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Недостаточно доступных наблюдений для прогноза."
+  },
+  {
+    "chart_id": "backtest_revenue_h1_predictions",
+    "title": "Выручка · Факт и ретроспективные прогнозы · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_revenue_h1_errors",
+    "title": "Выручка · Ошибка прогноза · факт − прогноз · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_revenue_1_mae",
+    "title": "Выручка · точность MAE · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "backtest_revenue_h3_predictions",
+    "title": "Выручка · Факт и ретроспективные прогнозы · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_revenue_h3_errors",
+    "title": "Выручка · Ошибка прогноза · факт − прогноз · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_revenue_3_mae",
+    "title": "Выручка · точность MAE · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "forecast_ebit",
+    "title": "Прогноз от исторической базы · Операционная прибыль · EBIT",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Недостаточно доступных наблюдений для прогноза."
+  },
+  {
+    "chart_id": "backtest_ebit_h1_predictions",
+    "title": "Операционная прибыль · EBIT · Факт и ретроспективные прогнозы · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_ebit_h1_errors",
+    "title": "Операционная прибыль · EBIT · Ошибка прогноза · факт − прогноз · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_ebit_1_mae",
+    "title": "Операционная прибыль · EBIT · точность MAE · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "backtest_ebit_h3_predictions",
+    "title": "Операционная прибыль · EBIT · Факт и ретроспективные прогнозы · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_ebit_h3_errors",
+    "title": "Операционная прибыль · EBIT · Ошибка прогноза · факт − прогноз · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_ebit_3_mae",
+    "title": "Операционная прибыль · EBIT · точность MAE · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "forecast_cfo",
+    "title": "Прогноз от исторической базы · Операционный денежный поток · CFO",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Недостаточно доступных наблюдений для прогноза."
+  },
+  {
+    "chart_id": "backtest_cfo_h1_predictions",
+    "title": "Операционный денежный поток · CFO · Факт и ретроспективные прогнозы · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_cfo_h1_errors",
+    "title": "Операционный денежный поток · CFO · Ошибка прогноза · факт − прогноз · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_cfo_1_mae",
+    "title": "Операционный денежный поток · CFO · точность MAE · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "backtest_cfo_h3_predictions",
+    "title": "Операционный денежный поток · CFO · Факт и ретроспективные прогнозы · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_cfo_h3_errors",
+    "title": "Операционный денежный поток · CFO · Ошибка прогноза · факт − прогноз · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_cfo_3_mae",
+    "title": "Операционный денежный поток · CFO · точность MAE · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "forecast_capex",
+    "title": "Прогноз от исторической базы · Капитальные вложения · CapEx",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Недостаточно доступных наблюдений для прогноза."
+  },
+  {
+    "chart_id": "backtest_capex_h1_predictions",
+    "title": "Капитальные вложения · CapEx · Факт и ретроспективные прогнозы · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_capex_h1_errors",
+    "title": "Капитальные вложения · CapEx · Ошибка прогноза · факт − прогноз · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_capex_1_mae",
+    "title": "Капитальные вложения · CapEx · точность MAE · h=1",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  },
+  {
+    "chart_id": "backtest_capex_h3_predictions",
+    "title": "Капитальные вложения · CapEx · Факт и ретроспективные прогнозы · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Факт",
+        "points": [],
+        "color": "#172B4D",
+        "style": "solid"
+      },
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "dash"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dot"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dashdot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "backtest_capex_h3_errors",
+    "title": "Капитальные вложения · CapEx · Ошибка прогноза · факт − прогноз · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "line",
+    "series": [
+      {
+        "name": "Наивная",
+        "points": [],
+        "color": "#2563EB",
+        "style": "solid"
+      },
+      {
+        "name": "Дрейф",
+        "points": [],
+        "color": "#147D64",
+        "style": "dash"
+      },
+      {
+        "name": "Сглаживание SES",
+        "points": [],
+        "color": "#B45309",
+        "style": "dot"
+      }
+    ],
+    "labels": [],
+    "matrix": [],
+    "row_labels": [],
+    "note": "Каждый прогноз построен в своём прошлом окне. Линия прогнозов не является прогнозом из одной даты. Разброс моделей — не доверительный интервал."
+  },
+  {
+    "chart_id": "errors_capex_3_mae",
+    "title": "Капитальные вложения · CapEx · точность MAE · h=3",
+    "unit": "USD млн",
+    "kind": "money",
+    "chart_type": "bar",
+    "series": [
+      {
+        "name": "Ошибка · меньше лучше",
+        "points": [
+          [
+            0,
+            null
+          ],
+          [
+            1,
+            null
+          ],
+          [
+            2,
+            null
+          ]
+        ],
+        "color": "#2563EB",
+        "style": "solid"
+      }
+    ],
+    "labels": [
+      "Наивная",
+      "Дрейф",
+      "Сглаживание SES"
+    ],
+    "matrix": [],
+    "row_labels": [],
+    "note": "MASE сравнивается с масштабом наивной ошибки обучения, а не гарантирует превосходство над baseline на тесте."
+  }
+]

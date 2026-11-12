@@ -6,7 +6,7 @@ import hashlib
 import re
 from collections.abc import Sequence
 from dataclasses import dataclass, replace
-from datetime import datetime
+from datetime import date
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -142,8 +142,23 @@ def _sha256(p: Path) -> str:
 
 
 def _iso(text: str) -> str:
+    # EDGAR exports use English month abbreviations regardless of the user's
+    # LC_TIME. Do not use strptime('%b') or change the process-global locale.
     text = text.replace(".", "").strip()
-    return datetime.strptime(text, "%b %d, %Y").date().isoformat()
+    match = re.fullmatch(r"([A-Za-z]{3})\s+(\d{1,2}),\s*(\d{4})", text)
+    months = {
+        name: number for number, name in enumerate(
+            ("jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"),
+            start=1,
+        )
+    }
+    if match is None or match.group(1).lower() not in months:
+        raise DomainError(f"Неизвестный формат даты EDGAR: {text!r}; ожидается 'Dec 31, 2005'")
+    month, day, year = match.groups()
+    try:
+        return date(int(year), months[month.lower()], int(day)).isoformat()
+    except ValueError as exc:
+        raise DomainError(f"Недопустимая календарная дата EDGAR: {text!r}") from exc
 
 
 def read_meta(book: xlrd.Book) -> tuple[str, str]:

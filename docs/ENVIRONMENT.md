@@ -1,5 +1,52 @@
 # Среда разработки
 
+## Дополнение: завершение визуальной переработки (VL-SA-007/008) — 2026-11-11
+
+- Все прогоны среза выполнены в контейнере Linux x86_64 на `.venv` (CPython 3.11.2,
+  PySide6-Essentials 6.8.3, matplotlib/numpy из `requirements.lock`) с теми же
+  project-local переменными Qt runtime, что и срез 1. Новых Python-зависимостей
+  не добавлено (`pip check` — «No broken requirements found»).
+- Итоговые проверки: pytest 146 passed / 79 subtests (warnings 0);
+  `scripts/validate_visual_completion.py --report --empty-smoke`; source smoke
+  rc=0; PyInstaller `.cache/complete-dist/value-lab-complete` rc=0; бинарный
+  smoke без PYTHONPATH rc=0 **с** `LD_LIBRARY_PATH` sysroot и rc=1
+  `ImportError: libGL.so.1` без него — бинарник не является автономной ОС,
+  Windows/macOS не собирались.
+- `QT_SCALE_FACTOR=1.5` (offscreen) — smoke пройден, переполнения нет;
+  это эмиссия масштабирования Qt, а не проверка реального HiDPI-монитора.
+- `.venv312` на хосте пользователя не проверялась; замеры данного среза
+  относятся к `.venv` (Python 3.11.2). Окружение 3.12 на хосте создаётся
+  `scripts/setup_env.py` (команды README).
+
+## Дополнение: визуальный срез — 2026-11-11
+
+В текущем контейнере CPython 3.11.2/PySide6 6.8.3 Qt запущен без установки
+системных пакетов: Debian `.deb` скачаны через apt с проектными каталогами lists/cache
+и извлечены `dpkg-deb -x` в `.cache/qt-runtime/sysroot`. Это не `apt install`
+и не изменение ОС. Шрифты DejaVu/fontconfig также локальные. Команды проверок:
+
+```bash
+export LD_LIBRARY_PATH="$PWD/.cache/qt-runtime/sysroot/lib/x86_64-linux-gnu:$PWD/.cache/qt-runtime/sysroot/usr/lib/x86_64-linux-gnu"
+export FONTCONFIG_FILE="$PWD/.cache/qt-runtime/fonts.conf"
+export QT_QPA_PLATFORM=offscreen
+PYTHONPATH=src .venv/bin/python -m pytest -q
+PYTHONPATH=src .venv/bin/python scripts/capture_ui_screenshots.py
+PYTHONPATH=src .venv/bin/python -m value_lab --project experiments/003_full_pipeline/boeing_2005_2024.valuelab.json --smoke
+```
+
+Итог: 98 passed, 53 subtests; GUI-тесты не пропущены; source smoke exit 0.
+На обычном рабочем столе пользователя с уже работающим Qt эти project-local
+переменные не нужны. В данном контейнере без sysroot импорт Qt по-прежнему
+зависит от отсутствующих системных библиотек.
+
+PyInstaller создаёт пакет в `.cache/visual-dist/value-lab-visual`. Проверка из
+пустого рабочего каталога без PYTHONPATH и LD_LIBRARY_PATH упала на отсутствии
+`libGL.so.1`: библиотеки видеоподсистемы не стали частью автономной ОС.
+С локальным runtime sysroot бинарный smoke прошёл (exit 0). Это проверка
+упаковки Python-кода, **не доказательство запуска на любой Linux без runtime**.
+Сборка/логи и список версий пакетов фиксируются в `experiments/006_visual_workspace/`.
+Предыдущие записи ниже оставлены как история других сред и не отменяются.
+
 Дата проверки: 2026-11-08. Команды выполнялись из `/workspace`; глобальные пакеты и настройки ОС не изменялись.
 
 ## Фактически обнаружено

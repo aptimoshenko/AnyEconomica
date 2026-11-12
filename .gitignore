@@ -1,5 +1,6 @@
 # Среда и сборки
 .venv/
+.venv312/
 venv/
 __pycache__/
 *.py[cod]
@@ -50,4 +51,3 @@ user_projects/
 # Keep the project environment recipe and shared ignore rules
 !/Dockerfile
 !/.gitignore
-

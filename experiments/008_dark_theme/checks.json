@@ -1,0 +1,199 @@
+{
+  "project": "experiments/003_full_pipeline/boeing_2005_2024.valuelab.json",
+  "project_sha256": "6f8a196dc6d9581767b630fb8429bebfaeea1448c2f324f248a54dccde592b0e",
+  "platform": "offscreen",
+  "viewport": "1024x768",
+  "theme_engine": "value_lab.ui.theme (LIGHT_COLORS/DARK_COLORS)",
+  "screenshots": [
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_01_overview_1024x768.png",
+      "saved": true,
+      "bytes": 95977,
+      "sha256": "ac645082db867221bacc3f7910d661065d9839902d0ab75f1f3c9f552efe58b6",
+      "size": "1024x768",
+      "decoded_size": "1024x768",
+      "nav_branch": {
+        "row": "The Boeing Company",
+        "row_rect_on_shot": [
+          22,
+          33,
+          231,
+          25
+        ],
+        "branch_strip": [
+          6,
+          33,
+          21,
+          57
+        ],
+        "branch_pixels": 400,
+        "branch_foreign_px": 28,
+        "branch_accent_px": 0,
+        "branch_ring_px": 0,
+        "branch_chromatic_px": 0,
+        "branch_arrow_px": 28,
+        "has_children": true,
+        "row_ring_px": 0,
+        "row_soft_px": 5110,
+        "branch_indent_clean": true
+      },
+      "theme": "dark",
+      "route": "overview"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_02_scenarios_1024x768.png",
+      "saved": true,
+      "bytes": 131741,
+      "sha256": "f2dd1f17965947e18188c16b85c74df0a4098527e6510a0290de614c54d4a462",
+      "size": "1024x768",
+      "decoded_size": "1024x768",
+      "nav_branch": {
+        "row": "Моделирование › Конструктор сценариев",
+        "row_rect_on_shot": [
+          54,
+          258,
+          183,
+          25
+        ],
+        "branch_strip": [
+          6,
+          258,
+          53,
+          282
+        ],
+        "branch_pixels": 1200,
+        "branch_foreign_px": 0,
+        "branch_accent_px": 0,
+        "branch_ring_px": 0,
+        "branch_chromatic_px": 0,
+        "branch_arrow_px": 0,
+        "has_children": false,
+        "row_ring_px": 0,
+        "row_soft_px": 3940,
+        "branch_indent_clean": true
+      },
+      "theme": "dark",
+      "route": "scenarios"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_03_forecast_1024x768.png",
+      "saved": true,
+      "bytes": 93083,
+      "sha256": "b7900bad620b9f9d0429c93512d884a74d455d784d6243c96991d70d94c53d5f",
+      "size": "1024x768",
+      "decoded_size": "1024x768",
+      "nav_branch": {
+        "row": "Прогнозирование › Прогноз показателей",
+        "row_rect_on_shot": [
+          54,
+          433,
+          183,
+          25
+        ],
+        "branch_strip": [
+          6,
+          433,
+          53,
+          457
+        ],
+        "branch_pixels": 1200,
+        "branch_foreign_px": 0,
+        "branch_accent_px": 0,
+        "branch_ring_px": 0,
+        "branch_chromatic_px": 0,
+        "branch_arrow_px": 0,
+        "has_children": false,
+        "row_ring_px": 0,
+        "row_soft_px": 3923,
+        "branch_indent_clean": true
+      },
+      "theme": "dark",
+      "route": "forecast_view"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_04_sensitivity_1024x768.png",
+      "saved": true,
+      "bytes": 102658,
+      "sha256": "6ee591f14cbe359b8ee2d68529e4f6ed676b9ccf2933509b614af63aa6a0f20d",
+      "size": "1024x768",
+      "decoded_size": "1024x768",
+      "nav_branch": {
+        "row": "Моделирование › Чувствительность",
+        "row_rect_on_shot": [
+          54,
+          333,
+          183,
+          25
+        ],
+        "branch_strip": [
+          6,
+          333,
+          53,
+          357
+        ],
+        "branch_pixels": 1200,
+        "branch_foreign_px": 0,
+        "branch_accent_px": 0,
+        "branch_ring_px": 0,
+        "branch_chromatic_px": 0,
+        "branch_arrow_px": 0,
+        "has_children": false,
+        "row_ring_px": 0,
+        "row_soft_px": 4055,
+        "branch_indent_clean": true
+      },
+      "theme": "dark",
+      "route": "sensitivity"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/light_05_navigation_focus_1024x768.png",
+      "saved": true,
+      "bytes": 87979,
+      "sha256": "1398d1c583ca08b4e566824daab9dcf78cea0c2273eeaaff9cd09a068358a5e9",
+      "size": "1024x768",
+      "decoded_size": "1024x768",
+      "nav_branch": {
+        "row": "Операционный анализ › Денежные потоки",
+        "row_rect_on_shot": [
+          54,
+          108,
+          183,
+          25
+        ],
+        "branch_strip": [
+          6,
+          108,
+          53,
+          132
+        ],
+        "branch_pixels": 1200,
+        "branch_foreign_px": 0,
+        "branch_accent_px": 0,
+        "branch_ring_px": 0,
+        "branch_chromatic_px": 0,
+        "branch_arrow_px": 0,
+        "has_children": false,
+        "row_ring_px": 0,
+        "row_soft_px": 4016,
+        "branch_indent_clean": true
+      },
+      "theme": "light",
+      "route": "performance (фокус на «Денежные потоки»)"
+    }
+  ],
+  "all_saved": true,
+  "all_decoded": true,
+  "branch_indent_clean": true,
+  "expand_arrows_visible": true,
+  "violations": [],
+  "replaced_batch": {
+    "note": "sha256 партии, которая была в screenshots/ до этого прогона; совпадение с новыми sha256 означает детерминированную пересъёмку",
+    "sha256": {
+      "dark_01_overview_1024x768.png": "ac645082db867221bacc3f7910d661065d9839902d0ab75f1f3c9f552efe58b6",
+      "dark_02_scenarios_1024x768.png": "f2dd1f17965947e18188c16b85c74df0a4098527e6510a0290de614c54d4a462",
+      "dark_03_forecast_1024x768.png": "b7900bad620b9f9d0429c93512d884a74d455d784d6243c96991d70d94c53d5f",
+      "dark_04_sensitivity_1024x768.png": "6ee591f14cbe359b8ee2d68529e4f6ed676b9ccf2933509b614af63aa6a0f20d",
+      "light_05_navigation_focus_1024x768.png": "1398d1c583ca08b4e566824daab9dcf78cea0c2273eeaaff9cd09a068358a5e9"
+    }
+  }
+}

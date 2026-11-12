@@ -1,0 +1,74 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "model": "moonshot/kimi-k3.1-pro",
+
+  "enabled_providers": ["lemonade", "lmstudio","moonshot"],
+
+  "provider": {
+
+    "lmstudio": {
+      "npm" : "@ai-sdk/openai-compatible",
+      "name": "Fevm Faex1 - LM Studio",
+
+      "options": {"baseURL": "http://host.docker.internal:1234/v1"},
+
+      "models": {
+        "qwen/qwen3.8-27b": {
+          "name" : "Qwen-3.8 (27B Q8)",
+          "limit": {"context": 262144, "output": 65536}
+        },
+
+        "qwen/qwen3-coder-next": {
+          "name": "Qwen-3 Coder Next (80B-A3B Q8)",
+          "limit": {"context": 262144, "output": 65536}
+        },
+
+
+        "nvidia/nemotron-3.5-super-vl": {
+          "name": "Nemotron-3.5 Super VL (120B-A12B Q4)",
+          "limit": {"context": 524288, "output": 65536}
+        }
+      }
+    },
+
+    "lemonade": {
+      "npm" : "@ai-sdk/openai-compatible",
+      "name": "Fevm Faex1 - Lemonade SDK",
+
+      "options": {"baseURL": "http://host.docker.internal:13305/v1"},
+
+      "models": {
+        "Qwen3.8-Flash-Next-GGUF": {
+          "name": "Qwen-3.8 Flash Next (125B-A6B Q4)",
+          "limit": {"context": 262144, "output": 65536}
+        },
+
+        "GLM-4.7-Flash-GGUF": {
+          "name": "GLM-4.7 Flash (30B-A3B BF16)",
+          "limit": {"context": 202752, "output": 65536}
+        }
+      }
+    },
+
+    "moonshot": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "Moonshot Kimi",
+
+      "options": {
+        "baseURL": "https://api.moonshot.ai/v1",
+        "apiKey": "sk-0K2UQ0450IAvheXGq1nqMw0NxFZnxLg2uc50LbK9mxhmYg3H"
+      },
+
+      "models": {
+        "kimi-k3.1-pro"           : {"name": "Kimi-K3.1 Pro"},
+        "kimi-k3.1-pro-highspeed" : {"name": "Kimi-K3.1 Pro HS"},
+        "kimi-k3"                 : {"name": "Kimi-K3"},
+        "kimi-k2.7-code"          : {"name": "Kimi-K2.7 Code"},
+        "kimi-k2.7-code-highspeed": {"name": "Kimi-K2.7 Code HS"},
+        "kimi-k2.6"               : {"name": "Kimi-K2.6"}
+      }
+    }
+  }
+}
+

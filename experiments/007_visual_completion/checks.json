@@ -1,0 +1,159 @@
+{
+  "date": "2026-11-11",
+  "task": "VL-SA-008 завершение обязательных этапов визуальной переработки",
+  "runtime": {
+    "python": "3.11.2 (.venv; подтверждено .venv/bin/python --version, pyinstaller_build.log, report_assets/metadata.json)",
+    "qt": "PySide6-Essentials 6.8.3 offscreen",
+    "note": "контейнер Linux x86_64; .venv312 на хосте пользователя не проверялась"
+  },
+  "pytest": {
+    "command": "PYTHONPATH=src .venv/bin/python -m pytest -q",
+    "passed": 146,
+    "subtests": 79,
+    "warnings": 0,
+    "log": "experiments/007_visual_completion/pytest.log"
+  },
+  "financial_regression_guards": "доменные тесты (test_economics/scenarios/forecasting/domain_extensions/visual_contracts) не изменялись; сверка DCF==IC0+PV(EP) <1e-6; MASE N/A при нулевом масштабе; gaps не сжимаются; as_of backtest",
+  "verify_bundle": "Checked 232 immutable source files; errors: 0",
+  "git_diff_check": "clean",
+  "compileall": "rc=0",
+  "pip_check": "No broken requirements found",
+  "source_smoke": {
+    "command": ".venv/bin/python -m value_lab --project experiments/007_visual_completion/boeing_visual_v030.valuelab.json --smoke (Qt runtime env, offscreen)",
+    "rc": 0,
+    "log": "experiments/007_visual_completion/source_smoke.log"
+  },
+  "pyinstaller": {
+    "rc": 0,
+    "log": "experiments/007_visual_completion/pyinstaller_build.log",
+    "dist": ".cache/complete-dist/value-lab-complete"
+  },
+  "binary_smoke": {
+    "with_ld_library_path": {
+      "rc": 0,
+      "tracebacks": 0,
+      "log": "experiments/007_visual_completion/binary_smoke.log"
+    },
+    "without_ld_library_path": {
+      "rc": 1,
+      "error": "ImportError: libGL.so.1",
+      "log": "experiments/007_visual_completion/binary_smoke_without_ld_path.log",
+      "conclusion": "бинарник не автономная ОС; в контейнере нужен sysroot libGL; Windows/macOS не проверялись"
+    }
+  },
+  "screenshots": {
+    "dir": "experiments/007_visual_completion/screenshots",
+    "count": 16,
+    "routes_1400": [
+      "overview",
+      "performance",
+      "scenarios",
+      "scenario_charts",
+      "valuation",
+      "sensitivity",
+      "growth",
+      "forecast_view",
+      "backtest",
+      "model_errors",
+      "empty_scenarios"
+    ],
+    "routes_1024": [
+      "scenarios",
+      "valuation",
+      "forecast_view",
+      "backtest",
+      "performance"
+    ]
+  },
+  "qt_scale_factor_1_5_smoke": {
+    "result": "OK",
+    "devicePixelRatio": 1.5,
+    "logical_window": "1400x900",
+    "horizontal_overflow": 0,
+    "log": "experiments/007_visual_completion/qt_scale_1_5_smoke.log",
+    "note": "эмиссия Qt-масштабирования offscreen, не проверка реального HiDPI-монитора"
+  },
+  "report": {
+    "files": 69,
+    "png": 63,
+    "img_refs": 63,
+    "img_missing": 0,
+    "csv_vs_chartsjson_series_mismatches": 0,
+    "observations": 1969,
+    "unique_vintages": 20,
+    "backtest_folds": 104,
+    "backtest_modes": [
+      "as_of"
+    ],
+    "script_tags": 0,
+    "notes_present": true
+  },
+  "empty_dataset_smoke": {
+    "routes": 6,
+    "scenario_bundles": 0,
+    "reason": "Нет доступного базового года для сценария; финансовые значения не подставлялись.",
+    "report_contains_reason": true,
+    "screenshot": "screenshots/empty_scenarios_1400.png"
+  },
+  "methodology_boundary_disclosure": {
+    "bridge_simplification_in": [
+      "valuation_page summary",
+      "bridge chart note",
+      "scenario summary header tooltip",
+      "report warnings + MD",
+      "notes_sources.json"
+    ],
+    "facts_2024": {
+      "noncontrolling_interest": {
+        "value": -6.0,
+        "unit": "USD",
+        "scale": "million",
+        "source_relative_path": "data/raw/boeing/Отчеты Боинг Метт/2024/2024.html",
+        "source_sha256": "8028a55447ea6c722b26a959163b57a0b5b27b92799fc5348b08416b5b834d22",
+        "row_index": 37,
+        "col_index": 1,
+        "original_label": "Noncontrolling interests",
+        "filing_date": "2025-02-03",
+        "available_at": "2025-02-03",
+        "vintage_id": "BA-10K-2024"
+      },
+      "pension_liability": {
+        "value": 5997.0,
+        "unit": "USD",
+        "scale": "million",
+        "source_relative_path": "data/raw/boeing/Отчеты Боинг Метт/2024/2024.html",
+        "source_sha256": "8028a55447ea6c722b26a959163b57a0b5b27b92799fc5348b08416b5b834d22",
+        "row_index": 26,
+        "col_index": 1,
+        "original_label": "Accrued pension plan liability, net",
+        "filing_date": "2025-02-03",
+        "available_at": "2025-02-03",
+        "vintage_id": "BA-10K-2024"
+      },
+      "retiree_health_care": {
+        "value": 2176.0,
+        "unit": "USD",
+        "scale": "million",
+        "source_relative_path": "data/raw/boeing/Отчеты Боинг Метт/2024/2024.html",
+        "source_sha256": "8028a55447ea6c722b26a959163b57a0b5b27b92799fc5348b08416b5b834d22",
+        "row_index": 25,
+        "col_index": 1,
+        "original_label": "Accrued retiree health care",
+        "filing_date": "2025-02-03",
+        "available_at": "2025-02-03",
+        "vintage_id": "BA-10K-2024"
+      }
+    },
+    "dynamic_notes": [
+      "доля меньшинства (NCI) 2024: -6 USD млн < 0 → в мосте принято 0; автоматический актив не создаётся."
+    ],
+    "policy_flag_boundary": "capitalize_rd=True показывается как нереализованный (не полная EVA); нестандартная политика — без обещания верификации",
+    "formulas_changed": false
+  },
+  "inputs": {
+    "source_project_sha256": "6f8a196dc6d9581767b630fb8429bebfaeea1448c2f324f248a54dccde592b0e",
+    "runtime_version": "0.3.0",
+    "origin_code_version": "0.2.0",
+    "recomputed_project": "experiments/007_visual_completion/boeing_visual_v030.valuelab.json"
+  }
+}

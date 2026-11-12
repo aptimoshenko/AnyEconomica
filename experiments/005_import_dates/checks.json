@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-11",
+  "change": "Explicit English month mapping instead of locale-dependent strptime %b",
+  "checks": [
+    {"command": "PYTHONPATH=src .venv/bin/python -m pytest -q", "exit_code": 0, "result": "56 passed, 8 skipped, 48 subtests passed"},
+    {"command": "python3 scripts/verify_bundle.py", "exit_code": 0, "result": "232 immutable files; errors: 0"},
+    {"command": "git diff --check", "exit_code": 0}
+  ],
+  "limitations": ["GUI tests skipped in current environment", "Actual Russian locale not exercised; locale-dependent parsing and mutation forbidden by mocks", "User interactive import not yet repeated"]
+}

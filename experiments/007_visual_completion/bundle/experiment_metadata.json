@@ -1,0 +1,19 @@
+{
+  "project_id": "boeing-2005-2024-canonical",
+  "company_id": "boeing",
+  "history_mode": "latest",
+  "backtest_history_mode": "as_of",
+  "cutoff_date": null,
+  "wacc": 0.09,
+  "tax_rate": 0.21,
+  "ic_policy_id": "boeing_ic_operating_v1",
+  "mapping_version": "boeing_10k_v1",
+  "code_version": "0.3.0",
+  "n_observations": 1969,
+  "n_coverage_years": 20,
+  "scenarios": [
+    "base_recovery",
+    "investment_expansion",
+    "stress_prolonged"
+  ]
+}

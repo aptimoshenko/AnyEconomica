@@ -1,0 +1,55 @@
+{
+  "project": "experiments/003_full_pipeline/boeing_2005_2024.valuelab.json",
+  "project_sha256": "6f8a196dc6d9581767b630fb8429bebfaeea1448c2f324f248a54dccde592b0e",
+  "platform": "offscreen",
+  "viewport": "1024x768",
+  "theme_engine": "value_lab.ui.theme (LIGHT_COLORS/DARK_COLORS)",
+  "screenshots": [
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_01_overview_1024x768.png",
+      "saved": true,
+      "bytes": 96600,
+      "sha256": "e4b713ad2479475bcf8c0934fa1e1a984f49a9df752c9f5de72aa6e234faec52",
+      "size": "1024x768",
+      "theme": "dark",
+      "route": "overview"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_02_scenarios_1024x768.png",
+      "saved": true,
+      "bytes": 132353,
+      "sha256": "b9772f4db771ab287f229024f091f867346117c1bcb6071db2dc7c9c440786da",
+      "size": "1024x768",
+      "theme": "dark",
+      "route": "scenarios"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_03_forecast_1024x768.png",
+      "saved": true,
+      "bytes": 94091,
+      "sha256": "e84dfc3e923ce4fa60b733349c9a3e8e57d9d90c8f4aec1c079886126f6c7296",
+      "size": "1024x768",
+      "theme": "dark",
+      "route": "forecast_view"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/dark_04_sensitivity_1024x768.png",
+      "saved": true,
+      "bytes": 104034,
+      "sha256": "1482bc55a4d50891ba671ec337e48a12198972023211c10893f5b911ecba8fb3",
+      "size": "1024x768",
+      "theme": "dark",
+      "route": "sensitivity"
+    },
+    {
+      "file": "experiments/008_dark_theme/screenshots/light_05_navigation_focus_1024x768.png",
+      "saved": true,
+      "bytes": 87944,
+      "sha256": "e5f368f49985700ed53ee23afb5236925a279afa2f88069957903c91afb6c0e6",
+      "size": "1024x768",
+      "theme": "light",
+      "route": "performance (фокус на «Денежные потоки»)"
+    }
+  ],
+  "all_saved": true
+}

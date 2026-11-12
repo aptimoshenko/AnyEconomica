@@ -190,7 +190,7 @@ def export_backtest_csv(path: Path, state: ProjectWorkspaceState) -> None:
 def export_markdown_report(path: Path, state: ProjectWorkspaceState) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     lines: list[str] = [
-        f"# Аналитический отчёт Value Lab: {state.name}",
+        f"# Аналитический отчёт Any Economica: {state.name}",
         "",
         "## 1. Паспорт расчёта и методологические оговорки",
         "",
@@ -449,13 +449,14 @@ def export_full_bundle(output_dir: Path, state: ProjectWorkspaceState) -> dict[s
     export_diagnostics_csv(p_diag, state)
     export_scenarios_csv(p_scen, state)
     export_backtest_csv(p_bt, state)
-    export_markdown_report(p_rep, state)
-    charts = export_charts_png(output_dir / "charts", state)
+    from .visual_report import export_visual_report
+    charts = export_visual_report(p_rep, state)
 
     meta = {
         "project_id": state.project_id,
         "company_id": state.company_id,
         "history_mode": state.history_mode,
+        "backtest_history_mode": "as_of",
         "cutoff_date": state.cutoff_date,
         "wacc": state.wacc,
         "tax_rate": state.tax_rate,

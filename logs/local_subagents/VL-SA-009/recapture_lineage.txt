@@ -1,0 +1,37 @@
+VL-SA-009 — происхождение партии снимков experiments/008_dark_theme/screenshots/
+
+1) Первая (неудачная) партия — с «пустой синей коробкой» в branch-отступе,
+   снята 2026-11-12 02:31, сохранена как есть в
+   experiments/008_dark_theme/before_20261112_focusfix/ (её checks.json
+   указывает на пути screenshots/*, что и вызвало путаницу при ревью).
+
+2) Партия после правки QSS (убран border/radius у ::item дерева), снята
+   2026-11-12 03:07 предыдущей сессией. SHA-256 (зафиксированы независимо
+   перед пересъёмкой третьего раунда, файл .cache/qa/branch/sha_before_recapture.txt):
+
+f2c771bce36f5dc08e4b6d5828f2b3c217b9d4f762b00a0d5f5d688e26228b0e  experiments/008_dark_theme/screenshots/dark_01_overview_1024x768.png
+ecc72a53aeda590b66def1dba9f0e2a2068d58af4f1ced3f15b75ba4fb2308cd  experiments/008_dark_theme/screenshots/dark_02_scenarios_1024x768.png
+37a5a6d8a61f6ad6962f8e32f619ce4dd4c6545af1764a3dfc6bfad452996289  experiments/008_dark_theme/screenshots/dark_03_forecast_1024x768.png
+522b3de2dfa10b470fe55be3450aa73c31f56203b1a1c340e0f44dcb5e47a8c6  experiments/008_dark_theme/screenshots/dark_04_sensitivity_1024x768.png
+b9b9ef03407b0876ea82f0446603859e2eea78cd9b8791e773f549f69f4a9a7f  experiments/008_dark_theme/screenshots/light_05_navigation_focus_1024x768.png
+
+   Пиксельная проба этой партии (скрипт .cache/qa/branch/inspect_shots.py +
+   probe_branch.py): в полосе x 6..53 (branch-отступ выбранной строки)
+   посторонних пикселей нет; коробка появляется только при возврате правила
+   border/radius (166 посторонних пикселей, из них 32 точных accent).
+
+3) Партия третьего раунда приёмки (2026-11-12, этот срез) — переснята
+   усиленным capture_dark_theme.py с пиксельными самопроверками
+   (журнал: logs/local_subagents/VL-SA-009/capture_dark_theme_round3.log,
+   rc=0; checks.json содержит геометрию полос, счётчики и sha256).
+
+   Факт: все пять файлов совпали побайтово с партией 03:07 (sha256 -c → OK),
+   то есть съёмка детерминирована и предыдущая правка действительно была
+   применена в коде и в кадрах. Коробка в полосе x 6..53 отсутствует
+   (foreign=0 accent=0 ring=0 chromatic=0 у всех строк без детей; у строки
+   «The Boeing Company» с детьми в отступе 28 пикселей нейтральной стрелки
+   раскрытия, насыщенность ≤36 — рамка дефекта имела 134..198).
+
+   Замечание ведущего («пустой скруглённый прямоугольник x6..53») совпадает с
+   партией 02:31 из before_20261112_focusfix/ — её checks.json указывает на
+   пути screenshots/*, что и создало иллюзию «реального» снимка.

@@ -1,0 +1,50 @@
+{
+  "base_year": 2024,
+  "simplification": "Упрощение моста: отрицательные или отсутствующие прочие требования (пенсионные обязательства, доля меньшинства) не создают автоматического актива — отрицательные значения обрезаются до нуля; отсутствующие необязательные требования считаются равными 0 как приближение, а не как фактический ноль отчётности.",
+  "note": "presentation-only; services._extract_scenario_base_and_bridge max(0) не изменялся",
+  "observations_for_base_year": {
+    "noncontrolling_interest": {
+      "value": -6.0,
+      "unit": "USD",
+      "scale": "million",
+      "source_relative_path": "data/raw/boeing/Отчеты Боинг Метт/2024/2024.html",
+      "source_sha256": "8028a55447ea6c722b26a959163b57a0b5b27b92799fc5348b08416b5b834d22",
+      "row_index": 37,
+      "col_index": 1,
+      "original_label": "Noncontrolling interests",
+      "filing_date": "2025-02-03",
+      "available_at": "2025-02-03",
+      "vintage_id": "BA-10K-2024"
+    },
+    "pension_liability": {
+      "value": 5997.0,
+      "unit": "USD",
+      "scale": "million",
+      "source_relative_path": "data/raw/boeing/Отчеты Боинг Метт/2024/2024.html",
+      "source_sha256": "8028a55447ea6c722b26a959163b57a0b5b27b92799fc5348b08416b5b834d22",
+      "row_index": 26,
+      "col_index": 1,
+      "original_label": "Accrued pension plan liability, net",
+      "filing_date": "2025-02-03",
+      "available_at": "2025-02-03",
+      "vintage_id": "BA-10K-2024"
+    },
+    "retiree_health_care": {
+      "value": 2176.0,
+      "unit": "USD",
+      "scale": "million",
+      "source_relative_path": "data/raw/boeing/Отчеты Боинг Метт/2024/2024.html",
+      "source_sha256": "8028a55447ea6c722b26a959163b57a0b5b27b92799fc5348b08416b5b834d22",
+      "row_index": 25,
+      "col_index": 1,
+      "original_label": "Accrued retiree health care",
+      "filing_date": "2025-02-03",
+      "available_at": "2025-02-03",
+      "vintage_id": "BA-10K-2024"
+    }
+  },
+  "dynamic_notes": [
+    "доля меньшинства (NCI) 2024: -6 USD млн < 0 → в мосте принято 0; автоматический актив не создаётся."
+  ],
+  "policy_notes": []
+}

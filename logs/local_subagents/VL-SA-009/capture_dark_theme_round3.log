@@ -1,0 +1,8 @@
+This plugin does not support propagateSizeHints()
+This plugin does not support propagateSizeHints()
+saved experiments/008_dark_theme/screenshots/dark_01_overview_1024x768.png 96403 bytes | ветка [6, 33, 21, 57]: foreign=28 accent=0 ring=0 chromatic=0 arrow=28 children=True
+saved experiments/008_dark_theme/screenshots/dark_02_scenarios_1024x768.png 132168 bytes | ветка [6, 258, 53, 282]: foreign=0 accent=0 ring=0 chromatic=0 arrow=0 children=False
+saved experiments/008_dark_theme/screenshots/dark_03_forecast_1024x768.png 93372 bytes | ветка [6, 433, 53, 457]: foreign=0 accent=0 ring=0 chromatic=0 arrow=0 children=False
+saved experiments/008_dark_theme/screenshots/dark_04_sensitivity_1024x768.png 103043 bytes | ветка [6, 333, 53, 357]: foreign=0 accent=0 ring=0 chromatic=0 arrow=0 children=False
+saved experiments/008_dark_theme/screenshots/light_05_navigation_focus_1024x768.png 88318 bytes | ветка [6, 108, 53, 132]: foreign=0 accent=0 ring=0 chromatic=0 arrow=0 children=False
+checks: /workspace/experiments/008_dark_theme/checks.json | all_saved = True | all_decoded = True | branch_indent_clean = True | expand_arrows_visible = True

@@ -1,4 +1,4 @@
-"""Точка запуска Value Lab."""
+"""Точка запуска Any Economica."""
 from __future__ import annotations
 
 import os

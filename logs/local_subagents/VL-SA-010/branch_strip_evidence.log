@@ -1,0 +1,5 @@
+light_05_navigation_focus_1024x768.png: прежняя рамка y 114..140, строка после правки y 108..132, x полосы 6..53
+dark_03_forecast_1024x768.png: прежняя рамка y 465..491, строка после правки y 433..457, x полосы 6..53
+dark_01_overview_1024x768.png: строка с детьми y 33..57, стрелка 28 px
+evidence: experiments/008_dark_theme/branch_strip_before_after.png 18096 bytes 690x531 sha256=e93131e67ff1df1a
+rc=0

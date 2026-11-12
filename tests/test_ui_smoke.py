@@ -24,13 +24,17 @@ class MainWindowSmokeTest(unittest.TestCase):
         self.window.show()
 
     def tearDown(self):
+        from conftest import drain_deferred_deletions
+
         self.window.close()
+        self.window.deleteLater()
+        drain_deferred_deletions(self.app)
 
     def test_single_application(self):
         self.assertIs(get_application(), self.app)
 
     def test_title_and_object_name(self):
-        self.assertEqual(self.window.windowTitle(), "Value Lab")
+        self.assertEqual(self.window.windowTitle(), "Any Economica")
         self.assertEqual(self.window.objectName(), "main_window")
         self.assertTrue(self.window.isVisible())
 

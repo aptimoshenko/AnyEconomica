@@ -1,0 +1,1534 @@
+chart_id,series,x,value,unit
+history_revenue,Выручка,2005,53621.0,USD млн
+history_revenue,Выручка,2006,61530.0,USD млн
+history_revenue,Выручка,2007,66387.0,USD млн
+history_revenue,Выручка,2008,60909.0,USD млн
+history_revenue,Выручка,2009,68281.0,USD млн
+history_revenue,Выручка,2010,64306.0,USD млн
+history_revenue,Выручка,2011,68735.0,USD млн
+history_revenue,Выручка,2012,81698.0,USD млн
+history_revenue,Выручка,2013,86623.0,USD млн
+history_revenue,Выручка,2014,90762.0,USD млн
+history_revenue,Выручка,2015,96114.0,USD млн
+history_revenue,Выручка,2016,93496.0,USD млн
+history_revenue,Выручка,2017,94005.0,USD млн
+history_revenue,Выручка,2018,101127.0,USD млн
+history_revenue,Выручка,2019,76559.0,USD млн
+history_revenue,Выручка,2020,58158.0,USD млн
+history_revenue,Выручка,2021,62286.0,USD млн
+history_revenue,Выручка,2022,66608.0,USD млн
+history_revenue,Выручка,2023,77794.0,USD млн
+history_revenue,Выручка,2024,66517.0,USD млн
+history_revenue_growth,Рост выручки,2005,0.043210116731517534,%
+history_revenue_growth,Рост выручки,2006,0.1474981816825498,%
+history_revenue_growth,Рост выручки,2007,0.07893710385177966,%
+history_revenue_growth,Рост выручки,2008,-0.08251615527136336,%
+history_revenue_growth,Рост выручки,2009,0.12103301646718867,%
+history_revenue_growth,Рост выручки,2010,-0.05821531612015052,%
+history_revenue_growth,Рост выручки,2011,0.0688738220383791,%
+history_revenue_growth,Рост выручки,2012,0.18859387502727865,%
+history_revenue_growth,Рост выручки,2013,0.06028299346373234,%
+history_revenue_growth,Рост выручки,2014,0.04778176696720271,%
+history_revenue_growth,Рост выручки,2015,0.05896740926819599,%
+history_revenue_growth,Рост выручки,2016,-0.02723848762927361,%
+history_revenue_growth,Рост выручки,2017,0.005444083169333425,%
+history_revenue_growth,Рост выручки,2018,0.07576192755704492,%
+history_revenue_growth,Рост выручки,2019,-0.24294204317343537,%
+history_revenue_growth,Рост выручки,2020,-0.24035057929178805,%
+history_revenue_growth,Рост выручки,2021,0.07097905705148055,%
+history_revenue_growth,Рост выручки,2022,0.0693895899560093,%
+history_revenue_growth,Рост выручки,2023,0.16793778525102088,%
+history_revenue_growth,Рост выручки,2024,-0.1449597655346171,%
+history_ebit,Операционная прибыль · EBIT,2005,2812.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2006,3014.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2007,5830.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2008,3950.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2009,2096.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2010,4971.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2011,5823.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2012,6290.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2013,6562.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2014,7473.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2015,7443.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2016,6527.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2017,10344.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2018,11987.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2019,-1975.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2020,-12767.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2021,-2870.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2022,-3519.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2023,-773.0,USD млн
+history_ebit,Операционная прибыль · EBIT,2024,-10707.0,USD млн
+history_operating_margin,Операционная маржа,2005,0.05244214020626247,%
+history_operating_margin,Операционная маржа,2006,0.0489842353323582,%
+history_operating_margin,Операционная маржа,2007,0.08781839818036664,%
+history_operating_margin,Операционная маржа,2008,0.0648508430609598,%
+history_operating_margin,Операционная маржа,2009,0.030696679896310832,%
+history_operating_margin,Операционная маржа,2010,0.07730227350480515,%
+history_operating_margin,Операционная маржа,2011,0.08471666545428093,%
+history_operating_margin,Операционная маржа,2012,0.07699086880951798,%
+history_operating_margin,Операционная маржа,2013,0.07575355275157868,%
+history_operating_margin,Операционная маржа,2014,0.08233622000396641,%
+history_operating_margin,Операционная маржа,2015,0.07743929084212497,%
+history_operating_margin,Операционная маржа,2016,0.069810473175323,%
+history_operating_margin,Операционная маржа,2017,0.11003670017552258,%
+history_operating_margin,Операционная маржа,2018,0.11853412046238888,%
+history_operating_margin,Операционная маржа,2019,-0.025797097663240117,%
+history_operating_margin,Операционная маржа,2020,-0.21952267959696,%
+history_operating_margin,Операционная маржа,2021,-0.046077770285457405,%
+history_operating_margin,Операционная маржа,2022,-0.05283149171270718,%
+history_operating_margin,Операционная маржа,2023,-0.009936498958788596,%
+history_operating_margin,Операционная маржа,2024,-0.16096636949952645,%
+history_net_income,Чистая прибыль,2005,2572.0,USD млн
+history_net_income,Чистая прибыль,2006,2215.0,USD млн
+history_net_income,Чистая прибыль,2007,4074.0,USD млн
+history_net_income,Чистая прибыль,2008,2672.0,USD млн
+history_net_income,Чистая прибыль,2009,1312.0,USD млн
+history_net_income,Чистая прибыль,2010,3307.0,USD млн
+history_net_income,Чистая прибыль,2011,4018.0,USD млн
+history_net_income,Чистая прибыль,2012,3900.0,USD млн
+history_net_income,Чистая прибыль,2013,4585.0,USD млн
+history_net_income,Чистая прибыль,2014,5446.0,USD млн
+history_net_income,Чистая прибыль,2015,5176.0,USD млн
+history_net_income,Чистая прибыль,2016,5034.0,USD млн
+history_net_income,Чистая прибыль,2017,8458.0,USD млн
+history_net_income,Чистая прибыль,2018,10460.0,USD млн
+history_net_income,Чистая прибыль,2019,-636.0,USD млн
+history_net_income,Чистая прибыль,2020,-11941.0,USD млн
+history_net_income,Чистая прибыль,2021,-4290.0,USD млн
+history_net_income,Чистая прибыль,2022,-5053.0,USD млн
+history_net_income,Чистая прибыль,2023,-2242.0,USD млн
+history_net_income,Чистая прибыль,2024,-11829.0,USD млн
+history_net_margin,Чистая маржа,2005,0.047966281867178905,%
+history_net_margin,Чистая маржа,2006,0.035998699821225416,%
+history_net_margin,Чистая маржа,2007,0.061367436395679875,%
+history_net_margin,Чистая маржа,2008,0.04386872219212268,%
+history_net_margin,Чистая маржа,2009,0.01921471566028617,%
+history_net_margin,Чистая маржа,2010,0.05142599446396915,%
+history_net_margin,Чистая маржа,2011,0.05845639048519677,%
+history_net_margin,Чистая маржа,2012,0.047736786702244856,%
+history_net_margin,Чистая маржа,2013,0.052930514990245085,%
+history_net_margin,Чистая маржа,2014,0.06000308499151627,%
+history_net_margin,Чистая маржа,2015,0.05385271656574484,%
+history_net_margin,Чистая маржа,2016,0.05384187558826046,%
+history_net_margin,Чистая маржа,2017,0.08997393755651295,%
+history_net_margin,Чистая маржа,2018,0.10343429548982962,%
+history_net_margin,Чистая маржа,2019,-0.0083073185386434,%
+history_net_margin,Чистая маржа,2020,-0.20531999037105816,%
+history_net_margin,Чистая маржа,2021,-0.06887583084481264,%
+history_net_margin,Чистая маржа,2022,-0.07586175834734567,%
+history_net_margin,Чистая маржа,2023,-0.028819703319022033,%
+history_net_margin,Чистая маржа,2024,-0.17783423786400468,%
+history_nopat,Операционная прибыль после налога · NOPAT,2005,2221.48,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2006,2381.06,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2007,4605.7,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2008,3120.5,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2009,1655.8400000000001,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2010,3927.09,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2011,4600.17,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2012,4969.1,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2013,5183.98,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2014,5903.67,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2015,5879.97,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2016,5156.33,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2017,8171.76,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2018,9469.73,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2019,-1975.0,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2020,-12767.0,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2021,-2870.0,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2022,-3519.0,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2023,-773.0,USD млн
+history_nopat,Операционная прибыль после налога · NOPAT,2024,-10707.0,USD млн
+history_current_ratio,Текущая ликвидность,2005,0.7788523074735121,×
+history_current_ratio,Текущая ликвидность,2006,0.7738123295511936,×
+history_current_ratio,Текущая ликвидность,2007,0.8649882681209969,×
+history_current_ratio,Текущая ликвидность,2008,0.843726643486173,×
+history_current_ratio,Текущая ликвидность,2009,1.0727427546148465,×
+history_current_ratio,Текущая ликвидность,2010,1.1462635965531855,×
+history_current_ratio,Текущая ликвидность,2011,1.206813005766342,×
+history_current_ratio,Текущая ликвидность,2012,1.2740429505135387,×
+history_current_ratio,Текущая ликвидность,2013,1.2639164044594646,×
+history_current_ratio,Текущая ликвидность,2014,1.4049924325669148,×
+history_current_ratio,Текущая ликвидность,2015,1.3535269380306276,×
+history_current_ratio,Текущая ликвидность,2016,1.2464195954841026,×
+history_current_ratio,Текущая ликвидность,2017,1.1412763905262029,×
+history_current_ratio,Текущая ликвидность,2018,1.0764799607795073,×
+history_current_ratio,Текущая ликвидность,2019,1.050528197961197,×
+history_current_ratio,Текущая ликвидность,2020,1.393698441796517,×
+history_current_ratio,Текущая ликвидность,2021,1.325324421894819,×
+history_current_ratio,Текущая ликвидность,2022,1.2162195176120463,×
+history_current_ratio,Текущая ликвидность,2023,1.14033623091613,×
+history_current_ratio,Текущая ликвидность,2024,1.318506767753765,×
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2005,5966.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2006,6386.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2007,9308.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2008,3279.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2009,11223.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2010,10517.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2011,11272.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2012,13558.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2013,15258.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2014,13092.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2015,12052.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2016,10029.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2017,9992.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2018,8564.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2019,10030.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2020,25590.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2021,16244.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2022,17220.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2023,15965.0,USD млн
+history_cash_and_st_investments,Деньги и краткосрочные вложения,2024,26282.0,USD млн
+history_total_debt,Общий долг,2005,10727.0,USD млн
+history_total_debt,Общий долг,2006,9538.0,USD млн
+history_total_debt,Общий долг,2007,8217.0,USD млн
+history_total_debt,Общий долг,2008,7512.0,USD млн
+history_total_debt,Общий долг,2009,12924.0,USD млн
+history_total_debt,Общий долг,2010,12421.0,USD млн
+history_total_debt,Общий долг,2011,12371.0,USD млн
+history_total_debt,Общий долг,2012,10409.0,USD млн
+history_total_debt,Общий долг,2013,9635.0,USD млн
+history_total_debt,Общий долг,2014,9070.0,USD млн
+history_total_debt,Общий долг,2015,9964.0,USD млн
+history_total_debt,Общий долг,2016,9952.0,USD млн
+history_total_debt,Общий долг,2017,11117.0,USD млн
+history_total_debt,Общий долг,2018,13847.0,USD млн
+history_total_debt,Общий долг,2019,27302.0,USD млн
+history_total_debt,Общий долг,2020,63583.0,USD млн
+history_total_debt,Общий долг,2021,58102.0,USD млн
+history_total_debt,Общий долг,2022,57001.0,USD млн
+history_total_debt,Общий долг,2023,52307.0,USD млн
+history_total_debt,Общий долг,2024,53864.0,USD млн
+history_net_debt,Чистый долг,2005,4761.0,USD млн
+history_net_debt,Чистый долг,2006,3152.0,USD млн
+history_net_debt,Чистый долг,2007,-1091.0,USD млн
+history_net_debt,Чистый долг,2008,4233.0,USD млн
+history_net_debt,Чистый долг,2009,1701.0,USD млн
+history_net_debt,Чистый долг,2010,1904.0,USD млн
+history_net_debt,Чистый долг,2011,1099.0,USD млн
+history_net_debt,Чистый долг,2012,-3149.0,USD млн
+history_net_debt,Чистый долг,2013,-5623.0,USD млн
+history_net_debt,Чистый долг,2014,-4022.0,USD млн
+history_net_debt,Чистый долг,2015,-2088.0,USD млн
+history_net_debt,Чистый долг,2016,-77.0,USD млн
+history_net_debt,Чистый долг,2017,1125.0,USD млн
+history_net_debt,Чистый долг,2018,5283.0,USD млн
+history_net_debt,Чистый долг,2019,17272.0,USD млн
+history_net_debt,Чистый долг,2020,37993.0,USD млн
+history_net_debt,Чистый долг,2021,41858.0,USD млн
+history_net_debt,Чистый долг,2022,39781.0,USD млн
+history_net_debt,Чистый долг,2023,36342.0,USD млн
+history_net_debt,Чистый долг,2024,27582.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2005,7000.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2006,7499.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2007,9584.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2008,-401.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2009,5603.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2010,2952.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2011,4023.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2012,7508.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2013,8179.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2014,8858.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2015,9363.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2016,10496.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2017,13346.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2018,15322.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2019,-2446.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2020,-18410.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2021,-3416.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2022,3512.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2023,5960.0,USD млн
+history_cfo,Операционный денежный поток · CFO,2024,-12080.0,USD млн
+history_capex,Капитальные вложения · CapEx,2005,1547.0,USD млн
+history_capex,Капитальные вложения · CapEx,2006,1681.0,USD млн
+history_capex,Капитальные вложения · CapEx,2007,1731.0,USD млн
+history_capex,Капитальные вложения · CapEx,2008,1674.0,USD млн
+history_capex,Капитальные вложения · CapEx,2009,1186.0,USD млн
+history_capex,Капитальные вложения · CapEx,2010,1125.0,USD млн
+history_capex,Капитальные вложения · CapEx,2011,1713.0,USD млн
+history_capex,Капитальные вложения · CapEx,2012,1703.0,USD млн
+history_capex,Капитальные вложения · CapEx,2013,2098.0,USD млн
+history_capex,Капитальные вложения · CapEx,2014,2236.0,USD млн
+history_capex,Капитальные вложения · CapEx,2015,2450.0,USD млн
+history_capex,Капитальные вложения · CapEx,2016,2613.0,USD млн
+history_capex,Капитальные вложения · CapEx,2017,1739.0,USD млн
+history_capex,Капитальные вложения · CapEx,2018,1722.0,USD млн
+history_capex,Капитальные вложения · CapEx,2019,1834.0,USD млн
+history_capex,Капитальные вложения · CapEx,2020,1303.0,USD млн
+history_capex,Капитальные вложения · CapEx,2021,980.0,USD млн
+history_capex,Капитальные вложения · CapEx,2022,1222.0,USD млн
+history_capex,Капитальные вложения · CapEx,2023,1527.0,USD млн
+history_capex,Капитальные вложения · CapEx,2024,2230.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2005,5453.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2006,5818.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2007,7853.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2008,-2075.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2009,4417.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2010,1827.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2011,2310.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2012,5805.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2013,6081.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2014,6622.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2015,6913.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2016,7883.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2017,11607.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2018,13600.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2019,-4280.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2020,-19713.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2021,-4396.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2022,2290.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2023,4433.0,USD млн
+history_cash_flow_after_capex,Денежный поток после CapEx,2024,-14310.0,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2005,5237.48,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2006,2971.06,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2007,5441.7,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2008,-2338.5,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2009,2731.84,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2010,816.0900000000001,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2011,553.1700000000001,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2012,4489.1,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2013,5241.98,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2014,-1904.33,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2015,5629.97,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2016,8727.33,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2017,9299.76,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2018,10884.73,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2019,-2899.0,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2020,-20062.0,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2021,-2967.0,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2022,1523.0,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2023,4315.0,USD млн
+history_fcff_historical,FCFF · аналитическая оценка,2024,-14330.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2005,-10997.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2006,-11723.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2007,-12804.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2008,-7528.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2009,-8124.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2010,-4392.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2011,-383.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2012,205.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2013,-107.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2014,7371.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2015,7004.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2016,2709.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2017,1889.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2018,866.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2019,2227.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2020,10465.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2021,11726.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2022,7441.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2023,2687.0,USD млн
+history_net_working_capital,Оборотный капитал · NWC,2024,5916.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2005,3409.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2006,222.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2007,697.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2008,635.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2009,7566.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2010,7856.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2011,12455.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2012,16919.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2013,18011.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2014,18212.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2015,26366.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2016,26863.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2017,23380.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2018,22693.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2019,24780.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2020,26127.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2021,33209.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2022,33274.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2023,28359.0,USD млн
+history_invested_capital_begin,Инвестированный капитал · начало года,2024,23535.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2005,222.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2006,697.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2007,635.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2008,7566.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2009,7856.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2010,12455.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2011,16919.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2012,18011.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2013,18212.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2014,26366.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2015,26863.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2016,23380.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2017,22693.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2018,24780.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2019,26127.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2020,33209.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2021,33274.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2022,28359.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2023,23535.0,USD млн
+history_invested_capital_end,Инвестированный капитал · конец года,2024,27369.0,USD млн
+history_roic,Доходность капитала · ROIC,2005,0.6516515107069522,%
+history_roic,Доходность капитала · ROIC,2006,10.725495495495496,%
+history_roic,Доходность капитала · ROIC,2007,6.607890961262553,%
+history_roic,Доходность капитала · ROIC,2008,4.914173228346456,%
+history_roic,Доходность капитала · ROIC,2009,0.218852762357917,%
+history_roic,Доходность капитала · ROIC,2010,0.4998841649694501,%
+history_roic,Доходность капитала · ROIC,2011,0.369343235648334,%
+history_roic,Доходность капитала · ROIC,2012,0.293699391216975,%
+history_roic,Доходность капитала · ROIC,2013,0.2878229970573538,%
+history_roic,Доходность капитала · ROIC,2014,0.324163738194597,%
+history_roic,Доходность капитала · ROIC,2015,0.22301335052719412,%
+history_roic,Доходность капитала · ROIC,2016,0.19194914938763355,%
+history_roic,Доходность капитала · ROIC,2017,0.349519247219846,%
+history_roic,Доходность капитала · ROIC,2018,0.4172974044859648,%
+history_roic,Доходность капитала · ROIC,2019,-0.07970137207425343,%
+history_roic,Доходность капитала · ROIC,2020,-0.4886515864814177,%
+history_roic,Доходность капитала · ROIC,2021,-0.08642235538558825,%
+history_roic,Доходность капитала · ROIC,2022,-0.1057582496844383,%
+history_roic,Доходность капитала · ROIC,2023,-0.027257660707359216,%
+history_roic,Доходность капитала · ROIC,2024,-0.4549394518801785,%
+history_economic_profit,Экономическая прибыль · EP,2005,1914.67,USD млн
+history_economic_profit,Экономическая прибыль · EP,2006,2361.08,USD млн
+history_economic_profit,Экономическая прибыль · EP,2007,4542.97,USD млн
+history_economic_profit,Экономическая прибыль · EP,2008,3063.35,USD млн
+history_economic_profit,Экономическая прибыль · EP,2009,974.9000000000002,USD млн
+history_economic_profit,Экономическая прибыль · EP,2010,3220.05,USD млн
+history_economic_profit,Экономическая прибыль · EP,2011,3479.2200000000003,USD млн
+history_economic_profit,Экономическая прибыль · EP,2012,3446.3900000000003,USD млн
+history_economic_profit,Экономическая прибыль · EP,2013,3562.99,USD млн
+history_economic_profit,Экономическая прибыль · EP,2014,4264.59,USD млн
+history_economic_profit,Экономическая прибыль · EP,2015,3507.03,USD млн
+history_economic_profit,Экономическая прибыль · EP,2016,2738.66,USD млн
+history_economic_profit,Экономическая прибыль · EP,2017,6067.56,USD млн
+history_economic_profit,Экономическая прибыль · EP,2018,7427.36,USD млн
+history_economic_profit,Экономическая прибыль · EP,2019,-4205.2,USD млн
+history_economic_profit,Экономическая прибыль · EP,2020,-15118.43,USD млн
+history_economic_profit,Экономическая прибыль · EP,2021,-5858.8099999999995,USD млн
+history_economic_profit,Экономическая прибыль · EP,2022,-6513.66,USD млн
+history_economic_profit,Экономическая прибыль · EP,2023,-3325.31,USD млн
+history_economic_profit,Экономическая прибыль · EP,2024,-12825.15,USD млн
+history_spread,Спред · ROIC − WACC,2005,0.5616515107069522,%
+history_spread,Спред · ROIC − WACC,2006,10.635495495495496,%
+history_spread,Спред · ROIC − WACC,2007,6.5178909612625535,%
+history_spread,Спред · ROIC − WACC,2008,4.8241732283464565,%
+history_spread,Спред · ROIC − WACC,2009,0.128852762357917,%
+history_spread,Спред · ROIC − WACC,2010,0.4098841649694501,%
+history_spread,Спред · ROIC − WACC,2011,0.27934323564833397,%
+history_spread,Спред · ROIC − WACC,2012,0.20369939121697503,%
+history_spread,Спред · ROIC − WACC,2013,0.19782299705735382,%
+history_spread,Спред · ROIC − WACC,2014,0.234163738194597,%
+history_spread,Спред · ROIC − WACC,2015,0.13301335052719412,%
+history_spread,Спред · ROIC − WACC,2016,0.10194914938763355,%
+history_spread,Спред · ROIC − WACC,2017,0.259519247219846,%
+history_spread,Спред · ROIC − WACC,2018,0.3272974044859648,%
+history_spread,Спред · ROIC − WACC,2019,-0.16970137207425343,%
+history_spread,Спред · ROIC − WACC,2020,-0.5786515864814177,%
+history_spread,Спред · ROIC − WACC,2021,-0.17642235538558826,%
+history_spread,Спред · ROIC − WACC,2022,-0.19575824968443828,%
+history_spread,Спред · ROIC − WACC,2023,-0.11725766070735921,%
+history_spread,Спред · ROIC − WACC,2024,-0.5449394518801784,%
+history_financing_capital_bridge,Финансовый мост IC,2005,15820.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2006,7891.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2007,7913.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2008,3091.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2009,3926.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2010,4766.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2011,4707.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2012,2818.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2013,9374.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2014,4768.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2015,4309.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2016,800.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2017,2838.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2018,5693.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2019,8972.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2020,19918.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2021,27012.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2022,23933.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2023,19114.0,USD млн
+history_financing_capital_bridge,Финансовый мост IC,2024,23668.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2005,-15598.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2006,-7194.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2007,-7278.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2008,4475.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2009,3930.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2010,7689.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2011,12212.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2012,15193.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2013,8838.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2014,21598.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2015,22554.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2016,22580.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2017,19855.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2018,19087.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2019,17155.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2020,13291.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2021,6262.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2022,4426.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2023,4421.0,USD млн
+history_bridge_difference,Расхождение мостов IC,2024,3701.0,USD млн
+growth_spread,Годы,4.321011673151753,56.16515107069522,% / процентные пункты
+growth_spread,Годы,14.74981816825498,1063.5495495495495,% / процентные пункты
+growth_spread,Годы,7.8937103851779655,651.7890961262553,% / процентные пункты
+growth_spread,Годы,-8.251615527136336,482.41732283464563,% / процентные пункты
+growth_spread,Годы,12.103301646718867,12.885276235791702,% / процентные пункты
+growth_spread,Годы,-5.821531612015052,40.988416496945014,% / процентные пункты
+growth_spread,Годы,6.887382203837911,27.934323564833395,% / процентные пункты
+growth_spread,Годы,18.859387502727863,20.369939121697502,% / процентные пункты
+growth_spread,Годы,6.028299346373234,19.782299705735383,% / процентные пункты
+growth_spread,Годы,4.778176696720271,23.4163738194597,% / процентные пункты
+growth_spread,Годы,5.896740926819599,13.301335052719413,% / процентные пункты
+growth_spread,Годы,-2.723848762927361,10.194914938763356,% / процентные пункты
+growth_spread,Годы,0.5444083169333425,25.951924721984597,% / процентные пункты
+growth_spread,Годы,7.576192755704492,32.72974044859648,% / процентные пункты
+growth_spread,Годы,-24.29420431734354,-16.970137207425342,% / процентные пункты
+growth_spread,Годы,-24.035057929178805,-57.865158648141765,% / процентные пункты
+growth_spread,Годы,7.097905705148055,-17.642235538558825,% / процентные пункты
+growth_spread,Годы,6.93895899560093,-19.57582496844383,% / процентные пункты
+growth_spread,Годы,16.793778525102088,-11.725766070735922,% / процентные пункты
+growth_spread,Годы,-14.495976553461709,-54.49394518801785,% / процентные пункты
+scenarios_revenue,Базовый,2025,71838.36,USD млн
+scenarios_revenue,Базовый,2026,76867.04520000001,USD млн
+scenarios_revenue,Базовый,2027,81479.06791200001,USD млн
+scenarios_revenue,Базовый,2028,85553.02130760002,USD млн
+scenarios_revenue,Базовый,2029,88975.14215990402,USD млн
+scenarios_revenue,Инвестиционный,2025,73168.70000000001,USD млн
+scenarios_revenue,Инвестиционный,2026,79753.88300000002,USD млн
+scenarios_revenue,Инвестиционный,2027,86134.19364000003,USD млн
+scenarios_revenue,Инвестиционный,2028,91302.24525840003,USD млн
+scenarios_revenue,Инвестиционный,2029,95867.35752132004,USD млн
+scenarios_revenue,Стресс,2025,67847.34,USD млн
+scenarios_revenue,Стресс,2026,69882.7602,USD млн
+scenarios_revenue,Стресс,2027,72678.07060800001,USD млн
+scenarios_revenue,Стресс,2028,74858.41272624001,USD млн
+scenarios_revenue,Стресс,2029,77104.16510802721,USD млн
+scenarios_nopat,Базовый,2025,1135.046088,USD млн
+scenarios_nopat,Базовый,2026,3339.8731139400006,USD млн
+scenarios_nopat,Базовый,2027,4827.6347737860015,USD млн
+scenarios_nopat,Базовый,2028,5744.885380805342,USD млн
+scenarios_nopat,Базовый,2029,6677.584419100796,USD млн
+scenarios_nopat,Инвестиционный,2025,867.0490950000001,USD млн
+scenarios_nopat,Инвестиционный,2026,3780.3340542000005,USD млн
+scenarios_nopat,Инвестиционный,2027,6124.141167804002,USD млн
+scenarios_nopat,Инвестиционный,2028,7573.521244184282,USD млн
+scenarios_nopat,Инвестиционный,2029,8709.549430811927,USD млн
+scenarios_nopat,Стресс,2025,-2035.4201999999998,USD млн
+scenarios_nopat,Стресс,2026,828.11070837,USD млн
+scenarios_nopat,Стресс,2027,1722.4702734096002,USD млн
+scenarios_nopat,Стресс,2028,2365.5258421491844,USD млн
+scenarios_nopat,Стресс,2029,2741.053069590367,USD млн
+scenarios_fcff,Базовый,2025,8847.005088,USD млн
+scenarios_fcff,Базовый,2026,2414.5950371400013,USD млн
+scenarios_fcff,Базовый,2027,3860.6473451700017,USD млн
+scenarios_fcff,Базовый,2028,4673.435637762542,USD млн
+scenarios_fcff,Базовый,2029,5609.882713181948,USD млн
+scenarios_fcff,Инвестиционный,2025,7295.229995000001,USD млн
+scenarios_fcff,Инвестиционный,2026,1552.3471391999997,USD млн
+scenarios_fcff,Инвестиционный,2027,3862.321045924001,USD млн
+scenarios_fcff,Инвестиционный,2028,6086.845061957881,USD млн
+scenarios_fcff,Инвестиционный,2029,7874.1338866975675,USD млн
+scenarios_fcff,Стресс,2025,6458.77872,USD млн
+scenarios_fcff,Стресс,2026,490.23095517000047,USD млн
+scenarios_fcff,Стресс,2027,1456.9157846495998,USD млн
+scenarios_fcff,Стресс,2028,2056.6440420651847,USD млн
+scenarios_fcff,Стресс,2029,2411.6760535949106,USD млн
+scenarios_economic_profit,Базовый,2025,-1328.163912,USD млн
+scenarios_economic_profit,Базовый,2026,1570.7394239400005,USD млн
+scenarios_economic_profit,Базовый,2027,2975.2260568740016,USD млн
+scenarios_economic_profit,Базовый,2028,3805.447795317902,USD млн
+scenarios_economic_profit,Базовый,2029,4641.716356739505,USD млн
+scenarios_economic_profit,Инвестиционный,2025,-1596.160905,USD млн
+scenarios_economic_profit,Инвестиционный,2026,1895.6603352000006,USD млн
+scenarios_economic_profit,Инвестиционный,2027,4038.948626454002,USD млн
+scenarios_economic_profit,Инвестиционный,2028,5284.764891865083,USD млн
+scenarios_economic_profit,Инвестиционный,2029,6286.992222092351,USD млн
+scenarios_economic_profit,Стресс,2025,-4909.1651999999995,USD млн
+scenarios_economic_profit,Стресс,2026,-1153.7434050299998,USD млн
+scenarios_economic_profit,Стресс,2027,-294.86121407639985,USD млн
+scenarios_economic_profit,Стресс,2028,320.3111333433844,USD млн
+scenarios_economic_profit,Стресс,2029,663.4057717757473,USD млн
+scenarios_invested_capital,Базовый,2025,19657.041,USD млн
+scenarios_invested_capital,Базовый,2026,20582.3190768,USD млн
+scenarios_invested_capital,Базовый,2027,21549.306505416,USD млн
+scenarios_invested_capital,Базовый,2028,22620.756248458798,USD млн
+scenarios_invested_capital,Базовый,2029,23688.457954377645,USD млн
+scenarios_invested_capital,Инвестиционный,2025,20940.8191,USD млн
+scenarios_invested_capital,Инвестиционный,2026,23168.806015000002,USD млн
+scenarios_invested_capital,Инвестиционный,2027,25430.62613688,USD млн
+scenarios_invested_capital,Инвестиционный,2028,26917.302319106402,USD млн
+scenarios_invested_capital,Инвестиционный,2029,27752.717863220765,USD млн
+scenarios_invested_capital,Стресс,2025,18874.80108,USD млн
+scenarios_invested_capital,Стресс,2026,19212.6808332,USD млн
+scenarios_invested_capital,Стресс,2027,19478.23532196,USD млн
+scenarios_invested_capital,Стресс,2028,19787.117122044,USD млн
+scenarios_invested_capital,Стресс,2029,20116.494138039456,USD млн
+bridge_base_recovery,Мост оценки,0,72786.43768358428,USD млн
+bridge_base_recovery,Мост оценки,1,26282.0,USD млн
+bridge_base_recovery,Мост оценки,2,-53864.0,USD млн
+bridge_base_recovery,Мост оценки,3,-8173.0,USD млн
+bridge_base_recovery,Мост оценки,4,37031.437683584285,USD млн
+sensitivity_base_recovery,WACC 7.0%,g 0.0%,89108.42723540163,USD млн
+sensitivity_base_recovery,WACC 7.0%,g 1.0%,94559.0456036954,USD млн
+sensitivity_base_recovery,WACC 7.0%,g 2.0%,102031.21047253486,USD млн
+sensitivity_base_recovery,WACC 7.0%,g 3.0%,113041.08171732929,USD млн
+sensitivity_base_recovery,WACC 7.0%,g 4.0%,131126.36571403366,USD млн
+sensitivity_base_recovery,WACC 8.0%,g 0.0%,77387.75729821081,USD млн
+sensitivity_base_recovery,WACC 8.0%,g 1.0%,80688.0401184165,USD млн
+sensitivity_base_recovery,WACC 8.0%,g 2.0%,84962.17688556813,USD млн
+sensitivity_base_recovery,WACC 8.0%,g 3.0%,90794.47996783326,USD млн
+sensitivity_base_recovery,WACC 8.0%,g 4.0%,99353.57410154706,USD млн
+sensitivity_base_recovery,WACC 9.0%,g 0.0%,68308.68910563228,USD млн
+sensitivity_base_recovery,WACC 9.0%,g 1.0%,70312.91214701367,USD млн
+sensitivity_base_recovery,WACC 9.0%,g 2.0%,72786.43768358428,USD млн
+sensitivity_base_recovery,WACC 9.0%,g 3.0%,75963.91696293869,USD млн
+sensitivity_base_recovery,WACC 9.0%,g 4.0%,80267.72223074718,USD млн
+sensitivity_base_recovery,WACC 10.0%,g 0.0%,61076.687221537606,USD млн
+sensitivity_base_recovery,WACC 10.0%,g 1.0%,62266.81584304469,USD млн
+sensitivity_base_recovery,WACC 10.0%,g 2.0%,63668.09631675465,USD млн
+sensitivity_base_recovery,WACC 10.0%,g 3.0%,65371.02229361155,USD млн
+sensitivity_base_recovery,WACC 10.0%,g 4.0%,67526.4165251889,USD млн
+sensitivity_base_recovery,WACC 11.0%,g 0.0%,55186.26413634435,USD млн
+sensitivity_base_recovery,WACC 11.0%,g 1.0%,55849.736497347534,USD млн
+sensitivity_base_recovery,WACC 11.0%,g 2.0%,56587.26158039331,USD млн
+sensitivity_base_recovery,WACC 11.0%,g 3.0%,57426.60915624764,USD млн
+sensitivity_base_recovery,WACC 11.0%,g 4.0%,58411.41743611421,USD млн
+bridge_investment_expansion,Мост оценки,0,93735.14767784611,USD млн
+bridge_investment_expansion,Мост оценки,1,26282.0,USD млн
+bridge_investment_expansion,Мост оценки,2,-53864.0,USD млн
+bridge_investment_expansion,Мост оценки,3,-8173.0,USD млн
+bridge_investment_expansion,Мост оценки,4,57980.14767784611,USD млн
+sensitivity_investment_expansion,WACC 7.0%,g 0.5%,114168.28041545385,USD млн
+sensitivity_investment_expansion,WACC 7.0%,g 1.5%,123904.80674164786,USD млн
+sensitivity_investment_expansion,WACC 7.0%,g 2.5%,137771.5419628583,USD млн
+sensitivity_investment_expansion,WACC 7.0%,g 3.5%,159308.66513195637,USD млн
+sensitivity_investment_expansion,WACC 7.0%,g 4.5%,197720.6417864072,USD млн
+sensitivity_investment_expansion,WACC 8.0%,g 0.5%,97577.49214298192,USD млн
+sensitivity_investment_expansion,WACC 8.0%,g 1.5%,103628.82765243792,USD млн
+sensitivity_investment_expansion,WACC 8.0%,g 2.5%,111726.68586672608,USD млн
+sensitivity_investment_expansion,WACC 8.0%,g 3.5%,123235.41525573452,USD млн
+sensitivity_investment_expansion,WACC 8.0%,g 4.5%,141078.61968350917,USD млн
+sensitivity_investment_expansion,WACC 9.0%,g 0.5%,84949.67676965003,USD млн
+sensitivity_investment_expansion,WACC 9.0%,g 1.5%,88810.6247302074,USD млн
+sensitivity_investment_expansion,WACC 9.0%,g 2.5%,93735.14767784611,USD млн
+sensitivity_investment_expansion,WACC 9.0%,g 3.5%,100303.37742370149,USD млн
+sensitivity_investment_expansion,WACC 9.0%,g 4.5%,109611.11849991791,USD млн
+sensitivity_investment_expansion,WACC 10.0%,g 0.5%,75030.53020022571,USD млн
+sensitivity_investment_expansion,WACC 10.0%,g 1.5%,77521.62912614158,USD млн
+sensitivity_investment_expansion,WACC 10.0%,g 2.5%,80574.01262361922,USD млн
+sensitivity_investment_expansion,WACC 10.0%,g 3.5%,84446.73511030251,USD млн
+sensitivity_investment_expansion,WACC 10.0%,g 4.5%,89587.25421666731,USD млн
+sensitivity_investment_expansion,WACC 11.0%,g 0.5%,67043.73645050463,USD млн
+sensitivity_investment_expansion,WACC 11.0%,g 1.5%,68645.42079601728,USD млн
+sensitivity_investment_expansion,WACC 11.0%,g 2.5%,70537.10324507061,USD млн
+sensitivity_investment_expansion,WACC 11.0%,g 3.5%,72834.78303908085,USD млн
+sensitivity_investment_expansion,WACC 11.0%,g 4.5%,75725.84356802818,USD млн
+bridge_stress_prolonged,Мост оценки,0,25415.596714593332,USD млн
+bridge_stress_prolonged,Мост оценки,1,26282.0,USD млн
+bridge_stress_prolonged,Мост оценки,2,-53864.0,USD млн
+bridge_stress_prolonged,Мост оценки,3,-8173.0,USD млн
+bridge_stress_prolonged,Мост оценки,4,-10339.403285406668,USD млн
+sensitivity_stress_prolonged,WACC 8.5%,g -0.5%,32010.78425203877,USD млн
+sensitivity_stress_prolonged,WACC 8.5%,g 0.5%,32066.95945200554,USD млн
+sensitivity_stress_prolonged,WACC 8.5%,g 1.5%,32074.08025200133,USD млн
+sensitivity_stress_prolonged,WACC 8.5%,g 2.5%,32007.619452040642,USD млн
+sensitivity_stress_prolonged,WACC 8.5%,g 3.5%,31823.428092149585,USD млн
+sensitivity_stress_prolonged,WACC 9.5%,g -0.5%,28787.135659147254,USD млн
+sensitivity_stress_prolonged,WACC 9.5%,g 0.5%,28607.57515764814,USD млн
+sensitivity_stress_prolonged,WACC 9.5%,g 1.5%,28328.712257592702,USD млн
+sensitivity_stress_prolonged,WACC 9.5%,g 2.5%,27907.988788171082,USD млн
+sensitivity_stress_prolonged,WACC 9.5%,g 3.5%,27274.474464700193,USD млн
+sensitivity_stress_prolonged,WACC 10.5%,g -0.5%,26160.323735856815,USD млн
+sensitivity_stress_prolonged,WACC 10.5%,g 0.5%,25845.994312566123,USD млн
+sensitivity_stress_prolonged,WACC 10.5%,g 1.5%,25415.596714593332,USD млн
+sensitivity_stress_prolonged,WACC 10.5%,g 2.5%,24825.605376432635,USD млн
+sensitivity_stress_prolonged,WACC 10.5%,g 3.5%,24007.62298086065,USD млн
+sensitivity_stress_prolonged,WACC 11.5%,g -0.5%,23980.45570774188,USD млн
+sensitivity_stress_prolonged,WACC 11.5%,g 0.5%,23591.482651645456,USD млн
+sensitivity_stress_prolonged,WACC 11.5%,g 1.5%,23084.951620608765,USD млн
+sensitivity_stress_prolonged,WACC 11.5%,g 2.5%,22421.67662298504,USD млн
+sensitivity_stress_prolonged,WACC 11.5%,g 3.5%,21542.87867130415,USD млн
+sensitivity_stress_prolonged,WACC 12.5%,g -0.5%,22143.80315305519,USD млн
+sensitivity_stress_prolonged,WACC 12.5%,g 0.5%,21716.91078520988,USD млн
+sensitivity_stress_prolonged,WACC 12.5%,g 1.5%,21177.8314022602,USD млн
+sensitivity_stress_prolonged,WACC 12.5%,g 2.5%,20492.908899674836,USD млн
+sensitivity_stress_prolonged,WACC 12.5%,g 3.5%,19613.528904241895,USD млн
+forecast_revenue_h3,История,2003,50256.0,USD млн
+forecast_revenue_h3,История,2004,51400.0,USD млн
+forecast_revenue_h3,История,2005,53621.0,USD млн
+forecast_revenue_h3,История,2006,61530.0,USD млн
+forecast_revenue_h3,История,2007,66387.0,USD млн
+forecast_revenue_h3,История,2008,60909.0,USD млн
+forecast_revenue_h3,История,2009,68281.0,USD млн
+forecast_revenue_h3,История,2010,64306.0,USD млн
+forecast_revenue_h3,История,2011,68735.0,USD млн
+forecast_revenue_h3,История,2012,81698.0,USD млн
+forecast_revenue_h3,История,2013,86623.0,USD млн
+forecast_revenue_h3,История,2014,90762.0,USD млн
+forecast_revenue_h3,История,2015,96114.0,USD млн
+forecast_revenue_h3,История,2016,93496.0,USD млн
+forecast_revenue_h3,История,2017,94005.0,USD млн
+forecast_revenue_h3,История,2018,101127.0,USD млн
+forecast_revenue_h3,История,2019,76559.0,USD млн
+forecast_revenue_h3,История,2020,58158.0,USD млн
+forecast_revenue_h3,История,2021,62286.0,USD млн
+forecast_revenue_h3,История,2022,66608.0,USD млн
+forecast_revenue_h3,История,2023,77794.0,USD млн
+forecast_revenue_h3,История,2024,66517.0,USD млн
+forecast_revenue_h3,Наивная,2024,66517.0,USD млн
+forecast_revenue_h3,Наивная,2025,66517.0,USD млн
+forecast_revenue_h3,Наивная,2026,66517.0,USD млн
+forecast_revenue_h3,Наивная,2027,66517.0,USD млн
+forecast_revenue_h3,Дрейф,2024,66517.0,USD млн
+forecast_revenue_h3,Дрейф,2025,67291.33333333333,USD млн
+forecast_revenue_h3,Дрейф,2026,68065.66666666667,USD млн
+forecast_revenue_h3,Дрейф,2027,68840.0,USD млн
+forecast_revenue_h3,Сглаживание SES,2024,66517.0,USD млн
+forecast_revenue_h3,Сглаживание SES,2025,66528.26580967389,USD млн
+forecast_revenue_h3,Сглаживание SES,2026,66528.26580967389,USD млн
+forecast_revenue_h3,Сглаживание SES,2027,66528.26580967389,USD млн
+backtest_revenue_h1_predictions,Факт,2011,68735.0,USD млн
+backtest_revenue_h1_predictions,Факт,2012,81698.0,USD млн
+backtest_revenue_h1_predictions,Факт,2013,86623.0,USD млн
+backtest_revenue_h1_predictions,Факт,2014,90762.0,USD млн
+backtest_revenue_h1_predictions,Факт,2015,96114.0,USD млн
+backtest_revenue_h1_predictions,Факт,2016,94571.0,USD млн
+backtest_revenue_h1_predictions,Факт,2017,93392.0,USD млн
+backtest_revenue_h1_predictions,Факт,2018,101127.0,USD млн
+backtest_revenue_h1_predictions,Факт,2019,76559.0,USD млн
+backtest_revenue_h1_predictions,Факт,2020,58158.0,USD млн
+backtest_revenue_h1_predictions,Факт,2021,62286.0,USD млн
+backtest_revenue_h1_predictions,Факт,2022,66608.0,USD млн
+backtest_revenue_h1_predictions,Факт,2023,77794.0,USD млн
+backtest_revenue_h1_predictions,Факт,2024,66517.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2011,64306.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2012,68735.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2013,81698.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2014,86623.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2015,90762.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2016,96114.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2017,94571.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2018,93392.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2019,101127.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2020,76559.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2021,58158.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2022,62286.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2023,66608.0,USD млн
+backtest_revenue_h1_predictions,Наивная,2024,77794.0,USD млн
+backtest_revenue_h1_predictions,Дрейф,2011,66313.14285714286,USD млн
+backtest_revenue_h1_predictions,Дрейф,2012,71044.875,USD млн
+backtest_revenue_h1_predictions,Дрейф,2013,85191.55555555556,USD млн
+backtest_revenue_h1_predictions,Дрейф,2014,90259.7,USD млн
+backtest_revenue_h1_predictions,Дрейф,2015,94444.36363636363,USD млн
+backtest_revenue_h1_predictions,Дрейф,2016,99935.5,USD млн
+backtest_revenue_h1_predictions,Дрейф,2017,97979.84615384616,USD млн
+backtest_revenue_h1_predictions,Дрейф,2018,96473.14285714286,USD млн
+backtest_revenue_h1_predictions,Дрейф,2019,104518.4,USD млн
+backtest_revenue_h1_predictions,Дрейф,2020,78202.9375,USD млн
+backtest_revenue_h1_predictions,Дрейф,2021,58622.82352941176,USD млн
+backtest_revenue_h1_predictions,Дрейф,2022,62954.333333333336,USD млн
+backtest_revenue_h1_predictions,Дрейф,2023,67468.63157894737,USD млн
+backtest_revenue_h1_predictions,Дрейф,2024,79170.9,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2011,64741.40289806161,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2012,68068.05096254194,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2013,81685.03257496763,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2014,86618.06203257496,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2015,90757.85606203257,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2016,96108.64385606203,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2017,94572.53764385606,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2018,93393.18053764384,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2019,101119.87749361266,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2020,78944.2745147697,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2021,58176.42556087749,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2022,62281.89042556088,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2023,66603.67389042556,USD млн
+backtest_revenue_h1_predictions,Сглаживание SES,2024,77782.80967389043,USD млн
+backtest_revenue_h1_errors,Наивная,2011,4429.0,USD млн
+backtest_revenue_h1_errors,Наивная,2012,12963.0,USD млн
+backtest_revenue_h1_errors,Наивная,2013,4925.0,USD млн
+backtest_revenue_h1_errors,Наивная,2014,4139.0,USD млн
+backtest_revenue_h1_errors,Наивная,2015,5352.0,USD млн
+backtest_revenue_h1_errors,Наивная,2016,-1543.0,USD млн
+backtest_revenue_h1_errors,Наивная,2017,-1179.0,USD млн
+backtest_revenue_h1_errors,Наивная,2018,7735.0,USD млн
+backtest_revenue_h1_errors,Наивная,2019,-24568.0,USD млн
+backtest_revenue_h1_errors,Наивная,2020,-18401.0,USD млн
+backtest_revenue_h1_errors,Наивная,2021,4128.0,USD млн
+backtest_revenue_h1_errors,Наивная,2022,4322.0,USD млн
+backtest_revenue_h1_errors,Наивная,2023,11186.0,USD млн
+backtest_revenue_h1_errors,Наивная,2024,-11277.0,USD млн
+backtest_revenue_h1_errors,Дрейф,2011,2421.857142857145,USD млн
+backtest_revenue_h1_errors,Дрейф,2012,10653.125,USD млн
+backtest_revenue_h1_errors,Дрейф,2013,1431.444444444438,USD млн
+backtest_revenue_h1_errors,Дрейф,2014,502.3000000000029,USD млн
+backtest_revenue_h1_errors,Дрейф,2015,1669.6363636363676,USD млн
+backtest_revenue_h1_errors,Дрейф,2016,-5364.5,USD млн
+backtest_revenue_h1_errors,Дрейф,2017,-4587.846153846156,USD млн
+backtest_revenue_h1_errors,Дрейф,2018,4653.857142857145,USD млн
+backtest_revenue_h1_errors,Дрейф,2019,-27959.399999999994,USD млн
+backtest_revenue_h1_errors,Дрейф,2020,-20044.9375,USD млн
+backtest_revenue_h1_errors,Дрейф,2021,3663.176470588238,USD млн
+backtest_revenue_h1_errors,Дрейф,2022,3653.6666666666642,USD млн
+backtest_revenue_h1_errors,Дрейф,2023,10325.368421052626,USD млн
+backtest_revenue_h1_errors,Дрейф,2024,-12653.899999999994,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2011,3993.597101938387,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2012,13629.949037458064,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2013,4937.967425032373,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2014,4143.937967425038,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2015,5356.143937967427,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2016,-1537.64385606203,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2017,-1180.5376438560634,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2018,7733.819462356158,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2019,-24560.877493612657,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2020,-20786.2745147697,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2021,4109.574439122509,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2022,4326.1095744391205,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2023,11190.326109574438,USD млн
+backtest_revenue_h1_errors,Сглаживание SES,2024,-11265.809673890428,USD млн
+errors_revenue_1_mae,Ошибка · меньше лучше,0,8296.214285714286,USD млн
+errors_revenue_1_mae,Ошибка · меньше лучше,1,7827.501093282056,USD млн
+errors_revenue_1_mae,Ошибка · меньше лучше,2,8482.326302678885,USD млн
+backtest_revenue_h3_predictions,Факт,2013,86623.0,USD млн
+backtest_revenue_h3_predictions,Факт,2014,90762.0,USD млн
+backtest_revenue_h3_predictions,Факт,2015,96114.0,USD млн
+backtest_revenue_h3_predictions,Факт,2016,94571.0,USD млн
+backtest_revenue_h3_predictions,Факт,2017,93392.0,USD млн
+backtest_revenue_h3_predictions,Факт,2018,101127.0,USD млн
+backtest_revenue_h3_predictions,Факт,2019,76559.0,USD млн
+backtest_revenue_h3_predictions,Факт,2020,58158.0,USD млн
+backtest_revenue_h3_predictions,Факт,2021,62286.0,USD млн
+backtest_revenue_h3_predictions,Факт,2022,66608.0,USD млн
+backtest_revenue_h3_predictions,Факт,2023,77794.0,USD млн
+backtest_revenue_h3_predictions,Факт,2024,66517.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2013,64306.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2014,68735.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2015,81698.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2016,86623.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2017,90762.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2018,96114.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2019,94571.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2020,93392.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2021,101127.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2022,76559.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2023,58158.0,USD млн
+backtest_revenue_h3_predictions,Наивная,2024,62286.0,USD млн
+backtest_revenue_h3_predictions,Дрейф,2013,70327.42857142857,USD млн
+backtest_revenue_h3_predictions,Дрейф,2014,75664.625,USD млн
+backtest_revenue_h3_predictions,Дрейф,2015,92178.66666666667,USD млн
+backtest_revenue_h3_predictions,Дрейф,2016,97533.1,USD млн
+backtest_revenue_h3_predictions,Дрейф,2017,101809.09090909091,USD млн
+backtest_revenue_h3_predictions,Дрейф,2018,107578.5,USD млн
+backtest_revenue_h3_predictions,Дрейф,2019,104797.53846153847,USD млн
+backtest_revenue_h3_predictions,Дрейф,2020,102635.42857142858,USD млн
+backtest_revenue_h3_predictions,Дрейф,2021,111301.2,USD млн
+backtest_revenue_h3_predictions,Дрейф,2022,81490.8125,USD млн
+backtest_revenue_h3_predictions,Дрейф,2023,59552.470588235294,USD млн
+backtest_revenue_h3_predictions,Дрейф,2024,64291.0,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2013,64741.40289806161,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2014,68068.05096254194,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2015,81685.03257496763,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2016,86618.06203257496,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2017,90757.85606203257,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2018,96108.64385606203,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2019,94572.53764385606,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2020,93393.18053764384,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2021,101119.87749361266,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2022,78944.2745147697,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2023,58176.42556087749,USD млн
+backtest_revenue_h3_predictions,Сглаживание SES,2024,62281.89042556088,USD млн
+backtest_revenue_h3_errors,Наивная,2013,22317.0,USD млн
+backtest_revenue_h3_errors,Наивная,2014,22027.0,USD млн
+backtest_revenue_h3_errors,Наивная,2015,14416.0,USD млн
+backtest_revenue_h3_errors,Наивная,2016,7948.0,USD млн
+backtest_revenue_h3_errors,Наивная,2017,2630.0,USD млн
+backtest_revenue_h3_errors,Наивная,2018,5013.0,USD млн
+backtest_revenue_h3_errors,Наивная,2019,-18012.0,USD млн
+backtest_revenue_h3_errors,Наивная,2020,-35234.0,USD млн
+backtest_revenue_h3_errors,Наивная,2021,-38841.0,USD млн
+backtest_revenue_h3_errors,Наивная,2022,-9951.0,USD млн
+backtest_revenue_h3_errors,Наивная,2023,19636.0,USD млн
+backtest_revenue_h3_errors,Наивная,2024,4231.0,USD млн
+backtest_revenue_h3_errors,Дрейф,2013,16295.571428571435,USD млн
+backtest_revenue_h3_errors,Дрейф,2014,15097.375,USD млн
+backtest_revenue_h3_errors,Дрейф,2015,3935.3333333333285,USD млн
+backtest_revenue_h3_errors,Дрейф,2016,-2962.100000000006,USD млн
+backtest_revenue_h3_errors,Дрейф,2017,-8417.090909090912,USD млн
+backtest_revenue_h3_errors,Дрейф,2018,-6451.5,USD млн
+backtest_revenue_h3_errors,Дрейф,2019,-28238.53846153847,USD млн
+backtest_revenue_h3_errors,Дрейф,2020,-44477.42857142858,USD млн
+backtest_revenue_h3_errors,Дрейф,2021,-49015.2,USD млн
+backtest_revenue_h3_errors,Дрейф,2022,-14882.8125,USD млн
+backtest_revenue_h3_errors,Дрейф,2023,18241.529411764706,USD млн
+backtest_revenue_h3_errors,Дрейф,2024,2226.0,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2013,21881.597101938387,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2014,22693.949037458064,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2015,14428.967425032373,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2016,7952.937967425038,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2017,2634.1439379674266,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2018,5018.35614393797,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2019,-18013.537643856063,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2020,-35235.18053764384,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2021,-38833.87749361266,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2022,-12336.274514769699,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2023,19617.57443912251,USD млн
+backtest_revenue_h3_errors,Сглаживание SES,2024,4235.1095744391205,USD млн
+errors_revenue_3_mae,Ошибка · меньше лучше,0,16688.0,USD млн
+errors_revenue_3_mae,Ошибка · меньше лучше,1,17520.039967977285,USD млн
+errors_revenue_3_mae,Ошибка · меньше лучше,2,16906.792151433598,USD млн
+forecast_ebit_h3,История,2003,398.0,USD млн
+forecast_ebit_h3,История,2004,2007.0,USD млн
+forecast_ebit_h3,История,2005,2812.0,USD млн
+forecast_ebit_h3,История,2006,3014.0,USD млн
+forecast_ebit_h3,История,2007,5830.0,USD млн
+forecast_ebit_h3,История,2008,3950.0,USD млн
+forecast_ebit_h3,История,2009,2096.0,USD млн
+forecast_ebit_h3,История,2010,4971.0,USD млн
+forecast_ebit_h3,История,2011,5823.0,USD млн
+forecast_ebit_h3,История,2012,6290.0,USD млн
+forecast_ebit_h3,История,2013,6562.0,USD млн
+forecast_ebit_h3,История,2014,7473.0,USD млн
+forecast_ebit_h3,История,2015,7443.0,USD млн
+forecast_ebit_h3,История,2016,6527.0,USD млн
+forecast_ebit_h3,История,2017,10344.0,USD млн
+forecast_ebit_h3,История,2018,11987.0,USD млн
+forecast_ebit_h3,История,2019,-1975.0,USD млн
+forecast_ebit_h3,История,2020,-12767.0,USD млн
+forecast_ebit_h3,История,2021,-2870.0,USD млн
+forecast_ebit_h3,История,2022,-3519.0,USD млн
+forecast_ebit_h3,История,2023,-773.0,USD млн
+forecast_ebit_h3,История,2024,-10707.0,USD млн
+forecast_ebit_h3,Наивная,2024,-10707.0,USD млн
+forecast_ebit_h3,Наивная,2025,-10707.0,USD млн
+forecast_ebit_h3,Наивная,2026,-10707.0,USD млн
+forecast_ebit_h3,Наивная,2027,-10707.0,USD млн
+forecast_ebit_h3,Дрейф,2024,-10707.0,USD млн
+forecast_ebit_h3,Дрейф,2025,-11235.809523809523,USD млн
+forecast_ebit_h3,Дрейф,2026,-11764.619047619048,USD млн
+forecast_ebit_h3,Дрейф,2027,-12293.428571428572,USD млн
+forecast_ebit_h3,Сглаживание SES,2024,-10707.0,USD млн
+forecast_ebit_h3,Сглаживание SES,2025,-8958.98318538878,USD млн
+forecast_ebit_h3,Сглаживание SES,2026,-8958.98318538878,USD млн
+forecast_ebit_h3,Сглаживание SES,2027,-8958.98318538878,USD млн
+backtest_ebit_h1_predictions,Факт,2011,5844.0,USD млн
+backtest_ebit_h1_predictions,Факт,2012,6311.0,USD млн
+backtest_ebit_h1_predictions,Факт,2013,6562.0,USD млн
+backtest_ebit_h1_predictions,Факт,2014,7473.0,USD млн
+backtest_ebit_h1_predictions,Факт,2015,7443.0,USD млн
+backtest_ebit_h1_predictions,Факт,2016,5834.0,USD млн
+backtest_ebit_h1_predictions,Факт,2017,10278.0,USD млн
+backtest_ebit_h1_predictions,Факт,2018,11987.0,USD млн
+backtest_ebit_h1_predictions,Факт,2019,-1975.0,USD млн
+backtest_ebit_h1_predictions,Факт,2020,-12767.0,USD млн
+backtest_ebit_h1_predictions,Факт,2021,-2902.0,USD млн
+backtest_ebit_h1_predictions,Факт,2022,-3547.0,USD млн
+backtest_ebit_h1_predictions,Факт,2023,-773.0,USD млн
+backtest_ebit_h1_predictions,Факт,2024,-10707.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2011,4971.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2012,5844.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2013,6311.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2014,6562.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2015,7473.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2016,7443.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2017,5834.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2018,10278.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2019,11987.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2020,-1975.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2021,-12767.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2022,-2902.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2023,-3547.0,USD млн
+backtest_ebit_h1_predictions,Наивная,2024,-773.0,USD млн
+backtest_ebit_h1_predictions,Дрейф,2011,5624.285714285715,USD млн
+backtest_ebit_h1_predictions,Дрейф,2012,6524.75,USD млн
+backtest_ebit_h1_predictions,Дрейф,2013,6968.0,USD млн
+backtest_ebit_h1_predictions,Дрейф,2014,7178.4,USD млн
+backtest_ebit_h1_predictions,Дрейф,2015,8116.181818181818,USD млн
+backtest_ebit_h1_predictions,Дрейф,2016,8030.083333333333,USD млн
+backtest_ebit_h1_predictions,Дрейф,2017,6252.153846153846,USD млн
+backtest_ebit_h1_predictions,Дрейф,2018,10983.714285714286,USD млн
+backtest_ebit_h1_predictions,Дрейф,2019,12759.6,USD млн
+backtest_ebit_h1_predictions,Дрейф,2020,-2123.3125,USD млн
+backtest_ebit_h1_predictions,Дрейф,2021,-13541.411764705883,USD млн
+backtest_ebit_h1_predictions,Дрейф,2022,-3085.3333333333335,USD млн
+backtest_ebit_h1_predictions,Дрейф,2023,-3754.6315789473683,USD млн
+backtest_ebit_h1_predictions,Дрейф,2024,-831.55,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2011,4209.653036420734,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2012,5471.867086439919,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2013,6194.001284821209,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2014,6504.998969005511,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2015,7350.637697112997,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2016,7432.261362842977,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2017,6061.884412202546,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2018,8985.280842237995,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2019,11985.35318391603,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2020,5447.206699784206,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2021,-12756.194039646816,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2022,-2911.8541940396467,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2023,-3546.3648541940397,USD млн
+backtest_ebit_h1_predictions,Сглаживание SES,2024,-775.745360886194,USD млн
+backtest_ebit_h1_errors,Наивная,2011,873.0,USD млн
+backtest_ebit_h1_errors,Наивная,2012,467.0,USD млн
+backtest_ebit_h1_errors,Наивная,2013,251.0,USD млн
+backtest_ebit_h1_errors,Наивная,2014,911.0,USD млн
+backtest_ebit_h1_errors,Наивная,2015,-30.0,USD млн
+backtest_ebit_h1_errors,Наивная,2016,-1609.0,USD млн
+backtest_ebit_h1_errors,Наивная,2017,4444.0,USD млн
+backtest_ebit_h1_errors,Наивная,2018,1709.0,USD млн
+backtest_ebit_h1_errors,Наивная,2019,-13962.0,USD млн
+backtest_ebit_h1_errors,Наивная,2020,-10792.0,USD млн
+backtest_ebit_h1_errors,Наивная,2021,9865.0,USD млн
+backtest_ebit_h1_errors,Наивная,2022,-645.0,USD млн
+backtest_ebit_h1_errors,Наивная,2023,2774.0,USD млн
+backtest_ebit_h1_errors,Наивная,2024,-9934.0,USD млн
+backtest_ebit_h1_errors,Дрейф,2011,219.71428571428532,USD млн
+backtest_ebit_h1_errors,Дрейф,2012,-213.75,USD млн
+backtest_ebit_h1_errors,Дрейф,2013,-406.0,USD млн
+backtest_ebit_h1_errors,Дрейф,2014,294.60000000000036,USD млн
+backtest_ebit_h1_errors,Дрейф,2015,-673.181818181818,USD млн
+backtest_ebit_h1_errors,Дрейф,2016,-2196.083333333333,USD млн
+backtest_ebit_h1_errors,Дрейф,2017,4025.8461538461543,USD млн
+backtest_ebit_h1_errors,Дрейф,2018,1003.2857142857138,USD млн
+backtest_ebit_h1_errors,Дрейф,2019,-14734.6,USD млн
+backtest_ebit_h1_errors,Дрейф,2020,-10643.6875,USD млн
+backtest_ebit_h1_errors,Дрейф,2021,10639.411764705883,USD млн
+backtest_ebit_h1_errors,Дрейф,2022,-461.6666666666665,USD млн
+backtest_ebit_h1_errors,Дрейф,2023,2981.6315789473683,USD млн
+backtest_ebit_h1_errors,Дрейф,2024,-9875.45,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2011,1634.3469635792662,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2012,839.1329135600809,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2013,367.9987151787909,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2014,968.0010309944892,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2015,92.36230288700335,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2016,-1598.2613628429772,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2017,4216.115587797454,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2018,3001.719157762005,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2019,-13960.35318391603,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2020,-18214.206699784205,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2021,9854.194039646816,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2022,-635.1458059603533,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2023,2773.3648541940397,USD млн
+backtest_ebit_h1_errors,Сглаживание SES,2024,-9931.254639113806,USD млн
+errors_ebit_1_mae,Ошибка · меньше лучше,0,4161.857142857143,USD млн
+errors_ebit_1_mae,Ошибка · меньше лучше,1,4169.207772548659,USD млн
+errors_ebit_1_mae,Ошибка · меньше лучше,2,4863.318375515523,USD млн
+backtest_ebit_h3_predictions,Факт,2013,6562.0,USD млн
+backtest_ebit_h3_predictions,Факт,2014,7473.0,USD млн
+backtest_ebit_h3_predictions,Факт,2015,7443.0,USD млн
+backtest_ebit_h3_predictions,Факт,2016,5834.0,USD млн
+backtest_ebit_h3_predictions,Факт,2017,10278.0,USD млн
+backtest_ebit_h3_predictions,Факт,2018,11987.0,USD млн
+backtest_ebit_h3_predictions,Факт,2019,-1975.0,USD млн
+backtest_ebit_h3_predictions,Факт,2020,-12767.0,USD млн
+backtest_ebit_h3_predictions,Факт,2021,-2902.0,USD млн
+backtest_ebit_h3_predictions,Факт,2022,-3547.0,USD млн
+backtest_ebit_h3_predictions,Факт,2023,-773.0,USD млн
+backtest_ebit_h3_predictions,Факт,2024,-10707.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2013,4971.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2014,5844.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2015,6311.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2016,6562.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2017,7473.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2018,7443.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2019,5834.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2020,10278.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2021,11987.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2022,-1975.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2023,-12767.0,USD млн
+backtest_ebit_h3_predictions,Наивная,2024,-2902.0,USD млн
+backtest_ebit_h3_predictions,Дрейф,2013,6930.857142857143,USD млн
+backtest_ebit_h3_predictions,Дрейф,2014,7886.25,USD млн
+backtest_ebit_h3_predictions,Дрейф,2015,8282.0,USD млн
+backtest_ebit_h3_predictions,Дрейф,2016,8411.2,USD млн
+backtest_ebit_h3_predictions,Дрейф,2017,9402.545454545454,USD млн
+backtest_ebit_h3_predictions,Дрейф,2018,9204.25,USD млн
+backtest_ebit_h3_predictions,Дрейф,2019,7088.461538461538,USD млн
+backtest_ebit_h3_predictions,Дрейф,2020,12395.142857142857,USD млн
+backtest_ebit_h3_predictions,Дрейф,2021,14304.8,USD млн
+backtest_ebit_h3_predictions,Дрейф,2022,-2419.9375,USD млн
+backtest_ebit_h3_predictions,Дрейф,2023,-15090.235294117647,USD млн
+backtest_ebit_h3_predictions,Дрейф,2024,-3452.0,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2013,4209.653036420734,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2014,5471.867086439919,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2015,6194.001284821209,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2016,6504.998969005511,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2017,7350.637697112997,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2018,7432.261362842977,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2019,6061.884412202546,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2020,8985.280842237995,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2021,11985.35318391603,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2022,5447.206699784206,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2023,-12756.194039646816,USD млн
+backtest_ebit_h3_predictions,Сглаживание SES,2024,-2911.8541940396467,USD млн
+backtest_ebit_h3_errors,Наивная,2013,1591.0,USD млн
+backtest_ebit_h3_errors,Наивная,2014,1629.0,USD млн
+backtest_ebit_h3_errors,Наивная,2015,1132.0,USD млн
+backtest_ebit_h3_errors,Наивная,2016,-728.0,USD млн
+backtest_ebit_h3_errors,Наивная,2017,2805.0,USD млн
+backtest_ebit_h3_errors,Наивная,2018,4544.0,USD млн
+backtest_ebit_h3_errors,Наивная,2019,-7809.0,USD млн
+backtest_ebit_h3_errors,Наивная,2020,-23045.0,USD млн
+backtest_ebit_h3_errors,Наивная,2021,-14889.0,USD млн
+backtest_ebit_h3_errors,Наивная,2022,-1572.0,USD млн
+backtest_ebit_h3_errors,Наивная,2023,11994.0,USD млн
+backtest_ebit_h3_errors,Наивная,2024,-7805.0,USD млн
+backtest_ebit_h3_errors,Дрейф,2013,-368.8571428571431,USD млн
+backtest_ebit_h3_errors,Дрейф,2014,-413.25,USD млн
+backtest_ebit_h3_errors,Дрейф,2015,-839.0,USD млн
+backtest_ebit_h3_errors,Дрейф,2016,-2577.2000000000007,USD млн
+backtest_ebit_h3_errors,Дрейф,2017,875.454545454546,USD млн
+backtest_ebit_h3_errors,Дрейф,2018,2782.75,USD млн
+backtest_ebit_h3_errors,Дрейф,2019,-9063.461538461539,USD млн
+backtest_ebit_h3_errors,Дрейф,2020,-25162.142857142855,USD млн
+backtest_ebit_h3_errors,Дрейф,2021,-17206.8,USD млн
+backtest_ebit_h3_errors,Дрейф,2022,-1127.0625,USD млн
+backtest_ebit_h3_errors,Дрейф,2023,14317.235294117647,USD млн
+backtest_ebit_h3_errors,Дрейф,2024,-7255.0,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2013,2352.3469635792662,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2014,2001.1329135600809,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2015,1248.998715178791,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2016,-670.9989690055108,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2017,2927.3623028870034,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2018,4554.738637157023,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2019,-8036.884412202546,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2020,-21752.280842237997,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2021,-14887.35318391603,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2022,-8994.206699784205,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2023,11983.194039646816,USD млн
+backtest_ebit_h3_errors,Сглаживание SES,2024,-7795.145805960354,USD млн
+errors_ebit_3_mae,Ошибка · меньше лучше,0,6628.583333333333,USD млн
+errors_ebit_3_mae,Ошибка · меньше лучше,1,6832.351156502812,USD млн
+errors_ebit_3_mae,Ошибка · меньше лучше,2,7267.053623759634,USD млн
+forecast_cfo_h3,История,2003,2776.0,USD млн
+forecast_cfo_h3,История,2004,3504.0,USD млн
+forecast_cfo_h3,История,2005,7000.0,USD млн
+forecast_cfo_h3,История,2006,7499.0,USD млн
+forecast_cfo_h3,История,2007,9584.0,USD млн
+forecast_cfo_h3,История,2008,-401.0,USD млн
+forecast_cfo_h3,История,2009,5603.0,USD млн
+forecast_cfo_h3,История,2010,2952.0,USD млн
+forecast_cfo_h3,История,2011,4023.0,USD млн
+forecast_cfo_h3,История,2012,7508.0,USD млн
+forecast_cfo_h3,История,2013,8179.0,USD млн
+forecast_cfo_h3,История,2014,8858.0,USD млн
+forecast_cfo_h3,История,2015,9363.0,USD млн
+forecast_cfo_h3,История,2016,10496.0,USD млн
+forecast_cfo_h3,История,2017,13346.0,USD млн
+forecast_cfo_h3,История,2018,15322.0,USD млн
+forecast_cfo_h3,История,2019,-2446.0,USD млн
+forecast_cfo_h3,История,2020,-18410.0,USD млн
+forecast_cfo_h3,История,2021,-3416.0,USD млн
+forecast_cfo_h3,История,2022,3512.0,USD млн
+forecast_cfo_h3,История,2023,5960.0,USD млн
+forecast_cfo_h3,История,2024,-12080.0,USD млн
+forecast_cfo_h3,Наивная,2024,-12080.0,USD млн
+forecast_cfo_h3,Наивная,2025,-12080.0,USD млн
+forecast_cfo_h3,Наивная,2026,-12080.0,USD млн
+forecast_cfo_h3,Наивная,2027,-12080.0,USD млн
+forecast_cfo_h3,Дрейф,2024,-12080.0,USD млн
+forecast_cfo_h3,Дрейф,2025,-12787.42857142857,USD млн
+forecast_cfo_h3,Дрейф,2026,-13494.857142857143,USD млн
+forecast_cfo_h3,Дрейф,2027,-14202.285714285714,USD млн
+forecast_cfo_h3,Сглаживание SES,2024,-12080.0,USD млн
+forecast_cfo_h3,Сглаживание SES,2025,-2839.9921167286193,USD млн
+forecast_cfo_h3,Сглаживание SES,2026,-2839.9921167286193,USD млн
+forecast_cfo_h3,Сглаживание SES,2027,-2839.9921167286193,USD млн
+backtest_cfo_h1_predictions,Факт,2011,4023.0,USD млн
+backtest_cfo_h1_predictions,Факт,2012,7508.0,USD млн
+backtest_cfo_h1_predictions,Факт,2013,8179.0,USD млн
+backtest_cfo_h1_predictions,Факт,2014,8858.0,USD млн
+backtest_cfo_h1_predictions,Факт,2015,9363.0,USD млн
+backtest_cfo_h1_predictions,Факт,2016,10499.0,USD млн
+backtest_cfo_h1_predictions,Факт,2017,13344.0,USD млн
+backtest_cfo_h1_predictions,Факт,2018,15322.0,USD млн
+backtest_cfo_h1_predictions,Факт,2019,-2446.0,USD млн
+backtest_cfo_h1_predictions,Факт,2020,-18410.0,USD млн
+backtest_cfo_h1_predictions,Факт,2021,-3416.0,USD млн
+backtest_cfo_h1_predictions,Факт,2022,3512.0,USD млн
+backtest_cfo_h1_predictions,Факт,2023,5960.0,USD млн
+backtest_cfo_h1_predictions,Факт,2024,-12080.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2011,2952.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2012,4023.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2013,7508.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2014,8179.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2015,8858.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2016,9363.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2017,10499.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2018,13344.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2019,15322.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2020,-2446.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2021,-18410.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2022,-3416.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2023,3512.0,USD млн
+backtest_cfo_h1_predictions,Наивная,2024,5960.0,USD млн
+backtest_cfo_h1_predictions,Дрейф,2011,2977.1428571428573,USD млн
+backtest_cfo_h1_predictions,Дрейф,2012,4178.875,USD млн
+backtest_cfo_h1_predictions,Дрейф,2013,8033.777777777777,USD млн
+backtest_cfo_h1_predictions,Дрейф,2014,8719.3,USD млн
+backtest_cfo_h1_predictions,Дрейф,2015,9410.90909090909,USD млн
+backtest_cfo_h1_predictions,Дрейф,2016,9911.916666666666,USD млн
+backtest_cfo_h1_predictions,Дрейф,2017,11093.076923076924,USD млн
+backtest_cfo_h1_predictions,Дрейф,2018,14098.857142857143,USD млн
+backtest_cfo_h1_predictions,Дрейф,2019,16158.4,USD млн
+backtest_cfo_h1_predictions,Дрейф,2020,-2772.375,USD млн
+backtest_cfo_h1_predictions,Дрейф,2021,-19656.235294117647,USD млн
+backtest_cfo_h1_predictions,Дрейф,2022,-3760.0,USD млн
+backtest_cfo_h1_predictions,Дрейф,2023,3550.7368421052633,USD млн
+backtest_cfo_h1_predictions,Дрейф,2024,6119.2,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2011,4134.217819167672,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2012,4114.649959281044,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2013,4760.89593270706,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2014,5660.529789450814,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2015,6909.423723017559,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2016,8230.412919340253,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2017,9479.898384530072,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2018,11756.672371899163,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2019,14162.084214641849,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2020,7572.224276706789,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2021,-18394.01823397885,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2022,-5888.095797243803,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2023,3505.057021981766,USD млн
+backtest_cfo_h1_predictions,Сглаживание SES,2024,5957.545057021982,USD млн
+backtest_cfo_h1_errors,Наивная,2011,1071.0,USD млн
+backtest_cfo_h1_errors,Наивная,2012,3485.0,USD млн
+backtest_cfo_h1_errors,Наивная,2013,671.0,USD млн
+backtest_cfo_h1_errors,Наивная,2014,679.0,USD млн
+backtest_cfo_h1_errors,Наивная,2015,505.0,USD млн
+backtest_cfo_h1_errors,Наивная,2016,1136.0,USD млн
+backtest_cfo_h1_errors,Наивная,2017,2845.0,USD млн
+backtest_cfo_h1_errors,Наивная,2018,1978.0,USD млн
+backtest_cfo_h1_errors,Наивная,2019,-17768.0,USD млн
+backtest_cfo_h1_errors,Наивная,2020,-15964.0,USD млн
+backtest_cfo_h1_errors,Наивная,2021,14994.0,USD млн
+backtest_cfo_h1_errors,Наивная,2022,6928.0,USD млн
+backtest_cfo_h1_errors,Наивная,2023,2448.0,USD млн
+backtest_cfo_h1_errors,Наивная,2024,-18040.0,USD млн
+backtest_cfo_h1_errors,Дрейф,2011,1045.8571428571427,USD млн
+backtest_cfo_h1_errors,Дрейф,2012,3329.125,USD млн
+backtest_cfo_h1_errors,Дрейф,2013,145.22222222222263,USD млн
+backtest_cfo_h1_errors,Дрейф,2014,138.70000000000073,USD млн
+backtest_cfo_h1_errors,Дрейф,2015,-47.90909090909008,USD млн
+backtest_cfo_h1_errors,Дрейф,2016,587.0833333333339,USD млн
+backtest_cfo_h1_errors,Дрейф,2017,2250.923076923076,USD млн
+backtest_cfo_h1_errors,Дрейф,2018,1223.1428571428569,USD млн
+backtest_cfo_h1_errors,Дрейф,2019,-18604.4,USD млн
+backtest_cfo_h1_errors,Дрейф,2020,-15637.625,USD млн
+backtest_cfo_h1_errors,Дрейф,2021,16240.235294117647,USD млн
+backtest_cfo_h1_errors,Дрейф,2022,7272.0,USD млн
+backtest_cfo_h1_errors,Дрейф,2023,2409.2631578947367,USD млн
+backtest_cfo_h1_errors,Дрейф,2024,-18199.2,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2011,-111.21781916767213,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2012,3393.350040718956,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2013,3418.1040672929403,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2014,3197.470210549186,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2015,2453.5762769824414,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2016,2268.587080659747,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2017,3864.101615469928,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2018,3565.3276281008366,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2019,-16608.08421464185,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2020,-25982.224276706787,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2021,14978.018233978852,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2022,9400.095797243803,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2023,2454.942978018234,USD млн
+backtest_cfo_h1_errors,Сглаживание SES,2024,-18037.545057021984,USD млн
+errors_cfo_1_mae,Ошибка · меньше лучше,0,6322.285714285715,USD млн
+errors_cfo_1_mae,Ошибка · меньше лучше,1,6223.620441100007,USD млн
+errors_cfo_1_mae,Ошибка · меньше лучше,2,7838.0460926109445,USD млн
+backtest_cfo_h3_predictions,Факт,2013,8179.0,USD млн
+backtest_cfo_h3_predictions,Факт,2014,8858.0,USD млн
+backtest_cfo_h3_predictions,Факт,2015,9363.0,USD млн
+backtest_cfo_h3_predictions,Факт,2016,10499.0,USD млн
+backtest_cfo_h3_predictions,Факт,2017,13344.0,USD млн
+backtest_cfo_h3_predictions,Факт,2018,15322.0,USD млн
+backtest_cfo_h3_predictions,Факт,2019,-2446.0,USD млн
+backtest_cfo_h3_predictions,Факт,2020,-18410.0,USD млн
+backtest_cfo_h3_predictions,Факт,2021,-3416.0,USD млн
+backtest_cfo_h3_predictions,Факт,2022,3512.0,USD млн
+backtest_cfo_h3_predictions,Факт,2023,5960.0,USD млн
+backtest_cfo_h3_predictions,Факт,2024,-12080.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2013,2952.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2014,4023.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2015,7508.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2016,8179.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2017,8858.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2018,9363.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2019,10499.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2020,13344.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2021,15322.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2022,-2446.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2023,-18410.0,USD млн
+backtest_cfo_h3_predictions,Наивная,2024,-3416.0,USD млн
+backtest_cfo_h3_predictions,Дрейф,2013,3027.4285714285716,USD млн
+backtest_cfo_h3_predictions,Дрейф,2014,4490.625,USD млн
+backtest_cfo_h3_predictions,Дрейф,2015,9085.333333333334,USD млн
+backtest_cfo_h3_predictions,Дрейф,2016,9799.9,USD млн
+backtest_cfo_h3_predictions,Дрейф,2017,10516.727272727272,USD млн
+backtest_cfo_h3_predictions,Дрейф,2018,11009.75,USD млн
+backtest_cfo_h3_predictions,Дрейф,2019,12281.23076923077,USD млн
+backtest_cfo_h3_predictions,Дрейф,2020,15608.571428571428,USD млн
+backtest_cfo_h3_predictions,Дрейф,2021,17831.2,USD млн
+backtest_cfo_h3_predictions,Дрейф,2022,-3425.125,USD млн
+backtest_cfo_h3_predictions,Дрейф,2023,-22148.70588235294,USD млн
+backtest_cfo_h3_predictions,Дрейф,2024,-4448.0,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2013,4134.217819167672,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2014,4114.649959281044,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2015,4760.89593270706,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2016,5660.529789450814,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2017,6909.423723017559,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2018,8230.412919340253,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2019,9479.898384530072,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2020,11756.672371899163,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2021,14162.084214641849,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2022,7572.224276706789,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2023,-18394.01823397885,USD млн
+backtest_cfo_h3_predictions,Сглаживание SES,2024,-5888.095797243803,USD млн
+backtest_cfo_h3_errors,Наивная,2013,5227.0,USD млн
+backtest_cfo_h3_errors,Наивная,2014,4835.0,USD млн
+backtest_cfo_h3_errors,Наивная,2015,1855.0,USD млн
+backtest_cfo_h3_errors,Наивная,2016,2320.0,USD млн
+backtest_cfo_h3_errors,Наивная,2017,4486.0,USD млн
+backtest_cfo_h3_errors,Наивная,2018,5959.0,USD млн
+backtest_cfo_h3_errors,Наивная,2019,-12945.0,USD млн
+backtest_cfo_h3_errors,Наивная,2020,-31754.0,USD млн
+backtest_cfo_h3_errors,Наивная,2021,-18738.0,USD млн
+backtest_cfo_h3_errors,Наивная,2022,5958.0,USD млн
+backtest_cfo_h3_errors,Наивная,2023,24370.0,USD млн
+backtest_cfo_h3_errors,Наивная,2024,-8664.0,USD млн
+backtest_cfo_h3_errors,Дрейф,2013,5151.571428571428,USD млн
+backtest_cfo_h3_errors,Дрейф,2014,4367.375,USD млн
+backtest_cfo_h3_errors,Дрейф,2015,277.66666666666606,USD млн
+backtest_cfo_h3_errors,Дрейф,2016,699.1000000000004,USD млн
+backtest_cfo_h3_errors,Дрейф,2017,2827.272727272728,USD млн
+backtest_cfo_h3_errors,Дрейф,2018,4312.25,USD млн
+backtest_cfo_h3_errors,Дрейф,2019,-14727.23076923077,USD млн
+backtest_cfo_h3_errors,Дрейф,2020,-34018.57142857143,USD млн
+backtest_cfo_h3_errors,Дрейф,2021,-21247.2,USD млн
+backtest_cfo_h3_errors,Дрейф,2022,6937.125,USD млн
+backtest_cfo_h3_errors,Дрейф,2023,28108.70588235294,USD млн
+backtest_cfo_h3_errors,Дрейф,2024,-7632.0,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2013,4044.782180832328,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2014,4743.350040718956,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2015,4602.10406729294,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2016,4838.470210549186,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2017,6434.576276982441,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2018,7091.587080659747,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2019,-11925.898384530072,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2020,-30166.672371899163,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2021,-17578.08421464185,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2022,-4060.224276706789,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2023,24354.01823397885,USD млн
+backtest_cfo_h3_errors,Сглаживание SES,2024,-6191.904202756197,USD млн
+errors_cfo_3_mae,Ошибка · меньше лучше,0,10592.583333333334,USD млн
+errors_cfo_3_mae,Ошибка · меньше лучше,1,10858.839075222162,USD млн
+errors_cfo_3_mae,Ошибка · меньше лучше,2,10502.639295129044,USD млн
+forecast_capex_h3,История,2003,-836.0,USD млн
+forecast_capex_h3,История,2004,-1246.0,USD млн
+forecast_capex_h3,История,2005,-1547.0,USD млн
+forecast_capex_h3,История,2006,-1681.0,USD млн
+forecast_capex_h3,История,2007,-1731.0,USD млн
+forecast_capex_h3,История,2008,-1674.0,USD млн
+forecast_capex_h3,История,2009,-1186.0,USD млн
+forecast_capex_h3,История,2010,-1125.0,USD млн
+forecast_capex_h3,История,2011,-1713.0,USD млн
+forecast_capex_h3,История,2012,-1703.0,USD млн
+forecast_capex_h3,История,2013,-2098.0,USD млн
+forecast_capex_h3,История,2014,-2236.0,USD млн
+forecast_capex_h3,История,2015,-2450.0,USD млн
+forecast_capex_h3,История,2016,-2613.0,USD млн
+forecast_capex_h3,История,2017,-1739.0,USD млн
+forecast_capex_h3,История,2018,-1722.0,USD млн
+forecast_capex_h3,История,2019,-1834.0,USD млн
+forecast_capex_h3,История,2020,-1303.0,USD млн
+forecast_capex_h3,История,2021,-980.0,USD млн
+forecast_capex_h3,История,2022,-1222.0,USD млн
+forecast_capex_h3,История,2023,-1527.0,USD млн
+forecast_capex_h3,История,2024,-2230.0,USD млн
+forecast_capex_h3,Наивная,2024,-2230.0,USD млн
+forecast_capex_h3,Наивная,2025,-2230.0,USD млн
+forecast_capex_h3,Наивная,2026,-2230.0,USD млн
+forecast_capex_h3,Наивная,2027,-2230.0,USD млн
+forecast_capex_h3,Дрейф,2024,-2230.0,USD млн
+forecast_capex_h3,Дрейф,2025,-2296.3809523809523,USD млн
+forecast_capex_h3,Дрейф,2026,-2362.7619047619046,USD млн
+forecast_capex_h3,Дрейф,2027,-2429.1428571428573,USD млн
+forecast_capex_h3,Сглаживание SES,2024,-2230.0,USD млн
+forecast_capex_h3,Сглаживание SES,2025,-2229.2966947583236,USD млн
+forecast_capex_h3,Сглаживание SES,2026,-2229.2966947583236,USD млн
+forecast_capex_h3,Сглаживание SES,2027,-2229.2966947583236,USD млн
+backtest_capex_h1_predictions,Факт,2011,-1713.0,USD млн
+backtest_capex_h1_predictions,Факт,2012,-1703.0,USD млн
+backtest_capex_h1_predictions,Факт,2013,-2098.0,USD млн
+backtest_capex_h1_predictions,Факт,2014,-2236.0,USD млн
+backtest_capex_h1_predictions,Факт,2015,-2450.0,USD млн
+backtest_capex_h1_predictions,Факт,2016,-2613.0,USD млн
+backtest_capex_h1_predictions,Факт,2017,-1739.0,USD млн
+backtest_capex_h1_predictions,Факт,2018,-1722.0,USD млн
+backtest_capex_h1_predictions,Факт,2019,-1834.0,USD млн
+backtest_capex_h1_predictions,Факт,2020,-1303.0,USD млн
+backtest_capex_h1_predictions,Факт,2021,-980.0,USD млн
+backtest_capex_h1_predictions,Факт,2022,-1222.0,USD млн
+backtest_capex_h1_predictions,Факт,2023,-1527.0,USD млн
+backtest_capex_h1_predictions,Факт,2024,-2230.0,USD млн
+backtest_capex_h1_predictions,Наивная,2011,-1125.0,USD млн
+backtest_capex_h1_predictions,Наивная,2012,-1713.0,USD млн
+backtest_capex_h1_predictions,Наивная,2013,-1703.0,USD млн
+backtest_capex_h1_predictions,Наивная,2014,-2098.0,USD млн
+backtest_capex_h1_predictions,Наивная,2015,-2236.0,USD млн
+backtest_capex_h1_predictions,Наивная,2016,-2450.0,USD млн
+backtest_capex_h1_predictions,Наивная,2017,-2613.0,USD млн
+backtest_capex_h1_predictions,Наивная,2018,-1739.0,USD млн
+backtest_capex_h1_predictions,Наивная,2019,-1722.0,USD млн
+backtest_capex_h1_predictions,Наивная,2020,-1834.0,USD млн
+backtest_capex_h1_predictions,Наивная,2021,-1303.0,USD млн
+backtest_capex_h1_predictions,Наивная,2022,-980.0,USD млн
+backtest_capex_h1_predictions,Наивная,2023,-1222.0,USD млн
+backtest_capex_h1_predictions,Наивная,2024,-1527.0,USD млн
+backtest_capex_h1_predictions,Дрейф,2011,-1166.2857142857142,USD млн
+backtest_capex_h1_predictions,Дрейф,2012,-1822.625,USD млн
+backtest_capex_h1_predictions,Дрейф,2013,-1799.3333333333333,USD млн
+backtest_capex_h1_predictions,Дрейф,2014,-2224.2,USD млн
+backtest_capex_h1_predictions,Дрейф,2015,-2363.2727272727275,USD млн
+backtest_capex_h1_predictions,Дрейф,2016,-2584.5,USD млн
+backtest_capex_h1_predictions,Дрейф,2017,-2749.6923076923076,USD млн
+backtest_capex_h1_predictions,Дрейф,2018,-1803.5,USD млн
+backtest_capex_h1_predictions,Дрейф,2019,-1781.0666666666666,USD млн
+backtest_capex_h1_predictions,Дрейф,2020,-1896.375,USD млн
+backtest_capex_h1_predictions,Дрейф,2021,-1330.4705882352941,USD млн
+backtest_capex_h1_predictions,Дрейф,2022,-988.0,USD млн
+backtest_capex_h1_predictions,Дрейф,2023,-1242.3157894736842,USD млн
+backtest_capex_h1_predictions,Дрейф,2024,-1561.55,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2011,-1125.0614880569499,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2012,-1712.412061488057,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2013,-1703.009412061488,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2014,-2097.6050094120615,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2015,-2235.861605009412,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2016,-2449.78586160501,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2017,-2612.836785861605,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2018,-1739.8738367858616,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2019,-1722.0178738367858,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2020,-1833.8880178738368,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2021,-1303.5308880178736,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2022,-980.3235308880179,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2023,-1221.758323530888,USD млн
+backtest_capex_h1_predictions,Сглаживание SES,2024,-1526.6947583235308,USD млн
+backtest_capex_h1_errors,Наивная,2011,-588.0,USD млн
+backtest_capex_h1_errors,Наивная,2012,10.0,USD млн
+backtest_capex_h1_errors,Наивная,2013,-395.0,USD млн
+backtest_capex_h1_errors,Наивная,2014,-138.0,USD млн
+backtest_capex_h1_errors,Наивная,2015,-214.0,USD млн
+backtest_capex_h1_errors,Наивная,2016,-163.0,USD млн
+backtest_capex_h1_errors,Наивная,2017,874.0,USD млн
+backtest_capex_h1_errors,Наивная,2018,17.0,USD млн
+backtest_capex_h1_errors,Наивная,2019,-112.0,USD млн
+backtest_capex_h1_errors,Наивная,2020,531.0,USD млн
+backtest_capex_h1_errors,Наивная,2021,323.0,USD млн
+backtest_capex_h1_errors,Наивная,2022,-242.0,USD млн
+backtest_capex_h1_errors,Наивная,2023,-305.0,USD млн
+backtest_capex_h1_errors,Наивная,2024,-703.0,USD млн
+backtest_capex_h1_errors,Дрейф,2011,-546.7142857142858,USD млн
+backtest_capex_h1_errors,Дрейф,2012,119.625,USD млн
+backtest_capex_h1_errors,Дрейф,2013,-298.66666666666674,USD млн
+backtest_capex_h1_errors,Дрейф,2014,-11.800000000000182,USD млн
+backtest_capex_h1_errors,Дрейф,2015,-86.72727272727252,USD млн
+backtest_capex_h1_errors,Дрейф,2016,-28.5,USD млн
+backtest_capex_h1_errors,Дрейф,2017,1010.6923076923076,USD млн
+backtest_capex_h1_errors,Дрейф,2018,81.5,USD млн
+backtest_capex_h1_errors,Дрейф,2019,-52.933333333333394,USD млн
+backtest_capex_h1_errors,Дрейф,2020,593.375,USD млн
+backtest_capex_h1_errors,Дрейф,2021,350.47058823529414,USD млн
+backtest_capex_h1_errors,Дрейф,2022,-234.0,USD млн
+backtest_capex_h1_errors,Дрейф,2023,-284.68421052631584,USD млн
+backtest_capex_h1_errors,Дрейф,2024,-668.45,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2011,-587.9385119430501,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2012,9.412061488056906,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2013,-394.9905879385119,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2014,-138.39499058793854,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2015,-214.13839499058804,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2016,-163.2141383949902,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2017,873.8367858616052,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2018,17.873836785861613,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2019,-111.98212616321416,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2020,530.8880178738368,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2021,323.5308880178736,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2022,-241.6764691119821,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2023,-305.241676469112,USD млн
+backtest_capex_h1_errors,Сглаживание SES,2024,-703.3052416764692,USD млн
+errors_capex_1_mae,Ошибка · меньше лучше,0,329.64285714285717,USD млн
+errors_capex_1_mae,Ошибка · меньше лучше,1,312.0099046353912,USD млн
+errors_capex_1_mae,Ошибка · меньше лучше,2,329.74455195022074,USD млн
+backtest_capex_h3_predictions,Факт,2013,-2098.0,USD млн
+backtest_capex_h3_predictions,Факт,2014,-2236.0,USD млн
+backtest_capex_h3_predictions,Факт,2015,-2450.0,USD млн
+backtest_capex_h3_predictions,Факт,2016,-2613.0,USD млн
+backtest_capex_h3_predictions,Факт,2017,-1739.0,USD млн
+backtest_capex_h3_predictions,Факт,2018,-1722.0,USD млн
+backtest_capex_h3_predictions,Факт,2019,-1834.0,USD млн
+backtest_capex_h3_predictions,Факт,2020,-1303.0,USD млн
+backtest_capex_h3_predictions,Факт,2021,-980.0,USD млн
+backtest_capex_h3_predictions,Факт,2022,-1222.0,USD млн
+backtest_capex_h3_predictions,Факт,2023,-1527.0,USD млн
+backtest_capex_h3_predictions,Факт,2024,-2230.0,USD млн
+backtest_capex_h3_predictions,Наивная,2013,-1125.0,USD млн
+backtest_capex_h3_predictions,Наивная,2014,-1713.0,USD млн
+backtest_capex_h3_predictions,Наивная,2015,-1703.0,USD млн
+backtest_capex_h3_predictions,Наивная,2016,-2098.0,USD млн
+backtest_capex_h3_predictions,Наивная,2017,-2236.0,USD млн
+backtest_capex_h3_predictions,Наивная,2018,-2450.0,USD млн
+backtest_capex_h3_predictions,Наивная,2019,-2613.0,USD млн
+backtest_capex_h3_predictions,Наивная,2020,-1739.0,USD млн
+backtest_capex_h3_predictions,Наивная,2021,-1722.0,USD млн
+backtest_capex_h3_predictions,Наивная,2022,-1834.0,USD млн
+backtest_capex_h3_predictions,Наивная,2023,-1303.0,USD млн
+backtest_capex_h3_predictions,Наивная,2024,-980.0,USD млн
+backtest_capex_h3_predictions,Дрейф,2013,-1248.857142857143,USD млн
+backtest_capex_h3_predictions,Дрейф,2014,-2041.875,USD млн
+backtest_capex_h3_predictions,Дрейф,2015,-1992.0,USD млн
+backtest_capex_h3_predictions,Дрейф,2016,-2476.6,USD млн
+backtest_capex_h3_predictions,Дрейф,2017,-2617.818181818182,USD млн
+backtest_capex_h3_predictions,Дрейф,2018,-2853.5,USD млн
+backtest_capex_h3_predictions,Дрейф,2019,-3023.076923076923,USD млн
+backtest_capex_h3_predictions,Дрейф,2020,-1932.5,USD млн
+backtest_capex_h3_predictions,Дрейф,2021,-1899.2,USD млн
+backtest_capex_h3_predictions,Дрейф,2022,-2021.125,USD млн
+backtest_capex_h3_predictions,Дрейф,2023,-1385.4117647058824,USD млн
+backtest_capex_h3_predictions,Дрейф,2024,-1004.0,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2013,-1125.0614880569499,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2014,-1712.412061488057,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2015,-1703.009412061488,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2016,-2097.6050094120615,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2017,-2235.861605009412,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2018,-2449.78586160501,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2019,-2612.836785861605,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2020,-1739.8738367858616,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2021,-1722.0178738367858,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2022,-1833.8880178738368,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2023,-1303.5308880178736,USD млн
+backtest_capex_h3_predictions,Сглаживание SES,2024,-980.3235308880179,USD млн
+backtest_capex_h3_errors,Наивная,2013,-973.0,USD млн
+backtest_capex_h3_errors,Наивная,2014,-523.0,USD млн
+backtest_capex_h3_errors,Наивная,2015,-747.0,USD млн
+backtest_capex_h3_errors,Наивная,2016,-515.0,USD млн
+backtest_capex_h3_errors,Наивная,2017,497.0,USD млн
+backtest_capex_h3_errors,Наивная,2018,728.0,USD млн
+backtest_capex_h3_errors,Наивная,2019,779.0,USD млн
+backtest_capex_h3_errors,Наивная,2020,436.0,USD млн
+backtest_capex_h3_errors,Наивная,2021,742.0,USD млн
+backtest_capex_h3_errors,Наивная,2022,612.0,USD млн
+backtest_capex_h3_errors,Наивная,2023,-224.0,USD млн
+backtest_capex_h3_errors,Наивная,2024,-1250.0,USD млн
+backtest_capex_h3_errors,Дрейф,2013,-849.1428571428571,USD млн
+backtest_capex_h3_errors,Дрейф,2014,-194.125,USD млн
+backtest_capex_h3_errors,Дрейф,2015,-458.0,USD млн
+backtest_capex_h3_errors,Дрейф,2016,-136.4000000000001,USD млн
+backtest_capex_h3_errors,Дрейф,2017,878.818181818182,USD млн
+backtest_capex_h3_errors,Дрейф,2018,1131.5,USD млн
+backtest_capex_h3_errors,Дрейф,2019,1189.0769230769229,USD млн
+backtest_capex_h3_errors,Дрейф,2020,629.5,USD млн
+backtest_capex_h3_errors,Дрейф,2021,919.2,USD млн
+backtest_capex_h3_errors,Дрейф,2022,799.125,USD млн
+backtest_capex_h3_errors,Дрейф,2023,-141.58823529411757,USD млн
+backtest_capex_h3_errors,Дрейф,2024,-1226.0,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2013,-972.9385119430501,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2014,-523.5879385119431,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2015,-746.9905879385119,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2016,-515.3949905879385,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2017,496.86160500941196,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2018,727.7858616050098,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2019,778.8367858616052,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2020,436.8738367858616,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2021,742.0178738367858,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2022,611.8880178738368,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2023,-223.46911198212638,USD млн
+backtest_capex_h3_errors,Сглаживание SES,2024,-1249.676469111982,USD млн
+errors_capex_3_mae,Ошибка · меньше лучше,0,668.8333333333334,USD млн
+errors_capex_3_mae,Ошибка · меньше лучше,1,712.7063497776734,USD млн
+errors_capex_3_mae,Ошибка · меньше лучше,2,668.8601325873386,USD млн

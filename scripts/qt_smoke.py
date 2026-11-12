@@ -1,4 +1,4 @@
-"""Минимальная проверка Qt runtime/packaging, не главное приложение Value Lab."""
+"""Минимальная проверка Qt runtime/packaging, не главное приложение Any Economica."""
 
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ def main() -> int:
     app = QApplication.instance() or QApplication(sys.argv[:1])
     window = QWidget()
     window.setObjectName("qtSmokeWindow")
-    window.setWindowTitle("Value Lab — проверка Qt")
+    window.setWindowTitle("Any Economica — проверка Qt")
     layout = QVBoxLayout(window)
     layout.addWidget(QLabel("Qt запущен. Это проверка среды, не готовое приложение."))
     window.resize(520, 100)

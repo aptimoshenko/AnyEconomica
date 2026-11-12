@@ -1,9 +1,10 @@
-"""DTO и конфигурационные структуры прикладного слоя Value Lab (без зависимости от Qt)."""
+"""DTO и конфигурационные структуры прикладного слоя Any Economica (без зависимости от Qt)."""
 
 from __future__ import annotations
 
 from dataclasses import dataclass, field
 from typing import Any
+from value_lab import __version__
 
 from value_lab.domain import (
     EquityBridgeInputs,
@@ -219,5 +220,6 @@ class ProjectWorkspaceState:
     backtest_h3: dict[str, HorizonBacktestSummary]
     analyst_comment: str = ""
     mapping_version: str = "boeing_10k_v1"
-    code_version: str = "0.2.0"
+    code_version: str = __version__
     extra_fields: dict[str, Any] = field(default_factory=dict)
+    synthetic: bool = False
