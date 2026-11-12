@@ -51,3 +51,12 @@ user_projects/
 # Keep the project environment recipe and shared ignore rules
 !/Dockerfile
 !/.gitignore
+
+/AGENTS.md
+/.opencode.jsonc
+/opencode.json
+/Dockerfile
+/START_PROMPT.md
+/docs/orchestration/*
+/logs*
+/screenshots
